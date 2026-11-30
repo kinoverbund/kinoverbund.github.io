@@ -2838,8 +2838,10 @@
      "series": [],
      "labels": [],
      "english": false,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -2870,7 +2872,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       },
       {
        "id": "arthouse:2325899",
@@ -2900,7 +2902,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ],
      "film_slug": "heimsuchung-eine-jahrhundertgeschichte-visitation-2026",
@@ -9299,7 +9301,6 @@
        "curated": true
       }
      ],
-     "film_slug": "carmen-2022",
      "series_slugs": {
       "Paul Mescal": "paul-mescal-xenix"
      }
@@ -9369,7 +9370,6 @@
        "curated": true
       }
      ],
-     "film_slug": "god-s-creatures-2022",
      "series_slugs": {
       "Paul Mescal": "paul-mescal-xenix"
      }

@@ -1329,7 +1329,6 @@
        "curated": false
       }
      ],
-     "film_slug": "paw-patrol-the-dino-movie-2026",
      "series_slugs": {}
     },
     {
@@ -1569,7 +1568,6 @@
        "curated": false
       }
      ],
-     "film_slug": "woodwalkers-2-2026",
      "series_slugs": {}
     },
     {
@@ -1629,7 +1627,6 @@
        "curated": false
       }
      ],
-     "film_slug": "minions-monsters-2026",
      "series_slugs": {}
     },
     {
@@ -1689,7 +1686,6 @@
        "curated": false
       }
      ],
-     "film_slug": "krlle-blle-curly-burly-2026",
      "series_slugs": {}
     },
     {
@@ -2121,7 +2117,6 @@
        "curated": false
       }
      ],
-     "film_slug": "forgotten-island-2026",
      "series_slugs": {}
     },
     {
@@ -2213,7 +2208,6 @@
        "curated": false
       }
      ],
-     "film_slug": "spider-man-brand-new-day-2026",
      "series_slugs": {}
     },
     {
@@ -2453,7 +2447,6 @@
        "curated": false
       }
      ],
-     "film_slug": "marsupilami-2026",
      "series_slugs": {}
     },
     {
@@ -3941,8 +3934,10 @@
      "series": [],
      "labels": [],
      "english": false,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -3973,7 +3968,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       },
       {
        "id": "arthouse:2325875",
@@ -4003,7 +3998,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ],
      "film_slug": "heimsuchung-eine-jahrhundertgeschichte-visitation-2026",
@@ -4741,7 +4736,6 @@
        "curated": false
       }
      ],
-     "film_slug": "forgotten-island-2026",
      "series_slugs": {}
     },
     {
@@ -4803,7 +4797,6 @@
        "curated": false
       }
      ],
-     "film_slug": "minions-monsters-2026",
      "series_slugs": {}
     },
     {
@@ -8976,7 +8969,6 @@
        "curated": true
       }
      ],
-     "film_slug": "how-to-train-your-dragon-2010",
      "series_slugs": {
       "The Ones We Love": "the-ones-we-love-neugass-kino"
      }
@@ -11198,7 +11190,6 @@
        "curated": true
       }
      ],
-     "film_slug": "carmen-2022",
      "series_slugs": {
       "Paul Mescal": "paul-mescal-xenix"
      }

@@ -63,7 +63,6 @@
        "curated": false
       }
      ],
-     "film_slug": "woodwalkers-2-2026",
      "series_slugs": {}
     },
     {
@@ -366,7 +365,6 @@
        "curated": false
       }
      ],
-     "film_slug": "minions-monsters-2026",
      "series_slugs": {}
     },
     {
@@ -517,7 +515,6 @@
        "curated": false
       }
      ],
-     "film_slug": "forgotten-island-2026",
      "series_slugs": {}
     },
     {
@@ -609,7 +606,6 @@
        "curated": false
       }
      ],
-     "film_slug": "spider-man-brand-new-day-2026",
      "series_slugs": {}
     },
     {
@@ -1667,7 +1663,6 @@
        "curated": false
       }
      ],
-     "film_slug": "marsupilami-2026",
      "series_slugs": {}
     },
     {
@@ -3454,8 +3449,10 @@
      "series": [],
      "labels": [],
      "english": false,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -3486,7 +3483,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       },
       {
        "id": "arthouse:2321156",
@@ -3516,7 +3513,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ],
      "film_slug": "heimsuchung-eine-jahrhundertgeschichte-visitation-2026",
@@ -4178,7 +4175,6 @@
        "curated": false
       }
      ],
-     "film_slug": "minions-monsters-2026",
      "series_slugs": {}
     },
     {
@@ -4661,7 +4657,6 @@
        "curated": false
       }
      ],
-     "film_slug": "forgotten-island-2026",
      "series_slugs": {}
     },
     {
@@ -8488,8 +8483,10 @@
      "series": [],
      "labels": [],
      "english": true,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -8520,7 +8517,7 @@
        "last": true,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ],
      "series_slugs": {}
@@ -10236,7 +10233,6 @@
        "curated": true
       }
      ],
-     "film_slug": "momo-alla-conquista-del-tempo-momo-2001",
      "series_slugs": {
       "Kinderkino": "kinderkino-xenix"
      }
