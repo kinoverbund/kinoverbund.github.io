@@ -1,0 +1,78 @@
+{
+ "name": "O Riso e a Faca (I Only Rest in the Storm)",
+ "venues": [
+  {
+   "title": "O Riso e a Faca (I Only Rest in the Storm)",
+   "venue_title": "O riso e a faca",
+   "subtitle": null,
+   "original_title": "O Riso e a Faca",
+   "english_title": "I Only Rest in the Storm",
+   "kind": "film",
+   "film_url": "https://www.xenix.ch/programm/januar-2027/richtig-lang/o-riso-e-a-faca",
+   "directors": [
+    "Pedro Pinho"
+   ],
+   "year": 2025,
+   "runtime_min": 217,
+   "country": "PO/F/GW",
+   "program_films": [],
+   "tmdb_id": 1103551,
+   "tmdb_kind": "movie",
+   "original_language": "pt",
+   "source": "xenix",
+   "series": [
+    "Richtig lang"
+   ],
+   "labels": [],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "venue",
+    "rep",
+    "special"
+   ],
+   "new": true,
+   "series_slugs": {
+    "Richtig lang": "richtig-lang-xenix"
+   },
+   "venue": "Xenix",
+   "dates": [
+    {
+     "date": "2027-01-31",
+     "screenings": [
+      {
+       "id": "xenix:o-riso-e-a-faca@2027-01-31T16:30:00",
+       "start": "2027-01-31T16:30+01:00",
+       "time": "16:30",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "OV/d",
+        "description": "Original version; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "unknown",
+        "presentation": [],
+        "assumed": false,
+        "raw": "SCP, Farbe, Scope"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Richtig lang"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

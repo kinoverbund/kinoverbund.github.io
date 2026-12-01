@@ -1,7 +1,8 @@
 {
  "name": "Animittwoch",
  "venues": [
-  "Arthouse Movie"
+  "Arthouse Movie",
+  "Arthouse Piccadilly"
  ],
  "links": {},
  "about": null,
@@ -114,7 +115,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "series_slugs": {
     "Animittwoch": "animittwoch-arthouse"
    },
@@ -192,17 +193,17 @@
    "series_slugs": {
     "Animittwoch": "animittwoch-arthouse"
    },
-   "venue": "Arthouse Movie",
+   "venue": "Arthouse Piccadilly",
    "dates": [
     {
      "date": "2027-02-03",
      "screenings": [
       {
-       "id": "arthouse:2328577",
+       "id": "arthouse:2332060",
        "start": "2027-02-03T20:30+01:00",
        "time": "20:30",
        "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2328577",
+       "ticket_url": "https://arthouse.ch/tickets/2332060",
        "language": {
         "raw": "",
         "description": "Language not stated",
@@ -262,7 +263,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "series_slugs": {
     "Animittwoch": "animittwoch-arthouse"
    },
@@ -336,7 +337,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "series_slugs": {
     "Animittwoch": "animittwoch-arthouse"
    },

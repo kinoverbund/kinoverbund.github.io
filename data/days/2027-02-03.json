@@ -2,7 +2,7 @@
  "date": "2027-02-03",
  "venues": [
   {
-   "name": "Arthouse Movie",
+   "name": "Arthouse Piccadilly",
    "operator": "Arthouse",
    "address": null,
    "listings": [
@@ -40,11 +40,11 @@
      "new": true,
      "screenings": [
       {
-       "id": "arthouse:2328577",
+       "id": "arthouse:2332060",
        "start": "2027-02-03T20:30+01:00",
        "time": "20:30",
        "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2328577",
+       "ticket_url": "https://arthouse.ch/tickets/2332060",
        "language": {
         "raw": "",
         "description": "Language not stated",
@@ -72,6 +72,147 @@
      ],
      "series_slugs": {
       "Animittwoch": "animittwoch-arthouse"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Xenix",
+   "operator": "Xenix",
+   "address": null,
+   "listings": [
+    {
+     "title": "Schellen-Ursli (Little Mountain Boy)",
+     "venue_title": "Schellen-Ursli",
+     "subtitle": null,
+     "original_title": "Schellen-Ursli",
+     "english_title": "Little Mountain Boy",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/januar-2027/kinderkino/schellen-ursli",
+     "directors": [
+      "Xavier Koller"
+     ],
+     "year": 2015,
+     "runtime_min": 100,
+     "country": "CH",
+     "program_films": [],
+     "tmdb_id": 338072,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "xenix",
+     "series": [
+      "Kinderkino"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:schellen-ursli@2027-02-03T14:30:00",
+       "start": "2027-02-03T14:30+01:00",
+       "time": "14:30",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "CH-D",
+        "description": "Swiss German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "DCP, Farbe, Scope"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kinderkino"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "schellen-ursli-little-mountain-boy-2015",
+     "series_slugs": {
+      "Kinderkino": "kinderkino-xenix"
+     }
+    },
+    {
+     "title": "Staatsschutz (Prosecution)",
+     "venue_title": "Staatsschutz",
+     "subtitle": null,
+     "original_title": "Staatsschutz",
+     "english_title": "Prosecution",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/januar-2027/premieren/staatsschutz",
+     "directors": [
+      "Faraz Shariat"
+     ],
+     "year": 2026,
+     "runtime_min": 113,
+     "country": "D",
+     "program_films": [],
+     "tmdb_id": 1599784,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "xenix",
+     "series": [
+      "Premieren"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:staatsschutz@2027-02-03T20:00:00",
+       "start": "2027-02-03T20:00+01:00",
+       "time": "20:00",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "D•OV/d",
+        "description": "German, Original version; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Premieren"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "staatsschutz-prosecution-2026",
+     "series_slugs": {
+      "Premieren": "premieren-xenix"
      }
     }
    ]

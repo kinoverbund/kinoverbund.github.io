@@ -1,0 +1,148 @@
+{
+ "date": "2027-01-28",
+ "venues": [
+  {
+   "name": "Xenix",
+   "operator": "Xenix",
+   "address": null,
+   "listings": [
+    {
+     "title": "Nous (We)",
+     "venue_title": "Nous",
+     "subtitle": null,
+     "original_title": "Nous",
+     "english_title": "We",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/januar-2027/en-route/nous",
+     "directors": [
+      "Alice Diop"
+     ],
+     "year": 2021,
+     "runtime_min": 115,
+     "country": "F",
+     "program_films": [],
+     "tmdb_id": 795760,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "xenix",
+     "series": [
+      "En Route"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:nous@2027-01-28T18:00:00",
+       "start": "2027-01-28T18:00+01:00",
+       "time": "18:00",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "F/e",
+        "description": "French; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "En Route"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "nous-we-2021",
+     "series_slugs": {
+      "En Route": "en-route-xenix"
+     }
+    },
+    {
+     "title": "Saint Omer",
+     "venue_title": "Saint Omer",
+     "subtitle": null,
+     "original_title": "Saint Omer",
+     "english_title": "Saint Omer",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/januar-2027/en-route/saint-omer",
+     "directors": [
+      "Alice Diop"
+     ],
+     "year": 2022,
+     "runtime_min": 122,
+     "country": "F",
+     "program_films": [],
+     "tmdb_id": 925943,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "xenix",
+     "series": [
+      "En Route"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:saint-omer@2027-01-28T20:15:00",
+       "start": "2027-01-28T20:15+01:00",
+       "time": "20:15",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "F/d",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "En Route"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "saint-omer-2022",
+     "series_slugs": {
+      "En Route": "en-route-xenix"
+     }
+    }
+   ]
+  }
+ ]
+}

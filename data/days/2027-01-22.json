@@ -1,0 +1,148 @@
+{
+ "date": "2027-01-22",
+ "venues": [
+  {
+   "name": "Xenix",
+   "operator": "Xenix",
+   "address": null,
+   "listings": [
+    {
+     "title": "Dahomey",
+     "venue_title": "Dahomey",
+     "subtitle": null,
+     "original_title": "Dahomey",
+     "english_title": "Dahomey",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/januar-2027/en-route/dahomey",
+     "directors": [
+      "Mati Diop"
+     ],
+     "year": 2024,
+     "runtime_min": 68,
+     "country": "F/SE/BJ",
+     "program_films": [],
+     "tmdb_id": 1101256,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "xenix",
+     "series": [
+      "En Route"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:dahomey@2027-01-22T18:15:00",
+       "start": "2027-01-22T18:15+01:00",
+       "time": "18:15",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "F•OV/df",
+        "description": "French, Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "En Route"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "dahomey-2024",
+     "series_slugs": {
+      "En Route": "en-route-xenix"
+     }
+    },
+    {
+     "title": "Alea Jacarandas",
+     "venue_title": "Alea Jacarandas",
+     "subtitle": null,
+     "original_title": "Alea Jacarandas",
+     "english_title": "Alea Jacarandas",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/januar-2027/en-route/alea-jacarandas",
+     "directors": [
+      "Hassen Ferhani"
+     ],
+     "year": 2026,
+     "runtime_min": 78,
+     "country": "F/DZ",
+     "program_films": [],
+     "tmdb_id": 1658120,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "xenix",
+     "series": [
+      "En Route"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:alea-jacarandas@2027-01-22T20:00:00",
+       "start": "2027-01-22T20:00+01:00",
+       "time": "20:00",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "F•OV/e",
+        "description": "French, Original version; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "DCP, Farbe"
+       },
+       "note": "With director Hassen Ferhani and Jenny Billeter",
+       "note_lang": null,
+       "series": [
+        "En Route"
+       ],
+       "label": null,
+       "last": false,
+       "guest": true,
+       "english": true,
+       "curated": true,
+       "note_translated": true
+      }
+     ],
+     "film_slug": "alea-jacarandas-2026",
+     "series_slugs": {
+      "En Route": "en-route-xenix"
+     }
+    }
+   ]
+  }
+ ]
+}

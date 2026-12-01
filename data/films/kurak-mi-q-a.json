@@ -21,8 +21,10 @@
    "series": [],
    "labels": [],
    "english": true,
-   "curated": false,
-   "curated_reasons": [],
+   "curated": true,
+   "curated_reasons": [
+    "one venue"
+   ],
    "new": false,
    "series_slugs": {},
    "venue": "KINOKONI Zürich",
@@ -58,7 +60,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     }
