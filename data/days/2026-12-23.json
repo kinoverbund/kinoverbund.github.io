@@ -533,6 +533,7 @@
        "curated": false
       }
      ],
+     "film_slug": "jumanji-open-world-2026",
      "series_slugs": {}
     }
    ]
@@ -835,6 +836,96 @@
    "address": null,
    "listings": [
     {
+     "title": "Jumanji: Open World",
+     "venue_title": "Jumanji: Open World",
+     "subtitle": null,
+     "original_title": "Jumanji: Open World",
+     "english_title": "Jumanji: Open World",
+     "kind": "film",
+     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/jumanji-open-world",
+     "directors": [
+      "Jake Kasdan"
+     ],
+     "year": 2026,
+     "runtime_min": 121,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1260649,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "kinokoni",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": true,
+     "screenings": [
+      {
+       "id": "kinokoni:50-10630",
+       "start": "2026-12-23T14:40+01:00",
+       "time": "14:40",
+       "auditoriums": [
+        "FilmLounge 4"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10630/seats",
+       "language": {
+        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "kinokoni:50-10631",
+       "start": "2026-12-23T20:20+01:00",
+       "time": "20:20",
+       "auditoriums": [
+        "FilmLounge 4"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10631/seats",
+       "language": {
+        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "jumanji-open-world-2026",
+     "series_slugs": {}
+    },
+    {
      "title": "Avengers: Doomsday",
      "venue_title": "Avengers: Doomsday",
      "subtitle": null,
@@ -954,6 +1045,116 @@
      ],
      "film_slug": "dune-part-three-2026",
      "series_slugs": {}
+    }
+   ]
+  },
+  {
+   "name": "Riffraff",
+   "operator": "Neugass Kino",
+   "address": null,
+   "listings": [
+    {
+     "title": "It's a Wonderful Life",
+     "venue_title": "It's a Wonderful Life",
+     "subtitle": null,
+     "original_title": "It's a Wonderful Life",
+     "english_title": "It's a Wonderful Life",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/its-a-wonderful-life.html",
+     "directors": [
+      "Frank Capra"
+     ],
+     "year": 1946,
+     "runtime_min": 130,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1585,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [
+      "The Ones We Love"
+     ],
+     "labels": [
+      "The Ones We Love"
+     ],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2332463",
+       "start": "2026-12-23T18:00+01:00",
+       "time": "18:00",
+       "auditoriums": [
+        "Riffraff 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/its-a-wonderful-life.html?city=zurich&show=2332463#tickets",
+       "language": {
+        "raw": "en/de",
+        "description": "English; subtitles: German",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "The Ones We Love"
+       ],
+       "label": "The Ones We Love",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      },
+      {
+       "id": "riffraff_houdini:2332453",
+       "start": "2026-12-23T20:40+01:00",
+       "time": "20:40",
+       "auditoriums": [
+        "Riffraff 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/its-a-wonderful-life.html?city=zurich&show=2332453#tickets",
+       "language": {
+        "raw": "en/de",
+        "description": "English; subtitles: German",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "The Ones We Love"
+       ],
+       "label": "The Ones We Love",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "it-s-a-wonderful-life-1946",
+     "series_slugs": {
+      "The Ones We Love": "the-ones-we-love-neugass-kino"
+     }
     }
    ]
   },

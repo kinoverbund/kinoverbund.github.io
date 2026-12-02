@@ -2,6 +2,84 @@
  "date": "2026-12-30",
  "venues": [
   {
+   "name": "Houdini",
+   "operator": "Neugass Kino",
+   "address": null,
+   "listings": [
+    {
+     "title": "It's a Wonderful Life",
+     "venue_title": "It's a Wonderful Life",
+     "subtitle": null,
+     "original_title": "It's a Wonderful Life",
+     "english_title": "It's a Wonderful Life",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/its-a-wonderful-life.html",
+     "directors": [
+      "Frank Capra"
+     ],
+     "year": 1946,
+     "runtime_min": 130,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1585,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [
+      "The Ones We Love"
+     ],
+     "labels": [
+      "The Ones We Love"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2332449",
+       "start": "2026-12-30T13:00+01:00",
+       "time": "13:00",
+       "auditoriums": [
+        "Houdini 5"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/its-a-wonderful-life.html?city=zurich&show=2332449#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "The Ones We Love"
+       ],
+       "label": "The Ones We Love",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "it-s-a-wonderful-life-1946",
+     "series_slugs": {
+      "The Ones We Love": "the-ones-we-love-neugass-kino"
+     }
+    }
+   ]
+  },
+  {
    "name": "Xenix",
    "operator": "Xenix",
    "address": null,

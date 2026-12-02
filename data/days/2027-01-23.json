@@ -2,6 +2,84 @@
  "date": "2027-01-23",
  "venues": [
   {
+   "name": "Houdini",
+   "operator": "Neugass Kino",
+   "address": null,
+   "listings": [
+    {
+     "title": "Paddington 2",
+     "venue_title": "Paddington 2",
+     "subtitle": null,
+     "original_title": "Paddington 2",
+     "english_title": "Paddington 2",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/paddington-2.html",
+     "directors": [
+      "Paul King"
+     ],
+     "year": 2017,
+     "runtime_min": 103,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 346648,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [
+      "The Ones We Love"
+     ],
+     "labels": [
+      "The Ones We Love"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2332487",
+       "start": "2027-01-23T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Houdini 5"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/paddington-2.html?city=zurich&show=2332487#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "The Ones We Love"
+       ],
+       "label": "The Ones We Love",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "paddington-2-2017",
+     "series_slugs": {
+      "The Ones We Love": "the-ones-we-love-neugass-kino"
+     }
+    }
+   ]
+  },
+  {
    "name": "Xenix",
    "operator": "Xenix",
    "address": null,

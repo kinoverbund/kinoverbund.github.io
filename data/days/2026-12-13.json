@@ -211,134 +211,10 @@
        "curated": true
       }
      ],
+     "film_slug": "home-alone-1990",
      "series_slugs": {
       "Christmas": "christmas-blue-cinema"
      }
-    }
-   ]
-  },
-  {
-   "name": "KINOKONI Zürich",
-   "operator": "KINOKONI",
-   "address": null,
-   "listings": [
-    {
-     "title": "Sunshine Express",
-     "venue_title": "Sunshine Express",
-     "subtitle": null,
-     "original_title": "Sunshine Express",
-     "english_title": "Sunshine Express",
-     "kind": "film",
-     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/sunshine-express",
-     "directors": [
-      "Amirali Navaee"
-     ],
-     "year": 2025,
-     "runtime_min": 98,
-     "country": null,
-     "program_films": [],
-     "tmdb_id": 1428886,
-     "tmdb_kind": "movie",
-     "original_language": "fa",
-     "source": "kinokoni",
-     "series": [],
-     "labels": [],
-     "english": true,
-     "curated": false,
-     "curated_reasons": [],
-     "new": false,
-     "screenings": [
-      {
-       "id": "kinokoni:50-10507",
-       "start": "2026-12-13T16:15+01:00",
-       "time": "16:15",
-       "auditoriums": [
-        "Saal3"
-       ],
-       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10507/seats",
-       "language": {
-        "raw": "Englisch Untertitel",
-        "description": "Language not stated",
-        "english_audio": false,
-        "english_subtitles": true,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ],
-     "series_slugs": {}
-    },
-    {
-     "title": "تمرین‌هایی برای یک انقلاب (Rehearsals for a Revolution)",
-     "venue_title": "Rehearsals for a Revolution",
-     "subtitle": null,
-     "original_title": "تمرین‌هایی برای یک انقلاب",
-     "english_title": "Rehearsals for a Revolution",
-     "kind": "film",
-     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/rehearsals-for-a-revolution",
-     "directors": [
-      "Pegah Ahangarani"
-     ],
-     "year": 2026,
-     "runtime_min": 95,
-     "country": null,
-     "program_films": [],
-     "tmdb_id": 1666864,
-     "tmdb_kind": "movie",
-     "original_language": "fa",
-     "source": "kinokoni",
-     "series": [],
-     "labels": [],
-     "english": true,
-     "curated": false,
-     "curated_reasons": [],
-     "new": false,
-     "screenings": [
-      {
-       "id": "kinokoni:50-10509",
-       "start": "2026-12-13T20:15+01:00",
-       "time": "20:15",
-       "auditoriums": [
-        "Saal1"
-       ],
-       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10509/seats",
-       "language": {
-        "raw": "Englisch Untertitel",
-        "description": "Language not stated",
-        "english_audio": false,
-        "english_subtitles": true,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ],
-     "series_slugs": {}
     }
    ]
   },
@@ -347,6 +223,69 @@
    "operator": "Neugass Kino",
    "address": null,
    "listings": [
+    {
+     "title": "Time and Water",
+     "venue_title": "Time and Water",
+     "subtitle": null,
+     "original_title": "Time and Water",
+     "english_title": "Time and Water",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/time-and-water.html",
+     "directors": [
+      "Sara Dosa"
+     ],
+     "year": 2026,
+     "runtime_min": 94,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1596278,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [
+      "Preview"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2332379",
+       "start": "2026-12-13T11:00+01:00",
+       "time": "11:00",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/time-and-water.html?city=zurich&show=2332379#tickets",
+       "language": {
+        "raw": "ov/de,fr",
+        "description": "Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": "Preview",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "series_slugs": {}
+    },
     {
      "title": "Du fioul dans les artères (Flesh & Fuel)",
      "venue_title": "Flesh and Fuel",

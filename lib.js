@@ -188,7 +188,9 @@ export function seriesHref(name, slug = links.series.get(name)) {
 
 // A film's page: every screening of it, at every venue (user, 2026-10-19). Only films
 // shown more than once have one (`film_slug`).
-export const filmHref = (slug) => (slug ? `film.html?f=${encodeURIComponent(slug)}` : null);
+export const filmHref = (slug, date = null) => (slug
+  ? `film.html?f=${encodeURIComponent(slug)}${date ? `&date=${encodeURIComponent(date)}` : ""}`
+  : null);
 
 // ---------- Formatting ----------
 
@@ -349,7 +351,7 @@ const inSeries = (e, label) => e.series.some((s) => [s, seriesName(s)].some((n) 
 // on touch and for screen readers; hand-kept English is unmarked.
 export const translatedMark = () => el("span", { class: "machine" }, "Translated");
 
-export function renderListing(e, { now = null, dates = null, onSeries = null, place = null, today = null, onFilm = false } = {}) {
+export function renderListing(e, { now = null, dates = null, onSeries = null, place = null, today = null, onFilm = false, filmDateHref = null } = {}) {
   const times = dates ? dates.flatMap((d) => d.screenings) : e.screenings;
   // The year of the first screening listed, for anniversaries.
   const shownIn = Number((times[0]?.start || "").slice(0, 4)) || new Date().getFullYear();
@@ -458,7 +460,12 @@ export function renderListing(e, { now = null, dates = null, onSeries = null, pl
       // (critique 2026-10-19).
       el("span", { class: `date-label${d.date === today ? " is-today" : ""}` },
         el("a", { href: d.date === today ? "./" : `./?date=${d.date}` },
-          el("time", { datetime: d.date }, d.date === today ? "Today" : fmtShort.format(asDate(d.date))))),
+          el("time", { datetime: d.date }, d.date === today ? "Today" : fmtShort.format(asDate(d.date)))),
+        filmDateHref ? el("a", {
+          class: "date-film-link",
+          href: filmDateHref(d.date),
+          "aria-label": `${e.title} on this date only`,
+        }, "This date") : null),
       timeList(d.screenings))))
     : shared.lang || versions.length < 2
       ? timeList(times)

@@ -8,7 +8,7 @@
 // sideways: where, in large type, then when.
 
 import {
-  $, el, fill, SITE_NAME, asDate, fmtShort, getJson, useIndex, venueHref, todayFrom,
+  $, el, fill, SITE_NAME, asDate, fmtShort, getJson, useIndex, venueHref, filmHref, todayFrom,
   renderListing, translatedMark, renderError, renderStatus, renderFooter, keepTime, titleNodes, svgIcon, staleNote, filterNote,
 } from "./lib.js";
 
@@ -16,8 +16,9 @@ import {
 // as on series titles: the venue's name leaves the site, for the film's page there.
 const ARROW_PATH = "M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z";
 
-const wayOn = () => [
+const wayOn = (slug = null) => [
   el("a", { href: "./" }, "Today’s listings"), " · ", el("a", { href: "venues.html" }, "All venues"),
+  ...(slug ? [" · ", el("a", { href: filmHref(slug) }, "All dates")] : []),
 ];
 
 // "Houdini, Riffraff and Xenix", each linked to its venue page.
@@ -29,7 +30,9 @@ const venueList = (names) => names.flatMap((name, i) => {
 
 async function start() {
   const main = $("listing");
-  const slug = new URLSearchParams(location.search).get("f") || "";
+  const params = new URLSearchParams(location.search);
+  const slug = params.get("f") || "";
+  const selectedDate = params.get("date");
   let index;
   let doc;
   try {
@@ -57,7 +60,7 @@ async function start() {
   const today = todayFrom(index);
   const now = Date.now();
   const rows = doc.venues
-    .map((v) => ({ ...v, dates: v.dates.filter((d) => d.date >= today) }))
+    .map((v) => ({ ...v, dates: v.dates.filter((d) => selectedDate ? d.date === selectedDate : d.date >= today) }))
     .filter((v) => v.dates.length);
 
   document.title = `${doc.name} · ${SITE_NAME}`;
@@ -67,8 +70,12 @@ async function start() {
 
   if (!rows.length) {
     fill($("page-facts"));
-    renderStatus(main, "This film has no upcoming screenings.",
-      ["It played at ", ...venueList(doc.venues.map((v) => v.venue)), "."], wayOn());
+    renderStatus(main,
+      selectedDate ? "This film has no screenings on this date." : "This film has no upcoming screenings.",
+      selectedDate
+        ? null
+        : ["It played at ", ...venueList(doc.venues.map((v) => v.venue)), "."],
+      wayOn(selectedDate ? slug : null));
     return;
   }
 
@@ -79,7 +86,8 @@ async function start() {
   const count = rows.reduce((n, v) => n + v.dates.reduce((m, d) => m + d.screenings.filter(ahead).length, 0), 0);
   // "Today to Wed 21 Oct": the listed run, which is not the film's last day.
   const day = (d) => (d === today ? "today" : fmtShort.format(asDate(d)));
-  const span = dates.length === 1 ? day(dates[0]) : `${day(dates[0])} to ${day(dates[dates.length - 1])}`;
+  const span = dates.length === 0 ? null
+    : dates.length === 1 ? day(dates[0]) : `${day(dates[0])} to ${day(dates[dates.length - 1])}`;
   const head = renderListing(lead, { dates: lead.dates, today, onFilm: true });
   const info = head.querySelector(":scope > .info");
   fill($("page-facts"),
@@ -87,7 +95,8 @@ async function start() {
     el("p", {}, "At ", venueList(rows.map((v) => v.venue))),
     count
       ? el("p", {}, `${count} ${count === 1 ? "screening" : "screenings"}, ${span}`)
-      : el("p", {}, "No more screenings today."),
+      : el("p", {}, selectedDate ? "No more screenings on this date." : "No more screenings today."),
+    selectedDate ? el("p", {}, el("a", { href: filmHref(slug) }, "All dates")) : null,
     filterNote());
 
   const addresses = new Map((index.venues || []).map((x) => [x.name, x.address]));
@@ -97,6 +106,7 @@ async function start() {
       now: v.dates.some((d) => d.date === today) ? now : null,
       today,
       onFilm: true,
+      filmDateHref: selectedDate ? null : (date) => filmHref(slug, date),
     });
     const part = (cls) => entry.querySelector(`:scope > .${cls}`);
     const id = `venue-${n}`;
