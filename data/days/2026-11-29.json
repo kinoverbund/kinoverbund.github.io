@@ -3453,8 +3453,10 @@
      "series": [],
      "labels": [],
      "english": false,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -3482,10 +3484,10 @@
        "note_lang": null,
        "series": [],
        "label": null,
-       "last": true,
+       "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ],
      "series_slugs": {}
@@ -3910,7 +3912,7 @@
        "note_lang": null,
        "series": [],
        "label": null,
-       "last": true,
+       "last": false,
        "guest": false,
        "english": false,
        "curated": true
@@ -4367,7 +4369,6 @@
        "curated": false
       }
      ],
-     "film_slug": "a-talent-for-murder-2026",
      "series_slugs": {}
     }
    ]
@@ -7629,7 +7630,6 @@
        "curated": false
       }
      ],
-     "film_slug": "a-talent-for-murder-2026",
      "series_slugs": {}
     },
     {
@@ -10976,7 +10976,6 @@
        "curated": true
       }
      ],
-     "film_slug": "orwell-2-2-5-2025",
      "series_slugs": {}
     },
     {
