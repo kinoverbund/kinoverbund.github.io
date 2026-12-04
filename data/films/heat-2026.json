@@ -1,0 +1,74 @@
+{
+ "name": "Heat",
+ "venues": [
+  {
+   "title": "Heat",
+   "venue_title": "Heat",
+   "subtitle": null,
+   "original_title": "Heat",
+   "english_title": "Heat",
+   "kind": "film",
+   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/heat.html",
+   "directors": [
+    "Jacqueline Zünd"
+   ],
+   "year": 2026,
+   "runtime_min": 85,
+   "country": null,
+   "program_films": [],
+   "tmdb_id": 1658185,
+   "tmdb_kind": "movie",
+   "original_language": "de",
+   "source": "riffraff_houdini",
+   "series": [],
+   "labels": [
+    "Preview"
+   ],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": true,
+   "series_slugs": {},
+   "venue": "Riffraff",
+   "dates": [
+    {
+     "date": "2027-01-13",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2332766",
+       "start": "2027-01-13T20:40+01:00",
+       "time": "20:40",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/heat.html?city=zurich&show=2332766#tickets",
+       "language": {
+        "raw": "ov/de,fr",
+        "description": "Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": "Preview",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -344,6 +344,38 @@
      "new": false,
      "screenings": [
       {
+       "id": "arena:25762",
+       "start": "2026-12-07T14:00+01:00",
+       "time": "14:00",
+       "auditoriums": [
+        "Saal 9 3D"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25762&fid=1023625",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [
+         "4dx"
+        ],
+        "assumed": true,
+        "raw": "4DX"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
        "id": "arena:25428",
        "start": "2026-12-07T14:20+01:00",
        "time": "14:20",
@@ -351,6 +383,36 @@
         "Saal 11"
        ],
        "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25428&fid=1023625",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:25765",
+       "start": "2026-12-07T15:40+01:00",
+       "time": "15:40",
+       "auditoriums": [
+        "Saal 15"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25765&fid=1023625",
        "language": {
         "raw": "DE",
         "description": "German",
@@ -405,6 +467,188 @@
       }
      ],
      "film_slug": "hexed-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Astérix - Le Royaume de Nubie (Asterix: The Kingdom of Nubia)",
+     "venue_title": "Astérix - Le Royaume de Nubie",
+     "subtitle": null,
+     "original_title": "Astérix - Le Royaume de Nubie",
+     "english_title": "Asterix: The Kingdom of Nubia",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1022370",
+     "directors": [
+      "Alexandre Heboyan"
+     ],
+     "year": 2026,
+     "runtime_min": 86,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1084728,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:25764",
+       "start": "2026-12-07T14:00+01:00",
+       "time": "14:00",
+       "auditoriums": [
+        "Saal 7"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25764&fid=1022370",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:25763",
+       "start": "2026-12-07T14:30+01:00",
+       "time": "14:30",
+       "auditoriums": [
+        "Saal 10"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25763&fid=1022370",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [
+         "4dx"
+        ],
+        "assumed": true,
+        "raw": "4DX"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:25476",
+       "start": "2026-12-07T15:30+01:00",
+       "time": "15:30",
+       "auditoriums": [
+        "Saal 8"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25476&fid=1022370",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:25552",
+       "start": "2026-12-07T17:45+01:00",
+       "time": "17:45",
+       "auditoriums": [
+        "Saal 11"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25552&fid=1022370",
+       "language": {
+        "raw": "FR/de",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:25573",
+       "start": "2026-12-07T17:50+01:00",
+       "time": "17:50",
+       "auditoriums": [
+        "Saal 3"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25573&fid=1022370",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "asterix-le-royaume-de-nubie-asterix-the-kingdom-of-nubia-2026",
      "series_slugs": {}
     },
     {
@@ -498,30 +742,31 @@
      "series_slugs": {}
     },
     {
-     "title": "Behemoth!",
-     "venue_title": "Behemoth!",
+     "title": "Forgotten Island",
+     "venue_title": "Forgotten Island",
      "subtitle": null,
-     "original_title": "Behemoth!",
-     "english_title": "Behemoth!",
+     "original_title": "Forgotten Island",
+     "english_title": "Forgotten Island",
      "kind": "film",
-     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1025175",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1017755",
      "directors": [
-      "Tony Gilroy"
+      "Joel Crawford",
+      "Januel Mercado"
      ],
      "year": 2026,
-     "runtime_min": 127,
+     "runtime_min": 109,
      "country": null,
      "program_films": [],
-     "tmdb_id": 1452168,
+     "tmdb_id": 1465063,
      "tmdb_kind": "movie",
      "original_language": "en",
      "source": "arena",
      "series": [],
      "labels": [],
-     "english": true,
+     "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arena:25440",
@@ -530,13 +775,13 @@
        "auditoriums": [
         "Saal 16"
        ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25440&fid=1025175",
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25440&fid=1017755",
        "language": {
-        "raw": "EN/de,fr",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
         "english_subtitles": false,
-        "english_friendly": true
+        "english_friendly": false
        },
        "format": {
         "format": "dcp",
@@ -550,71 +795,11 @@
        "label": null,
        "last": false,
        "guest": false,
-       "english": true,
-       "curated": false
-      },
-      {
-       "id": "arena:25564",
-       "start": "2026-12-07T17:45+01:00",
-       "time": "17:45",
-       "auditoriums": [
-        "Saal 16"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25564&fid=1025175",
-       "language": {
-        "raw": "EN/de,fr",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      },
-      {
-       "id": "arena:25683",
-       "start": "2026-12-07T20:30+01:00",
-       "time": "20:30",
-       "auditoriums": [
-        "Saal 16"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25683&fid=1025175",
-       "language": {
-        "raw": "EN/de,fr",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
+       "english": false,
        "curated": false
       }
      ],
-     "film_slug": "behemoth-2026",
+     "film_slug": "forgotten-island-2026",
      "series_slugs": {}
     },
     {
@@ -1340,126 +1525,6 @@
      "series_slugs": {}
     },
     {
-     "title": "Astérix - Le Royaume de Nubie (Asterix: The Kingdom of Nubia)",
-     "venue_title": "Astérix - Le Royaume de Nubie",
-     "subtitle": null,
-     "original_title": "Astérix - Le Royaume de Nubie",
-     "english_title": "Asterix: The Kingdom of Nubia",
-     "kind": "film",
-     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1022370",
-     "directors": [
-      "Alexandre Heboyan"
-     ],
-     "year": 2026,
-     "runtime_min": 86,
-     "country": null,
-     "program_films": [],
-     "tmdb_id": 1084728,
-     "tmdb_kind": "movie",
-     "original_language": "fr",
-     "source": "arena",
-     "series": [],
-     "labels": [],
-     "english": false,
-     "curated": false,
-     "curated_reasons": [],
-     "new": true,
-     "screenings": [
-      {
-       "id": "arena:25476",
-       "start": "2026-12-07T15:30+01:00",
-       "time": "15:30",
-       "auditoriums": [
-        "Saal 8"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25476&fid=1022370",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arena:25552",
-       "start": "2026-12-07T17:45+01:00",
-       "time": "17:45",
-       "auditoriums": [
-        "Saal 11"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25552&fid=1022370",
-       "language": {
-        "raw": "FR/de",
-        "description": "French; subtitles: German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arena:25573",
-       "start": "2026-12-07T17:50+01:00",
-       "time": "17:50",
-       "auditoriums": [
-        "Saal 3"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25573&fid=1022370",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ],
-     "film_slug": "asterix-le-royaume-de-nubie-asterix-the-kingdom-of-nubia-2026",
-     "series_slugs": {}
-    },
-    {
      "title": "Spider-Man: Brand New Day",
      "venue_title": "Spider-Man: Brand New Day",
      "subtitle": null,
@@ -1579,6 +1644,96 @@
       }
      ],
      "film_slug": "the-odyssey-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Behemoth!",
+     "venue_title": "Behemoth!",
+     "subtitle": null,
+     "original_title": "Behemoth!",
+     "english_title": "Behemoth!",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1025175",
+     "directors": [
+      "Tony Gilroy"
+     ],
+     "year": 2026,
+     "runtime_min": 127,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1452168,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:25564",
+       "start": "2026-12-07T17:45+01:00",
+       "time": "17:45",
+       "auditoriums": [
+        "Saal 16"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25564&fid=1025175",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "arena:25683",
+       "start": "2026-12-07T20:30+01:00",
+       "time": "20:30",
+       "auditoriums": [
+        "Saal 16"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25683&fid=1025175",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "behemoth-2026",
      "series_slugs": {}
     },
     {
@@ -1876,7 +2031,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arena:25737",
@@ -2493,7 +2648,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arthouse:2328965",
@@ -2613,7 +2768,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arthouse:2328964",
@@ -2673,7 +2828,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arthouse:2328971",
@@ -2733,7 +2888,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arthouse:2328963",
@@ -2800,7 +2955,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arthouse:2328843",
@@ -2860,7 +3015,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arthouse:2328838",
@@ -3162,7 +3317,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arthouse:2328840",
@@ -3229,7 +3384,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3347773",
@@ -4140,7 +4295,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3348268",
@@ -4441,7 +4596,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3348147",
@@ -4531,7 +4686,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3348322",
@@ -4741,7 +4896,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3348022",
@@ -5022,7 +5177,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3348604",
@@ -5112,7 +5267,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3348727",
@@ -5473,7 +5628,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3348740",
@@ -6750,7 +6905,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3348889",
@@ -7582,7 +7737,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "riffraff_houdini:2330938",
@@ -7786,7 +7941,7 @@
       "rep",
       "special"
      ],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "riffraff_houdini:2330939",
@@ -7846,7 +8001,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "riffraff_houdini:2330954",

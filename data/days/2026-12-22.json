@@ -966,6 +966,76 @@
    ]
   },
   {
+   "name": "Riffraff",
+   "operator": "Neugass Kino",
+   "address": null,
+   "listings": [
+    {
+     "title": "花緑青が明ける日に (A New Dawn)",
+     "venue_title": "A New Dawn",
+     "subtitle": null,
+     "original_title": "花緑青が明ける日に",
+     "english_title": "A New Dawn",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/a-new-dawn.html",
+     "directors": [
+      "Yoshitoshi Shinomiya"
+     ],
+     "year": 2026,
+     "runtime_min": 76,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1279865,
+     "tmdb_kind": "movie",
+     "original_language": "ja",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [
+      "Special"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2332638",
+       "start": "2026-12-22T20:40+01:00",
+       "time": "20:40",
+       "auditoriums": [
+        "Riffraff 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/a-new-dawn.html?city=zurich&show=2332638#tickets",
+       "language": {
+        "raw": "ja/de",
+        "description": "Japanese; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": "Special",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "series_slugs": {}
+    }
+   ]
+  },
+  {
    "name": "Xenix",
    "operator": "Xenix",
    "address": null,

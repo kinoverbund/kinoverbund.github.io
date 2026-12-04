@@ -25,7 +25,7 @@
    "english": false,
    "curated": false,
    "curated_reasons": [],
-   "new": true,
+   "new": false,
    "film_slug": "asterix-le-royaume-de-nubie-asterix-the-kingdom-of-nubia-2026",
    "series_slugs": {},
    "venue": "blue Abaton",
@@ -523,7 +523,7 @@
    "english": false,
    "curated": false,
    "curated_reasons": [],
-   "new": true,
+   "new": false,
    "film_slug": "asterix-le-royaume-de-nubie-asterix-the-kingdom-of-nubia-2026",
    "series_slugs": {},
    "venue": "blue Capitol",
@@ -1009,7 +1009,7 @@
    "english": false,
    "curated": false,
    "curated_reasons": [],
-   "new": true,
+   "new": false,
    "film_slug": "asterix-le-royaume-de-nubie-asterix-the-kingdom-of-nubia-2026",
    "series_slugs": {},
    "venue": "Arena Sihlcity",
@@ -1582,6 +1582,68 @@
      "date": "2026-12-07",
      "screenings": [
       {
+       "id": "arena:25764",
+       "start": "2026-12-07T14:00+01:00",
+       "time": "14:00",
+       "auditoriums": [
+        "Saal 7"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25764&fid=1022370",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:25763",
+       "start": "2026-12-07T14:30+01:00",
+       "time": "14:30",
+       "auditoriums": [
+        "Saal 10"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25763&fid=1022370",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [
+         "4dx"
+        ],
+        "assumed": true,
+        "raw": "4DX"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
        "id": "arena:25476",
        "start": "2026-12-07T15:30+01:00",
        "time": "15:30",
@@ -2073,7 +2135,7 @@
    "english": false,
    "curated": false,
    "curated_reasons": [],
-   "new": true,
+   "new": false,
    "film_slug": "asterix-le-royaume-de-nubie-asterix-the-kingdom-of-nubia-2026",
    "series_slugs": {},
    "venue": "Houdini",
@@ -2349,7 +2411,7 @@
    "english": false,
    "curated": false,
    "curated_reasons": [],
-   "new": true,
+   "new": false,
    "film_slug": "asterix-le-royaume-de-nubie-asterix-the-kingdom-of-nubia-2026",
    "series_slugs": {},
    "venue": "KINOKONI Zürich",

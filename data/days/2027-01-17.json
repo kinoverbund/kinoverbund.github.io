@@ -7,6 +7,69 @@
    "address": null,
    "listings": [
     {
+     "title": "Don't Let the Sun",
+     "venue_title": "Don't Let the Sun",
+     "subtitle": null,
+     "original_title": "Don't Let the Sun",
+     "english_title": "Don't Let the Sun",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/dont-let-the-sun.html",
+     "directors": [
+      "Jacqueline Zünd"
+     ],
+     "year": 2025,
+     "runtime_min": 99,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1437612,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [
+      "Special"
+     ],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2332777",
+       "start": "2027-01-17T11:00+01:00",
+       "time": "11:00",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/dont-let-the-sun.html?city=zurich&show=2332777#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": "Special",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "series_slugs": {}
+    },
+    {
      "title": "The Debut",
      "venue_title": "The Debut",
      "subtitle": null,
@@ -112,7 +175,7 @@
       "rep",
       "special"
      ],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "xenix:bye-bye-tiberias@2027-01-17T12:00:00",
@@ -179,7 +242,7 @@
       "venue",
       "rep"
      ],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "xenix:schellen-ursli@2027-01-17T14:15:00",
@@ -246,7 +309,7 @@
       "venue",
       "special"
      ],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "xenix:-voix-basse@2027-01-17T17:00:00",

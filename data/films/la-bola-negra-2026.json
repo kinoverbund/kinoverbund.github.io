@@ -31,71 +31,6 @@
    "venue": "Arthouse Movie",
    "dates": [
     {
-     "date": "2026-11-26",
-     "screenings": [
-      {
-       "id": "arthouse:2325946",
-       "start": "2026-11-26T13:45+01:00",
-       "time": "13:45",
-       "auditoriums": [
-        "Movie 2"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2325946",
-       "language": {
-        "raw": "Sp/d,f",
-        "description": "Spanish; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arthouse:2325945",
-       "start": "2026-11-26T17:00+01:00",
-       "time": "17:00",
-       "auditoriums": [
-        "Movie 2"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2325945",
-       "language": {
-        "raw": "Sp/d,f",
-        "description": "Spanish; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
      "date": "2026-11-27",
      "screenings": [
       {
@@ -552,101 +487,6 @@
    "series_slugs": {},
    "venue": "Riffraff",
    "dates": [
-    {
-     "date": "2026-11-26",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2324544",
-       "start": "2026-11-26T14:00+01:00",
-       "time": "14:00",
-       "auditoriums": [
-        "Riffraff 3"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/la-bola-negra.html?city=zurich&show=2324544#tickets",
-       "language": {
-        "raw": "ov/de,fr",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "riffraff_houdini:2324543",
-       "start": "2026-11-26T17:10+01:00",
-       "time": "17:10",
-       "auditoriums": [
-        "Riffraff 3"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/la-bola-negra.html?city=zurich&show=2324543#tickets",
-       "language": {
-        "raw": "ov/de,fr",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "riffraff_houdini:2324542",
-       "start": "2026-11-26T20:20+01:00",
-       "time": "20:20",
-       "auditoriums": [
-        "Riffraff 3"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/la-bola-negra.html?city=zurich&show=2324542#tickets",
-       "language": {
-        "raw": "ov/de,fr",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-11-27",
      "screenings": [
@@ -1911,19 +1751,17 @@
    "new": false,
    "film_slug": "la-bola-negra-2026",
    "series_slugs": {},
-   "venue": "Arthouse Piccadilly",
+   "venue": "Arthouse Le Paris",
    "dates": [
     {
-     "date": "2026-11-26",
+     "date": "2026-11-27",
      "screenings": [
       {
-       "id": "arthouse:2326080",
-       "start": "2026-11-26T20:30+01:00",
-       "time": "20:30",
-       "auditoriums": [
-        "Piccadilly 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2326080",
+       "id": "arthouse:2325638",
+       "start": "2026-11-27T20:15+01:00",
+       "time": "20:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2325638",
        "language": {
         "raw": "Sp/d,f",
         "description": "Spanish; subtitles: German, French",
@@ -1948,6 +1786,136 @@
       }
      ]
     },
+    {
+     "date": "2026-11-28",
+     "screenings": [
+      {
+       "id": "arthouse:2325642",
+       "start": "2026-11-28T20:15+01:00",
+       "time": "20:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2325642",
+       "language": {
+        "raw": "Sp/d,f",
+        "description": "Spanish; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "screenings": [
+      {
+       "id": "arthouse:2325646",
+       "start": "2026-11-29T20:15+01:00",
+       "time": "20:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2325646",
+       "language": {
+        "raw": "Sp/d,f",
+        "description": "Spanish; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "screenings": [
+      {
+       "id": "arthouse:2325650",
+       "start": "2026-11-30T20:15+01:00",
+       "time": "20:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2325650",
+       "language": {
+        "raw": "Sp/d,f",
+        "description": "Spanish; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "LA BOLA NEGRA",
+   "venue_title": "La bola negra",
+   "subtitle": null,
+   "original_title": "La bola negra",
+   "english_title": "LA BOLA NEGRA",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/la-bola-negra",
+   "directors": [
+    "Javier Calvo, Javier Ambrossi"
+   ],
+   "year": 2026,
+   "runtime_min": 160,
+   "country": "Spanien",
+   "program_films": [],
+   "tmdb_id": 1422041,
+   "tmdb_kind": "movie",
+   "original_language": "es",
+   "source": "arthouse",
+   "series": [],
+   "labels": [],
+   "english": false,
+   "curated": false,
+   "curated_reasons": [],
+   "new": false,
+   "film_slug": "la-bola-negra-2026",
+   "series_slugs": {},
+   "venue": "Arthouse Piccadilly",
+   "dates": [
     {
      "date": "2026-12-01",
      "screenings": [
@@ -2239,169 +2207,6 @@
         "Piccadilly 1"
        ],
        "ticket_url": "https://arthouse.ch/tickets/2328859",
-       "language": {
-        "raw": "Sp/d,f",
-        "description": "Spanish; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "LA BOLA NEGRA",
-   "venue_title": "La bola negra",
-   "subtitle": null,
-   "original_title": "La bola negra",
-   "english_title": "LA BOLA NEGRA",
-   "kind": "film",
-   "film_url": "https://arthouse.ch/movies/la-bola-negra",
-   "directors": [
-    "Javier Calvo, Javier Ambrossi"
-   ],
-   "year": 2026,
-   "runtime_min": 160,
-   "country": "Spanien",
-   "program_films": [],
-   "tmdb_id": 1422041,
-   "tmdb_kind": "movie",
-   "original_language": "es",
-   "source": "arthouse",
-   "series": [],
-   "labels": [],
-   "english": false,
-   "curated": false,
-   "curated_reasons": [],
-   "new": false,
-   "film_slug": "la-bola-negra-2026",
-   "series_slugs": {},
-   "venue": "Arthouse Le Paris",
-   "dates": [
-    {
-     "date": "2026-11-27",
-     "screenings": [
-      {
-       "id": "arthouse:2325638",
-       "start": "2026-11-27T20:15+01:00",
-       "time": "20:15",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2325638",
-       "language": {
-        "raw": "Sp/d,f",
-        "description": "Spanish; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-11-28",
-     "screenings": [
-      {
-       "id": "arthouse:2325642",
-       "start": "2026-11-28T20:15+01:00",
-       "time": "20:15",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2325642",
-       "language": {
-        "raw": "Sp/d,f",
-        "description": "Spanish; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "screenings": [
-      {
-       "id": "arthouse:2325646",
-       "start": "2026-11-29T20:15+01:00",
-       "time": "20:15",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2325646",
-       "language": {
-        "raw": "Sp/d,f",
-        "description": "Spanish; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-11-30",
-     "screenings": [
-      {
-       "id": "arthouse:2325650",
-       "start": "2026-11-30T20:15+01:00",
-       "time": "20:15",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2325650",
        "language": {
         "raw": "Sp/d,f",
         "description": "Spanish; subtitles: German, French",
