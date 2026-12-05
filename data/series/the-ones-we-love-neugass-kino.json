@@ -1,12 +1,12 @@
 {
  "name": "The Ones We Love",
  "venues": [
-  "Riffraff",
-  "Houdini"
+  "Houdini",
+  "Riffraff"
  ],
  "links": {
-  "Riffraff": "https://www.theoneswelove.ch/cinemas/riffraff-zuerich",
-  "Houdini": "https://www.theoneswelove.ch/cinemas/houdini-zuerich"
+  "Houdini": "https://www.theoneswelove.ch/cinemas/houdini-zuerich",
+  "Riffraff": "https://www.theoneswelove.ch/cinemas/riffraff-zuerich"
  },
  "about": {
   "text": "Have you always wanted to see your favorite movie on the big screen? Did you miss the official theatrical release of “Fight Club” because you were still in diapers? Or do you simply want to see classic films and audience favorites in the theater instead of at home on your laptop screen? With The Ones We Love, that’s now possible! Vote for the movie you’d like to see in the theater or suggest movies yourself—we regularly screen the movies with the most votes! You can find more info and the current poll on The Ones We Love.",
@@ -16,120 +16,6 @@
   "translated": true
  },
  "films": [
-  {
-   "title": "부산행 (Train to Busan)",
-   "venue_title": "Train to Busan",
-   "subtitle": null,
-   "original_title": "부산행",
-   "english_title": "Train to Busan",
-   "kind": "film",
-   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/train-to-busan.html",
-   "directors": [
-    "Sang-ho Yeon"
-   ],
-   "year": 2016,
-   "runtime_min": 118,
-   "country": null,
-   "program_films": [],
-   "tmdb_id": 396535,
-   "tmdb_kind": "movie",
-   "original_language": "ko",
-   "source": "riffraff_houdini",
-   "series": [
-    "The Ones We Love"
-   ],
-   "labels": [
-    "The Ones We Love"
-   ],
-   "english": false,
-   "curated": true,
-   "curated_reasons": [
-    "one venue",
-    "rep",
-    "special"
-   ],
-   "new": false,
-   "series_slugs": {
-    "The Ones We Love": "the-ones-we-love-neugass-kino"
-   },
-   "venue": "Riffraff",
-   "dates": [
-    {
-     "date": "2026-11-27",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2279952",
-       "start": "2026-11-27T23:00+01:00",
-       "time": "23:00",
-       "auditoriums": [
-        "Riffraff 1"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/train-to-busan.html?city=zurich&show=2279952#tickets",
-       "language": {
-        "raw": "ko/de",
-        "description": "Korean; subtitles: German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "The Ones We Love"
-       ],
-       "label": "The Ones We Love",
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": true
-      }
-     ]
-    },
-    {
-     "date": "2026-11-28",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2279959",
-       "start": "2026-11-28T23:00+01:00",
-       "time": "23:00",
-       "auditoriums": [
-        "Riffraff 1"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/train-to-busan.html?city=zurich&show=2279959#tickets",
-       "language": {
-        "raw": "ko/de",
-        "description": "Korean; subtitles: German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "The Ones We Love"
-       ],
-       "label": "The Ones We Love",
-       "last": true,
-       "guest": false,
-       "english": false,
-       "curated": true
-      }
-     ]
-    }
-   ]
-  },
   {
    "title": "How to Train Your Dragon",
    "venue_title": "Drachenzähmen leicht gemacht",
@@ -283,6 +169,83 @@
    ]
   },
   {
+   "title": "부산행 (Train to Busan)",
+   "venue_title": "Train to Busan",
+   "subtitle": null,
+   "original_title": "부산행",
+   "english_title": "Train to Busan",
+   "kind": "film",
+   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/train-to-busan.html",
+   "directors": [
+    "Sang-ho Yeon"
+   ],
+   "year": 2016,
+   "runtime_min": 118,
+   "country": null,
+   "program_films": [],
+   "tmdb_id": 396535,
+   "tmdb_kind": "movie",
+   "original_language": "ko",
+   "source": "riffraff_houdini",
+   "series": [
+    "The Ones We Love"
+   ],
+   "labels": [
+    "The Ones We Love"
+   ],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "one venue",
+    "rep",
+    "special"
+   ],
+   "new": false,
+   "series_slugs": {
+    "The Ones We Love": "the-ones-we-love-neugass-kino"
+   },
+   "venue": "Riffraff",
+   "dates": [
+    {
+     "date": "2026-11-28",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2279959",
+       "start": "2026-11-28T23:00+01:00",
+       "time": "23:00",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/train-to-busan.html?city=zurich&show=2279959#tickets",
+       "language": {
+        "raw": "ko/de",
+        "description": "Korean; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "The Ones We Love"
+       ],
+       "label": "The Ones We Love",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "The Rocky Horror Picture Show",
    "venue_title": "The Rocky Horror Picture Show",
    "subtitle": null,
@@ -383,7 +346,7 @@
         "The Ones We Love"
        ],
        "label": "The Ones We Love",
-       "last": false,
+       "last": true,
        "guest": false,
        "english": true,
        "curated": true
@@ -767,7 +730,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "film_slug": "it-s-a-wonderful-life-1946",
    "series_slugs": {
     "The Ones We Love": "the-ones-we-love-neugass-kino"
@@ -876,7 +839,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "film_slug": "home-alone-1990",
    "series_slugs": {
     "The Ones We Love": "the-ones-we-love-neugass-kino"
@@ -1027,7 +990,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "film_slug": "it-s-a-wonderful-life-1946",
    "series_slugs": {
     "The Ones We Love": "the-ones-we-love-neugass-kino"
@@ -1440,7 +1403,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "film_slug": "arrival-2016",
    "series_slugs": {
     "The Ones We Love": "the-ones-we-love-neugass-kino"
@@ -1549,7 +1512,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "film_slug": "paddington-2-2017",
    "series_slugs": {
     "The Ones We Love": "the-ones-we-love-neugass-kino"

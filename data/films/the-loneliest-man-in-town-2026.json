@@ -32,41 +32,6 @@
    "venue": "Houdini",
    "dates": [
     {
-     "date": "2026-11-27",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2325498",
-       "start": "2026-11-27T13:50+01:00",
-       "time": "13:50",
-       "auditoriums": [
-        "Houdini 3"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/the-loneliest-man-in-town.html?city=zurich&show=2325498#tickets",
-       "language": {
-        "raw": "de/en",
-        "description": "German; subtitles: English",
-        "english_audio": false,
-        "english_subtitles": true,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ]
-    },
-    {
      "date": "2026-11-28",
      "screenings": [
       {
@@ -504,7 +469,7 @@
        "note_lang": null,
        "series": [],
        "label": null,
-       "last": false,
+       "last": true,
        "guest": false,
        "english": true,
        "curated": false
