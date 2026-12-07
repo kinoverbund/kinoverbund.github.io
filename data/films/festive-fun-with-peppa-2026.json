@@ -3,13 +3,16 @@
  "venues": [
   {
    "title": "Festive Fun with Peppa",
-   "venue_title": "Festive Fun with Peppa Cinema Experience",
+   "venue_title": "Festtagsspass mit Peppa",
    "subtitle": null,
    "original_title": "Festive Fun with Peppa",
    "english_title": "Festive Fun with Peppa",
    "kind": "film",
-   "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1025403",
-   "directors": [],
+   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html",
+   "directors": [
+    "Neville Astley",
+    "Mark Baker"
+   ],
    "year": 2026,
    "runtime_min": 60,
    "country": null,
@@ -17,7 +20,7 @@
    "tmdb_id": 1778515,
    "tmdb_kind": "movie",
    "original_language": "en",
-   "source": "arena",
+   "source": "riffraff_houdini",
    "series": [],
    "labels": [],
    "english": false,
@@ -26,21 +29,21 @@
    "new": false,
    "film_slug": "festive-fun-with-peppa-2026",
    "series_slugs": {},
-   "venue": "Arena Sihlcity",
+   "venue": "Houdini",
    "dates": [
     {
-     "date": "2026-11-29",
+     "date": "2026-11-30",
      "screenings": [
       {
-       "id": "arena:24951",
-       "start": "2026-11-29T10:50+01:00",
-       "time": "10:50",
+       "id": "riffraff_houdini:2324998",
+       "start": "2026-11-30T13:30+01:00",
+       "time": "13:30",
        "auditoriums": [
-        "Saal 12"
+        "Houdini 1"
        ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=24951&fid=1025403",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2324998#tickets",
        "language": {
-        "raw": "DE",
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -60,17 +63,127 @@
        "guest": false,
        "english": false,
        "curated": false
-      },
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "screenings": [
       {
-       "id": "arena:24988",
-       "start": "2026-11-29T13:35+01:00",
-       "time": "13:35",
+       "id": "riffraff_houdini:2325224",
+       "start": "2026-12-01T13:30+01:00",
+       "time": "13:30",
        "auditoriums": [
-        "Saal 12"
+        "Houdini 1"
        ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=24988&fid=1025403",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2325224#tickets",
        "language": {
-        "raw": "DE",
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2325277",
+       "start": "2026-12-02T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Houdini 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2325277#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2330772",
+       "start": "2026-12-03T12:00+01:00",
+       "time": "12:00",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330772#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2330820",
+       "start": "2026-12-04T12:00+01:00",
+       "time": "12:00",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330820#tickets",
+       "language": {
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -97,45 +210,15 @@
      "date": "2026-12-05",
      "screenings": [
       {
-       "id": "arena:25365",
-       "start": "2026-12-05T10:50+01:00",
-       "time": "10:50",
+       "id": "riffraff_houdini:2330866",
+       "start": "2026-12-05T12:00+01:00",
+       "time": "12:00",
        "auditoriums": [
-        "Saal 12"
+        "Houdini 4"
        ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25365&fid=1025403",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330866#tickets",
        "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arena:25400",
-       "start": "2026-12-05T13:35+01:00",
-       "time": "13:35",
-       "auditoriums": [
-        "Saal 12"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25400&fid=1025403",
-       "language": {
-        "raw": "DE",
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -162,15 +245,15 @@
      "date": "2026-12-06",
      "screenings": [
       {
-       "id": "arena:25366",
-       "start": "2026-12-06T10:50+01:00",
-       "time": "10:50",
+       "id": "riffraff_houdini:2330912",
+       "start": "2026-12-06T12:00+01:00",
+       "time": "12:00",
        "auditoriums": [
-        "Saal 12"
+        "Houdini 4"
        ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25366&fid=1025403",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330912#tickets",
        "language": {
-        "raw": "DE",
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -190,17 +273,57 @@
        "guest": false,
        "english": false,
        "curated": false
-      },
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "screenings": [
       {
-       "id": "arena:25401",
-       "start": "2026-12-06T13:35+01:00",
-       "time": "13:35",
+       "id": "riffraff_houdini:2330958",
+       "start": "2026-12-07T12:00+01:00",
+       "time": "12:00",
        "auditoriums": [
-        "Saal 12"
+        "Houdini 4"
        ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25401&fid=1025403",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330958#tickets",
        "language": {
-        "raw": "DE",
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2330610",
+       "start": "2026-12-08T12:00+01:00",
+       "time": "12:00",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330610#tickets",
+       "language": {
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -227,15 +350,15 @@
      "date": "2026-12-09",
      "screenings": [
       {
-       "id": "arena:25399",
-       "start": "2026-12-09T13:35+01:00",
-       "time": "13:35",
+       "id": "riffraff_houdini:2331004",
+       "start": "2026-12-09T12:00+01:00",
+       "time": "12:00",
        "auditoriums": [
-        "Saal 12"
+        "Houdini 4"
        ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25399&fid=1025403",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2331004#tickets",
        "language": {
-        "raw": "DE",
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -246,70 +369,6 @@
         "presentation": [],
         "assumed": true,
         "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": true,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Festive Fun with Peppa",
-   "venue_title": "Festtagsspass mit Peppa – Das Kinoerlebnis",
-   "subtitle": null,
-   "original_title": "Festive Fun with Peppa",
-   "english_title": "Festive Fun with Peppa",
-   "kind": "film",
-   "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/festtagsspass-mit-peppa-das-kinoerlebnis",
-   "directors": [],
-   "year": 2026,
-   "runtime_min": 60,
-   "country": null,
-   "program_films": [],
-   "tmdb_id": 1778515,
-   "tmdb_kind": "movie",
-   "original_language": "en",
-   "source": "kinokoni",
-   "series": [],
-   "labels": [],
-   "english": false,
-   "curated": false,
-   "curated_reasons": [],
-   "new": false,
-   "film_slug": "festive-fun-with-peppa-2026",
-   "series_slugs": {},
-   "venue": "KINOKONI Zürich",
-   "dates": [
-    {
-     "date": "2026-11-29",
-     "screenings": [
-      {
-       "id": "kinokoni:50-10452",
-       "start": "2026-11-29T12:00+01:00",
-       "time": "12:00",
-       "auditoriums": [
-        "Saal2"
-       ],
-       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10452/seats",
-       "language": {
-        "raw": "Deutsch",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
        },
        "note": null,
        "note_lang": null,
@@ -351,71 +410,6 @@
    "series_slugs": {},
    "venue": "blue Abaton",
    "dates": [
-    {
-     "date": "2026-11-29",
-     "screenings": [
-      {
-       "id": "bluecinema:3346161",
-       "start": "2026-11-29T12:50+01:00",
-       "time": "12:50",
-       "auditoriums": [
-        "Abaton 6"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3346161/seating",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "bluecinema:3346160",
-       "start": "2026-11-29T16:25+01:00",
-       "time": "16:25",
-       "auditoriums": [
-        "Abaton 6"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3346160/seating",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-11-30",
      "screenings": [
@@ -800,16 +794,13 @@
   },
   {
    "title": "Festive Fun with Peppa",
-   "venue_title": "Festtagsspass mit Peppa",
+   "venue_title": "Festive Fun with Peppa Cinema Experience",
    "subtitle": null,
    "original_title": "Festive Fun with Peppa",
    "english_title": "Festive Fun with Peppa",
    "kind": "film",
-   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html",
-   "directors": [
-    "Neville Astley",
-    "Mark Baker"
-   ],
+   "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1025403",
+   "directors": [],
    "year": 2026,
    "runtime_min": 60,
    "country": null,
@@ -817,7 +808,7 @@
    "tmdb_id": 1778515,
    "tmdb_kind": "movie",
    "original_language": "en",
-   "source": "riffraff_houdini",
+   "source": "arena",
    "series": [],
    "labels": [],
    "english": false,
@@ -826,231 +817,51 @@
    "new": false,
    "film_slug": "festive-fun-with-peppa-2026",
    "series_slugs": {},
-   "venue": "Houdini",
+   "venue": "Arena Sihlcity",
    "dates": [
-    {
-     "date": "2026-11-29",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2325379",
-       "start": "2026-11-29T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Houdini 1"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2325379#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-11-30",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2324998",
-       "start": "2026-11-30T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Houdini 1"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2324998#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2325224",
-       "start": "2026-12-01T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Houdini 1"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2325224#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2325277",
-       "start": "2026-12-02T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Houdini 1"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2325277#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2330772",
-       "start": "2026-12-03T12:00+01:00",
-       "time": "12:00",
-       "auditoriums": [
-        "Houdini 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330772#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2330820",
-       "start": "2026-12-04T12:00+01:00",
-       "time": "12:00",
-       "auditoriums": [
-        "Houdini 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330820#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-05",
      "screenings": [
       {
-       "id": "riffraff_houdini:2330866",
-       "start": "2026-12-05T12:00+01:00",
-       "time": "12:00",
+       "id": "arena:25365",
+       "start": "2026-12-05T10:50+01:00",
+       "time": "10:50",
        "auditoriums": [
-        "Houdini 4"
+        "Saal 12"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330866#tickets",
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25365&fid=1025403",
        "language": {
-        "raw": "de",
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:25400",
+       "start": "2026-12-05T13:35+01:00",
+       "time": "13:35",
+       "auditoriums": [
+        "Saal 12"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25400&fid=1025403",
+       "language": {
+        "raw": "DE",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -1077,15 +888,15 @@
      "date": "2026-12-06",
      "screenings": [
       {
-       "id": "riffraff_houdini:2330912",
-       "start": "2026-12-06T12:00+01:00",
-       "time": "12:00",
+       "id": "arena:25366",
+       "start": "2026-12-06T10:50+01:00",
+       "time": "10:50",
        "auditoriums": [
-        "Houdini 4"
+        "Saal 12"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330912#tickets",
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25366&fid=1025403",
        "language": {
-        "raw": "de",
+        "raw": "DE",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -1105,57 +916,17 @@
        "guest": false,
        "english": false,
        "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "screenings": [
+      },
       {
-       "id": "riffraff_houdini:2330958",
-       "start": "2026-12-07T12:00+01:00",
-       "time": "12:00",
+       "id": "arena:25401",
+       "start": "2026-12-06T13:35+01:00",
+       "time": "13:35",
        "auditoriums": [
-        "Houdini 4"
+        "Saal 12"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330958#tickets",
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25401&fid=1025403",
        "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2330610",
-       "start": "2026-12-08T12:00+01:00",
-       "time": "12:00",
-       "auditoriums": [
-        "Houdini 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2330610#tickets",
-       "language": {
-        "raw": "de",
+        "raw": "DE",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -1182,15 +953,15 @@
      "date": "2026-12-09",
      "screenings": [
       {
-       "id": "riffraff_houdini:2331004",
-       "start": "2026-12-09T12:00+01:00",
-       "time": "12:00",
+       "id": "arena:25399",
+       "start": "2026-12-09T13:35+01:00",
+       "time": "13:35",
        "auditoriums": [
-        "Houdini 4"
+        "Saal 12"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2331004#tickets",
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25399&fid=1025403",
        "language": {
-        "raw": "de",
+        "raw": "DE",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -1206,7 +977,7 @@
        "note_lang": null,
        "series": [],
        "label": null,
-       "last": false,
+       "last": true,
        "guest": false,
        "english": false,
        "curated": false

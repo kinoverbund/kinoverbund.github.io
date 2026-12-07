@@ -1,33 +1,26 @@
 {
- "generated_at": "2026-12-06T04:40:35+01:00",
- "today": "2026-12-06",
+ "generated_at": "2026-12-07T04:42:11+01:00",
+ "today": "2026-12-07",
  "days": [
-  {
-   "date": "2026-11-29",
-   "screenings": 252,
-   "english": 104,
-   "curated": 24,
-   "film": 0
-  },
   {
    "date": "2026-11-30",
    "screenings": 199,
    "english": 101,
-   "curated": 16,
+   "curated": 18,
    "film": 0
   },
   {
    "date": "2026-12-01",
    "screenings": 200,
    "english": 102,
-   "curated": 18,
+   "curated": 20,
    "film": 0
   },
   {
    "date": "2026-12-02",
    "screenings": 216,
    "english": 99,
-   "curated": 18,
+   "curated": 19,
    "film": 0
   },
   {
@@ -41,42 +34,42 @@
    "date": "2026-12-04",
    "screenings": 208,
    "english": 103,
-   "curated": 13,
+   "curated": 14,
    "film": 0
   },
   {
    "date": "2026-12-05",
    "screenings": 254,
    "english": 111,
-   "curated": 16,
+   "curated": 17,
    "film": 0
   },
   {
    "date": "2026-12-06",
    "screenings": 253,
    "english": 112,
-   "curated": 20,
+   "curated": 21,
    "film": 0
   },
   {
    "date": "2026-12-07",
    "screenings": 200,
    "english": 98,
-   "curated": 9,
+   "curated": 10,
    "film": 0
   },
   {
    "date": "2026-12-08",
    "screenings": 188,
    "english": 85,
-   "curated": 11,
+   "curated": 12,
    "film": 1
   },
   {
    "date": "2026-12-09",
    "screenings": 215,
    "english": 100,
-   "curated": 12,
+   "curated": 13,
    "film": 0
   },
   {
@@ -559,31 +552,31 @@
  "sources": {
   "arena": {
    "ok": true,
-   "run_at": "2026-12-06T03:32:06+00:00"
+   "run_at": "2026-12-07T03:32:13+00:00"
   },
   "arthouse": {
    "ok": true,
-   "run_at": "2026-12-06T03:33:09+00:00"
+   "run_at": "2026-12-07T03:33:19+00:00"
   },
   "bluecinema": {
    "ok": true,
-   "run_at": "2026-12-06T03:34:33+00:00"
+   "run_at": "2026-12-07T03:34:50+00:00"
   },
   "filmstelle": {
    "ok": true,
-   "run_at": "2026-12-06T03:38:54+00:00"
+   "run_at": "2026-12-07T03:40:16+00:00"
   },
   "kinokoni": {
    "ok": true,
-   "run_at": "2026-12-06T03:38:57+00:00"
+   "run_at": "2026-12-07T03:40:19+00:00"
   },
   "riffraff_houdini": {
    "ok": true,
-   "run_at": "2026-12-06T03:38:58+00:00"
+   "run_at": "2026-12-07T03:40:20+00:00"
   },
   "xenix": {
    "ok": true,
-   "run_at": "2026-12-06T03:40:11+00:00"
+   "run_at": "2026-12-07T03:41:41+00:00"
   }
  },
  "venues": [
@@ -595,11 +588,10 @@
    "website": "https://www.arena.ch",
    "formats": [
     "dcp",
-    "4dx",
-    "onyx"
+    "onyx",
+    "4dx"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -614,7 +606,6 @@
     "2026-12-15"
    ],
    "screenings": {
-    "2026-11-29": 74,
     "2026-11-30": 50,
     "2026-12-01": 50,
     "2026-12-02": 60,
@@ -645,7 +636,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -666,7 +656,6 @@
     "2026-12-31"
    ],
    "screenings": {
-    "2026-11-29": 4,
     "2026-11-30": 4,
     "2026-12-01": 4,
     "2026-12-02": 4,
@@ -695,7 +684,7 @@
     {
      "name": "LunchKino",
      "slug": "lunchkino-arthouse",
-     "first": "2026-11-29",
+     "first": "2026-11-30",
      "last": "2026-12-16"
     },
     {
@@ -716,7 +705,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -740,7 +728,6 @@
     "2027-04-16"
    ],
    "screenings": {
-    "2026-11-29": 9,
     "2026-11-30": 6,
     "2026-12-01": 7,
     "2026-12-02": 7,
@@ -811,7 +798,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -834,7 +820,6 @@
     "2027-06-19"
    ],
    "screenings": {
-    "2026-11-29": 9,
     "2026-11-30": 8,
     "2026-12-01": 8,
     "2026-12-02": 8,
@@ -891,12 +876,11 @@
    "formats": [
     "dcp",
     "4dx",
-    "3d",
     "imax",
+    "3d",
     "infinity-vision"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -919,7 +903,6 @@
     "2026-12-23"
    ],
    "screenings": {
-    "2026-11-29": 50,
     "2026-11-30": 36,
     "2026-12-01": 36,
     "2026-12-02": 36,
@@ -948,26 +931,26 @@
    "since": null,
    "series": [
     {
-     "name": "Christmas",
-     "slug": "christmas-blue-cinema",
-     "first": "2026-11-29",
-     "last": "2026-12-13"
-    },
-    {
-     "name": "Kinolino",
-     "slug": "kinolino-blue-cinema",
-     "first": "2026-11-29",
-     "last": "2026-12-20"
-    },
-    {
      "name": "Hello Family",
      "slug": "hello-family-blue-cinema",
      "first": "2026-12-05",
      "last": "2026-12-06"
     },
     {
+     "name": "Christmas",
+     "slug": "christmas-blue-cinema",
+     "first": "2026-12-06",
+     "last": "2026-12-13"
+    },
+    {
      "name": "Christmas Kinolino",
      "slug": "christmas-kinolino-blue-cinema",
+     "first": "2026-12-20",
+     "last": "2026-12-20"
+    },
+    {
+     "name": "Kinolino",
+     "slug": "kinolino-blue-cinema",
      "first": "2026-12-20",
      "last": "2026-12-20"
     }
@@ -983,7 +966,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -998,7 +980,6 @@
     "2026-12-23"
    ],
    "screenings": {
-    "2026-11-29": 24,
     "2026-11-30": 24,
     "2026-12-01": 24,
     "2026-12-02": 24,
@@ -1036,7 +1017,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -1058,7 +1038,6 @@
     "2026-12-23"
    ],
    "screenings": {
-    "2026-11-29": 12,
     "2026-11-30": 11,
     "2026-12-01": 12,
     "2026-12-02": 12,
@@ -1096,7 +1075,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -1117,7 +1095,6 @@
     "2026-12-23"
    ],
    "screenings": {
-    "2026-11-29": 6,
     "2026-11-30": 6,
     "2026-12-01": 5,
     "2026-12-02": 6,
@@ -1195,7 +1172,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -1225,7 +1201,6 @@
     "2027-01-27"
    ],
    "screenings": {
-    "2026-11-29": 26,
     "2026-11-30": 26,
     "2026-12-01": 25,
     "2026-12-02": 26,
@@ -1261,15 +1236,9 @@
    "since": 2014,
    "series": [
     {
-     "name": "Movie Fight Club",
-     "slug": "movie-fight-club-neugass-kino",
-     "first": "2026-11-29",
-     "last": "2026-11-29"
-    },
-    {
      "name": "The Ones We Love",
      "slug": "the-ones-we-love-neugass-kino",
-     "first": "2026-11-29",
+     "first": "2026-12-02",
      "last": "2027-01-27"
     }
    ]
@@ -1284,7 +1253,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -1307,7 +1275,6 @@
     "2027-01-20"
    ],
    "screenings": {
-    "2026-11-29": 21,
     "2026-11-30": 12,
     "2026-12-01": 12,
     "2026-12-02": 18,
@@ -1365,7 +1332,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -1402,7 +1368,6 @@
     "2027-03-28"
    ],
    "screenings": {
-    "2026-11-29": 13,
     "2026-11-30": 14,
     "2026-12-01": 14,
     "2026-12-02": 12,
@@ -1447,7 +1412,7 @@
     {
      "name": "Sneaky Sunday",
      "slug": "sneaky-sunday-neugass-kino",
-     "first": "2026-11-29",
+     "first": "2026-12-06",
      "last": "2027-01-24"
     },
     {
@@ -1476,7 +1441,6 @@
     "35mm"
    ],
    "dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -1544,7 +1508,6 @@
     "2027-02-03"
    ],
    "screenings": {
-    "2026-11-29": 4,
     "2026-11-30": 2,
     "2026-12-01": 2,
     "2026-12-02": 3,
@@ -1618,21 +1581,9 @@
    "since": 1980,
    "series": [
     {
-     "name": "Dokfilm am Sonntag",
-     "slug": "dokfilm-am-sonntag-xenix",
-     "first": "2026-11-29",
-     "last": "2027-01-31"
-    },
-    {
-     "name": "Kinderkino",
-     "slug": "kinderkino-xenix",
-     "first": "2026-11-29",
-     "last": "2027-02-03"
-    },
-    {
      "name": "Paul Mescal",
      "slug": "paul-mescal-xenix",
-     "first": "2026-11-29",
+     "first": "2026-11-30",
      "last": "2026-12-02"
     },
     {
@@ -1640,6 +1591,12 @@
      "slug": "reclaiming-youth-junge-indigene-stimmen-aus-kanada-xenix",
      "first": "2026-11-30",
      "last": "2026-11-30"
+    },
+    {
+     "name": "Kinderkino",
+     "slug": "kinderkino-xenix",
+     "first": "2026-12-02",
+     "last": "2027-02-03"
     },
     {
      "name": "Jim Carrey & Robin Williams",
@@ -1652,6 +1609,12 @@
      "slug": "wie-neu-xenix",
      "first": "2026-12-04",
      "last": "2027-01-21"
+    },
+    {
+     "name": "Dokfilm am Sonntag",
+     "slug": "dokfilm-am-sonntag-xenix",
+     "first": "2026-12-06",
+     "last": "2027-01-31"
     },
     {
      "name": "Na Hong-jin",
@@ -1718,7 +1681,6 @@
   "Premieren": "premieren-xenix",
   "Paul Mescal": "paul-mescal-xenix",
   "Na Hong-jin": "na-hong-jin-xenix",
-  "Movie Fight Club": "movie-fight-club-neugass-kino",
   "Meet the Artist: Pascal Häusermann": "meet-the-artist-pascal-hausermann-xenix",
   "LunchKino": "lunchkino-arthouse",
   "Ladies Night": "ladies-night-kinokoni",
@@ -1766,7 +1728,6 @@
    "ladies-night-kinokoni",
    "lunchkino-arthouse",
    "meet-the-artist-pascal-hausermann-xenix",
-   "movie-fight-club-neugass-kino",
    "na-hong-jin-xenix",
    "paul-mescal-xenix",
    "premieren-xenix",
@@ -1786,7 +1747,6 @@
    "143-rue-du-desert-143-sahara-street-2019",
    "2001-a-space-odyssey-1968",
    "a-new-dawn-2026",
-   "a-talent-for-murder-2026",
    "a-voix-basse-in-a-whisper-2026",
    "aladdin-1992",
    "alea-jacarandas-2026",
@@ -1820,7 +1780,6 @@
    "dumb-and-dumber-1994",
    "dune-part-three-2026",
    "ebenezer-2026",
-   "edvard-munch-1974",
    "emil-und-die-detektive-emil-and-the-detectives-2026",
    "encounters-at-the-end-of-the-world-2004",
    "enjoy-your-stay-2026",
@@ -1853,7 +1812,6 @@
    "i-play-rocky-2026",
    "insomnia-2002",
    "it-s-a-wonderful-life-1946",
-   "je-so-pazzo-2026",
    "julenissens-verksted-santa-s-workshop-2026",
    "jumanji-open-world-2026",
    "juste-une-illusion-just-an-illusion-2026",
@@ -1872,7 +1830,6 @@
    "les-braves-coward-2026",
    "lieblingsmenschen-die-auergewohnliche-freundschaft-von-agnes-amir-agnes-amir-2026",
    "look-back-2024",
-   "maatrubhumi-may-war-rest-in-peace-2026",
    "mad-max-quadruple-feature-1979",
    "man-on-the-moon-1999",
    "marsupilami-2026",
@@ -1893,17 +1850,14 @@
    "oldboy-2003",
    "one-hour-photo-2002",
    "only-lovers-left-alive-2013",
-   "orwell-2-2-5-2025",
    "other-mommy-2026",
    "outnow-kinoquiz-v-am-rande-des-universums-2027",
    "paddington-2-2017",
    "pat-mat-zimni-radovanky-pat-mat-winter-fun-2018",
-   "paw-patrol-the-dino-movie-2026",
    "ramayana-rise-of-a-legend-2026",
    "ray-gunn-2026",
    "resident-evil-2026",
    "riffraff-roulette",
-   "s-a-december-tale-2-the-lost-letter-2026",
    "saint-omer-2022",
    "schellen-ursli-little-mountain-boy-2015",
    "shaun-the-sheep-the-beast-of-mossy-bottom-2026",
@@ -1940,14 +1894,12 @@
    "the-yellow-sea-2010",
    "there-will-be-blood-2007",
    "time-and-water-2026",
-   "toy-story-5-2026",
    "tri-orisky-pro-popelku-three-wishes-for-cinderella-1973",
    "tschick-goodbye-berlin-2016",
    "utoipe-cheilteach-celtic-utopia-2025",
    "verity-2026",
    "verschwendete-liebe-amore-sprecato-2026",
    "violent-night-2-2026",
-   "was-haben-wir-gelacht-2026",
    "werwulf-2026",
    "when-marnie-was-there-2014",
    "where-the-wind-comes-from-2025",

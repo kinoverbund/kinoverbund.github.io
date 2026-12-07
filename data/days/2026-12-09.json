@@ -63,7 +63,6 @@
        "curated": false
       }
      ],
-     "film_slug": "krlle-blle-curly-burly-2026",
      "series_slugs": {}
     },
     {
@@ -395,7 +394,6 @@
        "curated": false
       }
      ],
-     "film_slug": "minions-monsters-2026",
      "series_slugs": {}
     },
     {
@@ -456,7 +454,6 @@
        "curated": false
       }
      ],
-     "film_slug": "julenissens-verksted-santa-s-workshop-2026",
      "series_slugs": {}
     },
     {
@@ -2736,7 +2733,6 @@
        "curated": true
       }
      ],
-     "film_slug": "minotaure-minotaur-2026",
      "series_slugs": {
       "LunchKino": "lunchkino-arthouse"
      }
@@ -7541,8 +7537,10 @@
      "series": [],
      "labels": [],
      "english": true,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -7573,7 +7571,7 @@
        "last": true,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ],
      "film_slug": "the-loneliest-man-in-town-2026",

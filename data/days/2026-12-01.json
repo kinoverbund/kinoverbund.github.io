@@ -4731,7 +4731,6 @@
        "curated": false
       }
      ],
-     "film_slug": "julenissens-verksted-santa-s-workshop-2026",
      "series_slugs": {}
     },
     {
@@ -7384,8 +7383,10 @@
      "series": [],
      "labels": [],
      "english": true,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -7416,7 +7417,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2325242",
@@ -7446,7 +7447,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ],
      "film_slug": "the-loneliest-man-in-town-2026",

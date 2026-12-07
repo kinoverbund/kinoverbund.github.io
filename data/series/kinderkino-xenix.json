@@ -45,41 +45,6 @@
    "venue": "Xenix",
    "dates": [
     {
-     "date": "2026-11-29",
-     "screenings": [
-      {
-       "id": "xenix:261669",
-       "start": "2026-11-29T14:15+01:00",
-       "time": "14:15",
-       "auditoriums": [],
-       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/261669",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": false,
-        "raw": "DCP, Farbe"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "Kinderkino"
-       ],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": true
-      }
-     ]
-    },
-    {
      "date": "2026-12-02",
      "screenings": [
       {
@@ -536,7 +501,6 @@
     "rep"
    ],
    "new": false,
-   "film_slug": "tri-orisky-pro-popelku-three-wishes-for-cinderella-1973",
    "series_slugs": {
     "Kinderkino": "kinderkino-xenix"
    },

@@ -44,41 +44,6 @@
    "venue": "Arthouse Le Paris",
    "dates": [
     {
-     "date": "2026-11-29",
-     "screenings": [
-      {
-       "id": "arthouse:2314099",
-       "start": "2026-11-29T12:15+01:00",
-       "time": "12:15",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2314099",
-       "language": {
-        "raw": "F/d",
-        "description": "French; subtitles: German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "LunchKino"
-       ],
-       "label": "LunchKino",
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": true
-      }
-     ]
-    },
-    {
      "date": "2026-11-30",
      "screenings": [
       {
@@ -466,7 +431,6 @@
     "special"
    ],
    "new": false,
-   "film_slug": "minotaure-minotaur-2026",
    "series_slugs": {
     "LunchKino": "lunchkino-arthouse"
    },

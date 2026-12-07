@@ -31,71 +31,6 @@
    "venue": "Arthouse Piccadilly",
    "dates": [
     {
-     "date": "2026-11-29",
-     "screenings": [
-      {
-       "id": "arthouse:2325889",
-       "start": "2026-11-29T13:15+01:00",
-       "time": "13:15",
-       "auditoriums": [
-        "Piccadilly 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2325889",
-       "language": {
-        "raw": "Ov/d,f",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arthouse:2325890",
-       "start": "2026-11-29T18:20+01:00",
-       "time": "18:20",
-       "auditoriums": [
-        "Piccadilly 2"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2325890",
-       "language": {
-        "raw": "Ov/d,f",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
      "date": "2026-11-30",
      "screenings": [
       {
@@ -556,91 +491,16 @@
    "tmdb_kind": "movie",
    "original_language": "en",
    "source": "riffraff_houdini",
-   "series": [
-    "Movie Fight Club"
-   ],
-   "labels": [
-    "Movie Fight Club"
-   ],
+   "series": [],
+   "labels": [],
    "english": false,
-   "curated": true,
-   "curated_reasons": [
-    "special"
-   ],
+   "curated": false,
+   "curated_reasons": [],
    "new": false,
    "film_slug": "enjoy-your-stay-2026",
-   "series_slugs": {
-    "Movie Fight Club": "movie-fight-club-neugass-kino"
-   },
+   "series_slugs": {},
    "venue": "Houdini",
    "dates": [
-    {
-     "date": "2026-11-29",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2325380",
-       "start": "2026-11-29T14:10+01:00",
-       "time": "14:10",
-       "auditoriums": [
-        "Houdini 2"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/enjoy-your-stay.html?city=zurich&show=2325380#tickets",
-       "language": {
-        "raw": "ov/de,fr",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "riffraff_houdini:2319436",
-       "start": "2026-11-29T18:20+01:00",
-       "time": "18:20",
-       "auditoriums": [
-        "Houdini 3"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/enjoy-your-stay.html?city=zurich&show=2319436#tickets",
-       "language": {
-        "raw": "ov/de,fr",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "Movie Fight Club"
-       ],
-       "label": "Movie Fight Club",
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": true
-      }
-     ]
-    },
     {
      "date": "2026-11-30",
      "screenings": [
