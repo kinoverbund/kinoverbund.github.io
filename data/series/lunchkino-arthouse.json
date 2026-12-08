@@ -44,41 +44,6 @@
    "venue": "Arthouse Le Paris",
    "dates": [
     {
-     "date": "2026-11-30",
-     "screenings": [
-      {
-       "id": "arthouse:2314100",
-       "start": "2026-11-30T12:15+01:00",
-       "time": "12:15",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2314100",
-       "language": {
-        "raw": "F/d",
-        "description": "French; subtitles: German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "LunchKino"
-       ],
-       "label": "LunchKino",
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": true
-      }
-     ]
-    },
-    {
      "date": "2026-12-01",
      "screenings": [
       {
@@ -178,7 +143,6 @@
    "english": false,
    "curated": true,
    "curated_reasons": [
-    "one venue",
     "special"
    ],
    "new": false,
@@ -391,7 +355,7 @@
         "LunchKino"
        ],
        "label": "LunchKino",
-       "last": true,
+       "last": false,
        "guest": false,
        "english": false,
        "curated": true
@@ -431,6 +395,7 @@
     "special"
    ],
    "new": false,
+   "film_slug": "minotaure-minotaur-2026",
    "series_slugs": {
     "LunchKino": "lunchkino-arthouse"
    },
@@ -464,7 +429,7 @@
         "LunchKino"
        ],
        "label": "LunchKino",
-       "last": true,
+       "last": false,
        "guest": false,
        "english": false,
        "curated": true
@@ -751,6 +716,7 @@
    "english": false,
    "curated": true,
    "curated_reasons": [
+    "one venue",
     "special"
    ],
    "new": false,
@@ -771,6 +737,896 @@
        "language": {
         "raw": "F/d",
         "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Les Braves (Coward)",
+   "venue_title": "Coward",
+   "subtitle": null,
+   "original_title": "Les Braves",
+   "english_title": "Coward",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/coward",
+   "directors": [
+    "Lukas Dhont"
+   ],
+   "year": 2026,
+   "runtime_min": 127,
+   "country": "Belgien",
+   "program_films": [],
+   "tmdb_id": 1437981,
+   "tmdb_kind": "movie",
+   "original_language": "fr",
+   "source": "arthouse",
+   "series": [
+    "LunchKino"
+   ],
+   "labels": [
+    "LunchKino"
+   ],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": false,
+   "film_slug": "les-braves-coward-2026",
+   "series_slugs": {
+    "LunchKino": "lunchkino-arthouse"
+   },
+   "venue": "Arthouse Le Paris",
+   "dates": [
+    {
+     "date": "2026-12-17",
+     "screenings": [
+      {
+       "id": "arthouse:2336273",
+       "start": "2026-12-17T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336273",
+       "language": {
+        "raw": "F/d",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "screenings": [
+      {
+       "id": "arthouse:2336275",
+       "start": "2026-12-18T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336275",
+       "language": {
+        "raw": "F/d",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "screenings": [
+      {
+       "id": "arthouse:2336277",
+       "start": "2026-12-19T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336277",
+       "language": {
+        "raw": "F/d",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "screenings": [
+      {
+       "id": "arthouse:2336279",
+       "start": "2026-12-20T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336279",
+       "language": {
+        "raw": "F/d",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "screenings": [
+      {
+       "id": "arthouse:2336281",
+       "start": "2026-12-21T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336281",
+       "language": {
+        "raw": "F/d",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "screenings": [
+      {
+       "id": "arthouse:2336283",
+       "start": "2026-12-22T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336283",
+       "language": {
+        "raw": "F/d",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "screenings": [
+      {
+       "id": "arthouse:2336285",
+       "start": "2026-12-23T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336285",
+       "language": {
+        "raw": "F/d",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kochschule Schwarz",
+   "venue_title": "Kochschule Schwarz",
+   "subtitle": null,
+   "original_title": "Kochschule Schwarz",
+   "english_title": "Kochschule Schwarz",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/kochschule-schwarz",
+   "directors": [
+    "Dani Levy"
+   ],
+   "year": 2026,
+   "runtime_min": 105,
+   "country": "Deutschland",
+   "program_films": [],
+   "tmdb_id": 1470039,
+   "tmdb_kind": "movie",
+   "original_language": "de",
+   "source": "arthouse",
+   "series": [
+    "LunchKino"
+   ],
+   "labels": [
+    "LunchKino"
+   ],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": true,
+   "film_slug": "kochschule-schwarz-2026",
+   "series_slugs": {
+    "LunchKino": "lunchkino-arthouse"
+   },
+   "venue": "Arthouse Le Paris",
+   "dates": [
+    {
+     "date": "2026-12-24",
+     "screenings": [
+      {
+       "id": "arthouse:2336306",
+       "start": "2026-12-24T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336306",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "screenings": [
+      {
+       "id": "arthouse:2336309",
+       "start": "2026-12-25T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336309",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "screenings": [
+      {
+       "id": "arthouse:2336310",
+       "start": "2026-12-26T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336310",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "screenings": [
+      {
+       "id": "arthouse:2336311",
+       "start": "2026-12-27T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336311",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "screenings": [
+      {
+       "id": "arthouse:2336312",
+       "start": "2026-12-28T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336312",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "screenings": [
+      {
+       "id": "arthouse:2336313",
+       "start": "2026-12-29T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336313",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "screenings": [
+      {
+       "id": "arthouse:2336314",
+       "start": "2026-12-30T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336314",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjord",
+   "venue_title": "Fjord",
+   "subtitle": null,
+   "original_title": "Fjord",
+   "english_title": "Fjord",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/fjord",
+   "directors": [
+    "Cristian Mungiu"
+   ],
+   "year": 2026,
+   "runtime_min": 146,
+   "country": "Rumänien",
+   "program_films": [],
+   "tmdb_id": 1401459,
+   "tmdb_kind": "movie",
+   "original_language": "ro",
+   "source": "arthouse",
+   "series": [
+    "LunchKino"
+   ],
+   "labels": [
+    "LunchKino"
+   ],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": true,
+   "film_slug": "fjord-2026",
+   "series_slugs": {
+    "LunchKino": "lunchkino-arthouse"
+   },
+   "venue": "Arthouse Le Paris",
+   "dates": [
+    {
+     "date": "2026-12-31",
+     "screenings": [
+      {
+       "id": "arthouse:2336316",
+       "start": "2026-12-31T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336316",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "screenings": [
+      {
+       "id": "arthouse:2336317",
+       "start": "2027-01-01T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336317",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "screenings": [
+      {
+       "id": "arthouse:2336319",
+       "start": "2027-01-02T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336319",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "screenings": [
+      {
+       "id": "arthouse:2336321",
+       "start": "2027-01-03T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336321",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "screenings": [
+      {
+       "id": "arthouse:2336323",
+       "start": "2027-01-04T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336323",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "screenings": [
+      {
+       "id": "arthouse:2336325",
+       "start": "2027-01-05T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336325",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Everest: The Other Side",
+   "venue_title": "Everest: The Other Side",
+   "subtitle": null,
+   "original_title": "Everest: The Other Side",
+   "english_title": "Everest: The Other Side",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/everest-the-other-side",
+   "directors": [
+    "Jimmy Chin, Elizabeth Chai Vasarhelyi"
+   ],
+   "year": 2026,
+   "runtime_min": 121,
+   "country": "USA",
+   "program_films": [],
+   "tmdb_id": 1603262,
+   "tmdb_kind": "movie",
+   "original_language": "en",
+   "source": "arthouse",
+   "series": [
+    "LunchKino"
+   ],
+   "labels": [
+    "LunchKino"
+   ],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": true,
+   "series_slugs": {
+    "LunchKino": "lunchkino-arthouse"
+   },
+   "venue": "Arthouse Le Paris",
+   "dates": [
+    {
+     "date": "2027-01-06",
+     "screenings": [
+      {
+       "id": "arthouse:2336348",
+       "start": "2027-01-06T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336348",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
         "english_audio": false,
         "english_subtitles": false,
         "english_friendly": false

@@ -1,0 +1,108 @@
+{
+ "name": "Was haben wir gelacht",
+ "venues": [
+  {
+   "title": "Was haben wir gelacht",
+   "venue_title": "Was haben wir gelacht",
+   "subtitle": null,
+   "original_title": "Was haben wir gelacht",
+   "english_title": "Was haben wir gelacht",
+   "kind": "film",
+   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/was-haben-wir-gelacht.html",
+   "directors": [
+    "Eva Müller",
+    "Isabel Schneider"
+   ],
+   "year": 2026,
+   "runtime_min": 98,
+   "country": null,
+   "program_films": [],
+   "tmdb_id": 1698323,
+   "tmdb_kind": "movie",
+   "original_language": "de",
+   "source": "riffraff_houdini",
+   "series": [],
+   "labels": [],
+   "english": true,
+   "curated": true,
+   "curated_reasons": [
+    "one venue"
+   ],
+   "new": false,
+   "series_slugs": {},
+   "venue": "Riffraff",
+   "dates": [
+    {
+     "date": "2026-12-06",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2329524",
+       "start": "2026-12-06T11:20+01:00",
+       "time": "11:20",
+       "auditoriums": [
+        "Riffraff 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/was-haben-wir-gelacht.html?city=zurich&show=2329524#tickets",
+       "language": {
+        "raw": "de/en",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2335230",
+       "start": "2026-12-13T10:30+01:00",
+       "time": "10:30",
+       "auditoriums": [
+        "Riffraff 2"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/was-haben-wir-gelacht.html?city=zurich&show=2335230#tickets",
+       "language": {
+        "raw": "de/en",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

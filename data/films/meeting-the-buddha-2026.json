@@ -23,8 +23,10 @@
    "series": [],
    "labels": [],
    "english": false,
-   "curated": false,
-   "curated_reasons": [],
+   "curated": true,
+   "curated_reasons": [
+    "one venue"
+   ],
    "new": false,
    "series_slugs": {},
    "venue": "Arthouse Piccadilly",
@@ -60,7 +62,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     }

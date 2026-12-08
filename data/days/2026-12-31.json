@@ -7,6 +7,74 @@
    "address": null,
    "listings": [
     {
+     "title": "Fjord",
+     "venue_title": "Fjord",
+     "subtitle": null,
+     "original_title": "Fjord",
+     "english_title": "Fjord",
+     "kind": "film",
+     "film_url": "https://arthouse.ch/movies/fjord",
+     "directors": [
+      "Cristian Mungiu"
+     ],
+     "year": 2026,
+     "runtime_min": 146,
+     "country": "Rumänien",
+     "program_films": [],
+     "tmdb_id": 1401459,
+     "tmdb_kind": "movie",
+     "original_language": "ro",
+     "source": "arthouse",
+     "series": [
+      "LunchKino"
+     ],
+     "labels": [
+      "LunchKino"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "arthouse:2336316",
+       "start": "2026-12-31T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2336316",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "fjord-2026",
+     "series_slugs": {
+      "LunchKino": "lunchkino-arthouse"
+     }
+    },
+    {
      "title": "Berliner Philharmoniker: Silvesterkonzert 2026 (New Year’s Eve Concert with Berliner Philharmoniker)",
      "venue_title": "Silvesterkonzert Berliner Philharmoniker Live",
      "subtitle": null,
@@ -26,10 +94,11 @@
      "original_language": "de",
      "source": "arthouse",
      "series": [
+      "Liveübertragung Silvesterkonzert Berliner Philharmoniker",
       "Special Screening mit Cast & Crew"
      ],
      "labels": [
-      "Special Screening mit Cast & Crew"
+      "Live broadcast of the Berlin Philharmonic’s New Year’s Eve Concert, special screening with cast and crew"
      ],
      "english": false,
      "curated": true,
@@ -60,16 +129,22 @@
        "note": null,
        "note_lang": null,
        "series": [
+        "Liveübertragung Silvesterkonzert Berliner Philharmoniker",
         "Special Screening mit Cast & Crew"
        ],
-       "label": "Special Screening mit Cast & Crew",
+       "label": "Live broadcast of the Berlin Philharmonic’s New Year’s Eve Concert, special screening with cast and crew",
        "last": false,
        "guest": false,
        "english": false,
-       "curated": true
+       "curated": true,
+       "label_translated": true
       }
      ],
+     "labels_translated": [
+      "Live broadcast of the Berlin Philharmonic’s New Year’s Eve Concert, special screening with cast and crew"
+     ],
      "series_slugs": {
+      "Liveübertragung Silvesterkonzert Berliner Philharmoniker": "liveubertragung-silvesterkonzert-berliner-philharmoniker-arthouse",
       "Special Screening mit Cast & Crew": "special-screening-mit-cast-crew-arthouse"
      }
     }

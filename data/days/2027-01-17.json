@@ -178,11 +178,11 @@
      "new": false,
      "screenings": [
       {
-       "id": "xenix:bye-bye-tiberias@2027-01-17T12:00:00",
+       "id": "xenix:376574",
        "start": "2027-01-17T12:00+01:00",
        "time": "12:00",
        "auditoriums": [],
-       "ticket_url": null,
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/376574",
        "language": {
         "raw": "F•OV/d",
         "description": "French, Original version; subtitles: German",
@@ -245,11 +245,11 @@
      "new": false,
      "screenings": [
       {
-       "id": "xenix:schellen-ursli@2027-01-17T14:15:00",
+       "id": "xenix:990176",
        "start": "2027-01-17T14:15+01:00",
        "time": "14:15",
        "auditoriums": [],
-       "ticket_url": null,
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/990176",
        "language": {
         "raw": "CH-D",
         "description": "Swiss German",
@@ -312,11 +312,11 @@
      "new": false,
      "screenings": [
       {
-       "id": "xenix:-voix-basse@2027-01-17T17:00:00",
+       "id": "xenix:137265",
        "start": "2027-01-17T17:00+01:00",
        "time": "17:00",
        "auditoriums": [],
-       "ticket_url": null,
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/137265",
        "language": {
         "raw": "F•OV/df",
         "description": "French, Original version; subtitles: German, French",
@@ -343,6 +343,74 @@
       }
      ],
      "film_slug": "a-voix-basse-in-a-whisper-2026",
+     "series_slugs": {
+      "En Route": "en-route-xenix"
+     }
+    },
+    {
+     "title": "Dahomey",
+     "venue_title": "Dahomey",
+     "subtitle": null,
+     "original_title": "Dahomey",
+     "english_title": "Dahomey",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/januar-2027/en-route/dahomey",
+     "directors": [
+      "Mati Diop"
+     ],
+     "year": 2024,
+     "runtime_min": 68,
+     "country": "F/SE/BJ",
+     "program_films": [],
+     "tmdb_id": 1101256,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "xenix",
+     "series": [
+      "En Route"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": false,
+     "screenings": [
+      {
+       "id": "xenix:504274",
+       "start": "2027-01-17T19:30+01:00",
+       "time": "19:30",
+       "auditoriums": [],
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/504274",
+       "language": {
+        "raw": "F•OV/df",
+        "description": "French, Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "En Route"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "dahomey-2024",
      "series_slugs": {
       "En Route": "en-route-xenix"
      }

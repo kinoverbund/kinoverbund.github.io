@@ -21,10 +21,11 @@
    "original_language": "de",
    "source": "arthouse",
    "series": [
+    "Liveübertragung Silvesterkonzert Berliner Philharmoniker",
     "Special Screening mit Cast & Crew"
    ],
    "labels": [
-    "Special Screening mit Cast & Crew"
+    "Live broadcast of the Berlin Philharmonic’s New Year’s Eve Concert, special screening with cast and crew"
    ],
    "english": false,
    "curated": true,
@@ -32,7 +33,11 @@
     "special"
    ],
    "new": false,
+   "labels_translated": [
+    "Live broadcast of the Berlin Philharmonic’s New Year’s Eve Concert, special screening with cast and crew"
+   ],
    "series_slugs": {
+    "Liveübertragung Silvesterkonzert Berliner Philharmoniker": "liveubertragung-silvesterkonzert-berliner-philharmoniker-arthouse",
     "Special Screening mit Cast & Crew": "special-screening-mit-cast-crew-arthouse"
    },
    "venue": "Arthouse Le Paris",
@@ -62,13 +67,15 @@
        "note": null,
        "note_lang": null,
        "series": [
+        "Liveübertragung Silvesterkonzert Berliner Philharmoniker",
         "Special Screening mit Cast & Crew"
        ],
-       "label": "Special Screening mit Cast & Crew",
+       "label": "Live broadcast of the Berlin Philharmonic’s New Year’s Eve Concert, special screening with cast and crew",
        "last": false,
        "guest": false,
        "english": false,
-       "curated": true
+       "curated": true,
+       "label_translated": true
       }
      ]
     }

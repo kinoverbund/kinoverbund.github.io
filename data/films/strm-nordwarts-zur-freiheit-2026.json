@@ -26,7 +26,7 @@
    "labels": [
     "Special Screening mit Cast & Crew"
    ],
-   "english": false,
+   "english": true,
    "curated": true,
    "curated_reasons": [
     "special"
@@ -44,14 +44,16 @@
        "id": "arthouse:2325139",
        "start": "2026-12-22T20:15+01:00",
        "time": "20:15",
-       "auditoriums": [],
+       "auditoriums": [
+        "Movie 1"
+       ],
        "ticket_url": "https://arthouse.ch/tickets/2325139",
        "language": {
-        "raw": "",
-        "description": "Language not stated",
+        "raw": "Dialekt/e",
+        "description": "Swiss German; subtitles: English",
         "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
+        "english_subtitles": true,
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -67,7 +69,7 @@
        "label": "Special Screening mit Cast & Crew",
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": true
       }
      ]

@@ -113,11 +113,11 @@
      "new": false,
      "screenings": [
       {
-       "id": "xenix:schellen-ursli@2027-02-03T14:30:00",
+       "id": "xenix:835884",
        "start": "2027-02-03T14:30+01:00",
        "time": "14:30",
        "auditoriums": [],
-       "ticket_url": null,
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/835884",
        "language": {
         "raw": "CH-D",
         "description": "Swiss German",
@@ -146,6 +146,73 @@
      "film_slug": "schellen-ursli-little-mountain-boy-2015",
      "series_slugs": {
       "Kinderkino": "kinderkino-xenix"
+     }
+    },
+    {
+     "title": "Ceci n’est pas un film français (This is Not a French Film)",
+     "venue_title": "Ceci n’est pas un film français",
+     "subtitle": null,
+     "original_title": "Ceci n’est pas un film français",
+     "english_title": "This is Not a French Film",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/januar-2027/en-route/ceci-nest-pas-un-film-franais",
+     "directors": [
+      "Tom Adjibi"
+     ],
+     "year": 2026,
+     "runtime_min": 80,
+     "country": "BE/F",
+     "program_films": [],
+     "tmdb_id": 1573926,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "xenix",
+     "series": [
+      "En Route"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "special"
+     ],
+     "new": false,
+     "screenings": [
+      {
+       "id": "xenix:296210",
+       "start": "2027-02-03T18:00+01:00",
+       "time": "18:00",
+       "auditoriums": [],
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/296210",
+       "language": {
+        "raw": "F/e",
+        "description": "French; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "En Route"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "ceci-nest-pas-un-film-francais-this-is-not-a-french-film-2026",
+     "series_slugs": {
+      "En Route": "en-route-xenix"
      }
     },
     {
@@ -180,11 +247,11 @@
      "new": false,
      "screenings": [
       {
-       "id": "xenix:staatsschutz@2027-02-03T20:00:00",
+       "id": "xenix:269498",
        "start": "2027-02-03T20:00+01:00",
        "time": "20:00",
        "auditoriums": [],
-       "ticket_url": null,
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/269498",
        "language": {
         "raw": "D•OV/d",
         "description": "German, Original version; subtitles: German",

@@ -1,0 +1,79 @@
+{
+ "date": "2027-02-08",
+ "venues": [
+  {
+   "name": "Arthouse Le Paris",
+   "operator": "Arthouse",
+   "address": null,
+   "listings": [
+    {
+     "title": "Wicker",
+     "venue_title": "Wicker",
+     "subtitle": null,
+     "original_title": "Wicker",
+     "english_title": "Wicker",
+     "kind": "film",
+     "film_url": "https://arthouse.ch/movies/wicker",
+     "directors": [
+      "Alex Huston Fischer"
+     ],
+     "year": 2026,
+     "runtime_min": 105,
+     "country": "Grossbritannien",
+     "program_films": [],
+     "tmdb_id": 1195803,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arthouse",
+     "series": [
+      "StricKino"
+     ],
+     "labels": [
+      "StricKino"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "arthouse:2335547",
+       "start": "2027-02-08T18:00+01:00",
+       "time": "18:00",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2335547",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "StricKino"
+       ],
+       "label": "StricKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "series_slugs": {
+      "StricKino": "strickino-arthouse"
+     }
+    }
+   ]
+  }
+ ]
+}
