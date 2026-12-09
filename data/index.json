@@ -1,14 +1,7 @@
 {
- "generated_at": "2026-12-08T04:40:54+01:00",
- "today": "2026-12-08",
+ "generated_at": "2026-12-09T04:42:11+01:00",
+ "today": "2026-12-09",
  "days": [
-  {
-   "date": "2026-12-01",
-   "screenings": 200,
-   "english": 102,
-   "curated": 20,
-   "film": 0
-  },
   {
    "date": "2026-12-02",
    "screenings": 216,
@@ -67,7 +60,7 @@
   },
   {
    "date": "2026-12-10",
-   "screenings": 190,
+   "screenings": 189,
    "english": 83,
    "curated": 12,
    "film": 0
@@ -235,9 +228,9 @@
   },
   {
    "date": "2027-01-03",
-   "screenings": 7,
-   "english": 3,
-   "curated": 7,
+   "screenings": 8,
+   "english": 4,
+   "curated": 8,
    "film": 1
   },
   {
@@ -552,31 +545,31 @@
  "sources": {
   "arena": {
    "ok": true,
-   "run_at": "2026-12-08T03:32:09+00:00"
+   "run_at": "2026-12-09T03:32:19+00:00"
   },
   "arthouse": {
    "ok": true,
-   "run_at": "2026-12-08T03:33:12+00:00"
+   "run_at": "2026-12-09T03:33:35+00:00"
   },
   "bluecinema": {
    "ok": true,
-   "run_at": "2026-12-08T03:34:35+00:00"
+   "run_at": "2026-12-09T03:35:07+00:00"
   },
   "filmstelle": {
    "ok": true,
-   "run_at": "2026-12-08T03:38:55+00:00"
+   "run_at": "2026-12-09T03:40:09+00:00"
   },
   "kinokoni": {
    "ok": true,
-   "run_at": "2026-12-08T03:38:57+00:00"
+   "run_at": "2026-12-09T03:40:12+00:00"
   },
   "riffraff_houdini": {
    "ok": true,
-   "run_at": "2026-12-08T03:38:58+00:00"
+   "run_at": "2026-12-09T03:40:13+00:00"
   },
   "xenix": {
    "ok": true,
-   "run_at": "2026-12-08T03:40:14+00:00"
+   "run_at": "2026-12-09T03:41:42+00:00"
   }
  },
  "venues": [
@@ -588,11 +581,10 @@
    "website": "https://www.arena.ch",
    "formats": [
     "dcp",
-    "onyx",
-    "4dx"
+    "4dx",
+    "onyx"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -610,7 +602,6 @@
     "2026-12-16"
    ],
    "screenings": {
-    "2026-12-01": 50,
     "2026-12-02": 60,
     "2026-12-03": 48,
     "2026-12-04": 48,
@@ -644,7 +635,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -684,7 +674,6 @@
     "2027-02-08"
    ],
    "screenings": {
-    "2026-12-01": 4,
     "2026-12-02": 4,
     "2026-12-03": 4,
     "2026-12-04": 4,
@@ -732,18 +721,18 @@
     {
      "name": "LunchKino",
      "slug": "lunchkino-arthouse",
-     "first": "2026-12-01",
+     "first": "2026-12-02",
      "last": "2027-01-06"
-    },
-    {
-     "name": "Special Screening mit Cast & Crew",
-     "slug": "special-screening-mit-cast-crew-arthouse",
-     "first": "2026-12-01",
-     "last": "2026-12-31"
     },
     {
      "name": "Liveübertragung Silvesterkonzert Berliner Philharmoniker",
      "slug": "liveubertragung-silvesterkonzert-berliner-philharmoniker-arthouse",
+     "first": "2026-12-31",
+     "last": "2026-12-31"
+    },
+    {
+     "name": "Special Screening mit Cast & Crew",
+     "slug": "special-screening-mit-cast-crew-arthouse",
      "first": "2026-12-31",
      "last": "2026-12-31"
     },
@@ -765,7 +754,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -794,7 +782,6 @@
     "2027-04-16"
    ],
    "screenings": {
-    "2026-12-01": 7,
     "2026-12-02": 7,
     "2026-12-03": 8,
     "2026-12-04": 8,
@@ -870,7 +857,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -898,7 +884,6 @@
     "2027-06-19"
    ],
    "screenings": {
-    "2026-12-01": 8,
     "2026-12-02": 8,
     "2026-12-03": 7,
     "2026-12-04": 7,
@@ -971,7 +956,6 @@
     "infinity-vision"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -996,7 +980,6 @@
     "2026-12-23"
    ],
    "screenings": {
-    "2026-12-01": 36,
     "2026-12-02": 36,
     "2026-12-03": 39,
     "2026-12-04": 47,
@@ -1062,7 +1045,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -1081,7 +1063,6 @@
     "2026-12-23"
    ],
    "screenings": {
-    "2026-12-01": 24,
     "2026-12-02": 24,
     "2026-12-03": 22,
     "2026-12-04": 22,
@@ -1123,7 +1104,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -1148,7 +1128,6 @@
     "2026-12-23"
    ],
    "screenings": {
-    "2026-12-01": 12,
     "2026-12-02": 12,
     "2026-12-03": 12,
     "2026-12-04": 12,
@@ -1189,7 +1168,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -1214,7 +1192,6 @@
     "2026-12-23"
    ],
    "screenings": {
-    "2026-12-01": 5,
     "2026-12-02": 6,
     "2026-12-03": 5,
     "2026-12-04": 5,
@@ -1243,14 +1220,7 @@
    ],
    "instagram": "https://www.instagram.com/bluecinema.ch",
    "since": null,
-   "series": [
-    {
-     "name": "Iconic Night",
-     "slug": "iconic-night-blue-cinema",
-     "first": "2026-12-01",
-     "last": "2026-12-01"
-    }
-   ]
+   "series": []
   },
   {
    "slug": "filmstelle",
@@ -1259,16 +1229,14 @@
    "address": "StuZ², CAB, Universitätstrasse 6, 8092 Zürich",
    "website": "https://filmstelle.ch",
    "formats": [
-    "dcp",
-    "bluray"
+    "bluray",
+    "dcp"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-08",
     "2026-12-15"
    ],
    "screenings": {
-    "2026-12-01": 1,
     "2026-12-08": 1,
     "2026-12-15": 1
    },
@@ -1281,7 +1249,7 @@
     {
      "name": "Work, work, work",
      "slug": "work-work-work-filmstelle",
-     "first": "2026-12-01",
+     "first": "2026-12-08",
      "last": "2026-12-15"
     }
    ]
@@ -1296,7 +1264,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -1329,7 +1296,6 @@
     "2027-01-27"
    ],
    "screenings": {
-    "2026-12-01": 25,
     "2026-12-02": 26,
     "2026-12-03": 21,
     "2026-12-04": 24,
@@ -1338,7 +1304,7 @@
     "2026-12-07": 24,
     "2026-12-08": 24,
     "2026-12-09": 24,
-    "2026-12-10": 24,
+    "2026-12-10": 23,
     "2026-12-11": 20,
     "2026-12-12": 20,
     "2026-12-13": 20,
@@ -1385,7 +1351,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -1410,7 +1375,6 @@
     "2027-01-20"
    ],
    "screenings": {
-    "2026-12-01": 12,
     "2026-12-02": 18,
     "2026-12-03": 12,
     "2026-12-04": 12,
@@ -1470,7 +1434,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -1506,7 +1469,6 @@
     "2027-03-28"
    ],
    "screenings": {
-    "2026-12-01": 14,
     "2026-12-02": 12,
     "2026-12-03": 13,
     "2026-12-04": 16,
@@ -1528,7 +1490,7 @@
     "2026-12-22": 1,
     "2026-12-23": 2,
     "2026-12-27": 1,
-    "2027-01-03": 1,
+    "2027-01-03": 2,
     "2027-01-06": 1,
     "2027-01-10": 1,
     "2027-01-12": 2,
@@ -1574,12 +1536,11 @@
    "address": "Kanzleistrasse 52, 8004 Zürich",
    "website": "https://www.xenix.ch",
    "formats": [
-    "digital",
     "dcp",
+    "digital",
     "35mm"
    ],
    "dates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -1645,7 +1606,6 @@
     "2027-02-03"
    ],
    "screenings": {
-    "2026-12-01": 2,
     "2026-12-02": 3,
     "2026-12-03": 2,
     "2026-12-04": 3,
@@ -1717,16 +1677,16 @@
    "since": 1980,
    "series": [
     {
-     "name": "Paul Mescal",
-     "slug": "paul-mescal-xenix",
-     "first": "2026-12-01",
-     "last": "2026-12-02"
-    },
-    {
      "name": "Kinderkino",
      "slug": "kinderkino-xenix",
      "first": "2026-12-02",
      "last": "2027-02-03"
+    },
+    {
+     "name": "Paul Mescal",
+     "slug": "paul-mescal-xenix",
+     "first": "2026-12-02",
+     "last": "2026-12-02"
     },
     {
      "name": "Jim Carrey & Robin Williams",
@@ -1820,7 +1780,6 @@
   "Kinderkino": "kinderkino-xenix",
   "Jim Carrey & Robin Williams": "jim-carrey-robin-williams-xenix",
   "In Celluloid We trust": "in-celluloid-we-trust-xenix",
-  "Iconic Night": "iconic-night-blue-cinema",
   "Horror Night": "horror-night-blue-cinema",
   "Hello Family": "hello-family-blue-cinema",
   "En Route": "en-route-xenix",
@@ -1848,7 +1807,6 @@
    "en-route-xenix",
    "hello-family-blue-cinema",
    "horror-night-blue-cinema",
-   "iconic-night-blue-cinema",
    "in-celluloid-we-trust-xenix",
    "jim-carrey-robin-williams-xenix",
    "kinderkino-xenix",
@@ -1998,7 +1956,6 @@
    "ramayana-rise-of-a-legend-2026",
    "ray-gunn-2026",
    "resident-evil-2026",
-   "riffraff-roulette",
    "s-a-december-tale-2-the-lost-letter-2026",
    "saint-omer-2022",
    "schellen-ursli-little-mountain-boy-2015",
@@ -2032,13 +1989,11 @@
    "the-truman-show-1998",
    "the-velocipastor-2018",
    "the-wailing-2016",
-   "the-world-2004",
    "the-world-according-to-garp-1982",
    "the-yellow-sea-2010",
    "there-will-be-blood-2007",
    "time-and-water-2026",
    "tri-orisky-pro-popelku-three-wishes-for-cinderella-1973",
-   "tschick-goodbye-berlin-2016",
    "utoipe-cheilteach-celtic-utopia-2025",
    "verity-2026",
    "verschwendete-liebe-amore-sprecato-2026",

@@ -157,6 +157,71 @@
    "address": null,
    "listings": [
     {
+     "title": "Everest: The Other Side",
+     "venue_title": "Everest: The Other Side",
+     "subtitle": null,
+     "original_title": "Everest: The Other Side",
+     "english_title": "Everest: The Other Side",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/everest-the-other-side.html",
+     "directors": [
+      "Jimmy Chin",
+      "Elizabeth Chai Vasarhelyi"
+     ],
+     "year": 2026,
+     "runtime_min": 115,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1603262,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [
+      "Preview"
+     ],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2336736",
+       "start": "2027-01-03T11:00+01:00",
+       "time": "11:00",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/everest-the-other-side.html?city=zurich&show=2336736#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": "Preview",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "everest-the-other-side-2026",
+     "series_slugs": {}
+    },
+    {
      "title": "Werwulf",
      "venue_title": "Werwulf",
      "subtitle": null,

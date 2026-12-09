@@ -31,41 +31,6 @@
    "venue": "blue Capitol",
    "dates": [
     {
-     "date": "2026-12-01",
-     "screenings": [
-      {
-       "id": "bluecinema:3346024",
-       "start": "2026-12-01T13:00+01:00",
-       "time": "13:00",
-       "auditoriums": [
-        "Capitol 4"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3346024/seating",
-       "language": {
-        "raw": "GSW",
-        "description": "Swiss German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-02",
      "screenings": [
       {
@@ -354,7 +319,7 @@
    "original_title": "Der Regenbogenfisch",
    "english_title": "The Rainbow Fish",
    "kind": "film",
-   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/de-raegebogefisch.html",
+   "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1024089",
    "directors": [
     "Florian Moch"
    ],
@@ -365,7 +330,7 @@
    "tmdb_id": 1625344,
    "tmdb_kind": "movie",
    "original_language": "de",
-   "source": "riffraff_houdini",
+   "source": "arena",
    "series": [],
    "labels": [],
    "english": false,
@@ -374,21 +339,21 @@
    "new": false,
    "film_slug": "der-regenbogenfisch-the-rainbow-fish-2026",
    "series_slugs": {},
-   "venue": "Houdini",
+   "venue": "Arena Sihlcity",
    "dates": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "screenings": [
       {
-       "id": "riffraff_houdini:2325240",
-       "start": "2026-12-01T13:40+01:00",
-       "time": "13:40",
+       "id": "arena:24972",
+       "start": "2026-12-02T13:30+01:00",
+       "time": "13:30",
        "auditoriums": [
-        "Houdini 5"
+        "Saal 2"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/de-raegebogefisch.html?city=zurich&show=2325240#tickets",
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=24972&fid=1024089",
        "language": {
-        "raw": "ch",
+        "raw": "CH-D",
         "description": "Swiss German",
         "english_audio": false,
         "english_subtitles": false,
@@ -410,15 +375,15 @@
        "curated": false
       },
       {
-       "id": "riffraff_houdini:2325239",
-       "start": "2026-12-01T16:00+01:00",
-       "time": "16:00",
+       "id": "arena:25086",
+       "start": "2026-12-02T15:40+01:00",
+       "time": "15:40",
        "auditoriums": [
-        "Houdini 3"
+        "Saal 18"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/de-raegebogefisch.html?city=zurich&show=2325239#tickets",
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25086&fid=1024089",
        "language": {
-        "raw": "ch",
+        "raw": "CH-D",
         "description": "Swiss German",
         "english_audio": false,
         "english_subtitles": false,
@@ -441,6 +406,247 @@
       }
      ]
     },
+    {
+     "date": "2026-12-05",
+     "screenings": [
+      {
+       "id": "arena:25385",
+       "start": "2026-12-05T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Saal 2"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25385&fid=1024089",
+       "language": {
+        "raw": "CH-D",
+        "description": "Swiss German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "screenings": [
+      {
+       "id": "arena:25386",
+       "start": "2026-12-06T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Saal 2"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25386&fid=1024089",
+       "language": {
+        "raw": "CH-D",
+        "description": "Swiss German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "screenings": [
+      {
+       "id": "arena:25384",
+       "start": "2026-12-09T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Saal 2"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25384&fid=1024089",
+       "language": {
+        "raw": "CH-D",
+        "description": "Swiss German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "screenings": [
+      {
+       "id": "arena:25816",
+       "start": "2026-12-12T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Saal 18"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25816&fid=1024089",
+       "language": {
+        "raw": "CH-D",
+        "description": "Swiss German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "screenings": [
+      {
+       "id": "arena:25817",
+       "start": "2026-12-13T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Saal 18"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25817&fid=1024089",
+       "language": {
+        "raw": "CH-D",
+        "description": "Swiss German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "screenings": [
+      {
+       "id": "arena:25815",
+       "start": "2026-12-16T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Saal 18"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25815&fid=1024089",
+       "language": {
+        "raw": "CH-D",
+        "description": "Swiss German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Der Regenbogenfisch (The Rainbow Fish)",
+   "venue_title": "De Rägebogefisch",
+   "subtitle": null,
+   "original_title": "Der Regenbogenfisch",
+   "english_title": "The Rainbow Fish",
+   "kind": "film",
+   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/de-raegebogefisch.html",
+   "directors": [
+    "Florian Moch"
+   ],
+   "year": 2026,
+   "runtime_min": 69,
+   "country": null,
+   "program_films": [],
+   "tmdb_id": 1625344,
+   "tmdb_kind": "movie",
+   "original_language": "de",
+   "source": "riffraff_houdini",
+   "series": [],
+   "labels": [],
+   "english": false,
+   "curated": false,
+   "curated_reasons": [],
+   "new": false,
+   "film_slug": "der-regenbogenfisch-the-rainbow-fish-2026",
+   "series_slugs": {},
+   "venue": "Houdini",
+   "dates": [
     {
      "date": "2026-12-02",
      "screenings": [
@@ -1028,41 +1234,6 @@
    "venue": "blue Abaton",
    "dates": [
     {
-     "date": "2026-12-01",
-     "screenings": [
-      {
-       "id": "bluecinema:3346096",
-       "start": "2026-12-01T14:00+01:00",
-       "time": "14:00",
-       "auditoriums": [
-        "Abaton 6"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3346096/seating",
-       "language": {
-        "raw": "GSW",
-        "description": "Swiss German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-02",
      "screenings": [
       {
@@ -1495,312 +1666,6 @@
         "presentation": [],
         "assumed": true,
         "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Der Regenbogenfisch (The Rainbow Fish)",
-   "venue_title": "De Rägebogefisch",
-   "subtitle": null,
-   "original_title": "Der Regenbogenfisch",
-   "english_title": "The Rainbow Fish",
-   "kind": "film",
-   "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1024089",
-   "directors": [
-    "Florian Moch"
-   ],
-   "year": 2026,
-   "runtime_min": 69,
-   "country": null,
-   "program_films": [],
-   "tmdb_id": 1625344,
-   "tmdb_kind": "movie",
-   "original_language": "de",
-   "source": "arena",
-   "series": [],
-   "labels": [],
-   "english": false,
-   "curated": false,
-   "curated_reasons": [],
-   "new": false,
-   "film_slug": "der-regenbogenfisch-the-rainbow-fish-2026",
-   "series_slugs": {},
-   "venue": "Arena Sihlcity",
-   "dates": [
-    {
-     "date": "2026-12-02",
-     "screenings": [
-      {
-       "id": "arena:24972",
-       "start": "2026-12-02T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Saal 2"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=24972&fid=1024089",
-       "language": {
-        "raw": "CH-D",
-        "description": "Swiss German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arena:25086",
-       "start": "2026-12-02T15:40+01:00",
-       "time": "15:40",
-       "auditoriums": [
-        "Saal 18"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25086&fid=1024089",
-       "language": {
-        "raw": "CH-D",
-        "description": "Swiss German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "screenings": [
-      {
-       "id": "arena:25385",
-       "start": "2026-12-05T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Saal 2"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25385&fid=1024089",
-       "language": {
-        "raw": "CH-D",
-        "description": "Swiss German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "screenings": [
-      {
-       "id": "arena:25386",
-       "start": "2026-12-06T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Saal 2"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25386&fid=1024089",
-       "language": {
-        "raw": "CH-D",
-        "description": "Swiss German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "screenings": [
-      {
-       "id": "arena:25384",
-       "start": "2026-12-09T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Saal 2"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25384&fid=1024089",
-       "language": {
-        "raw": "CH-D",
-        "description": "Swiss German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "screenings": [
-      {
-       "id": "arena:25816",
-       "start": "2026-12-12T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Saal 18"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25816&fid=1024089",
-       "language": {
-        "raw": "CH-D",
-        "description": "Swiss German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "screenings": [
-      {
-       "id": "arena:25817",
-       "start": "2026-12-13T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Saal 18"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25817&fid=1024089",
-       "language": {
-        "raw": "CH-D",
-        "description": "Swiss German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "screenings": [
-      {
-       "id": "arena:25815",
-       "start": "2026-12-16T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Saal 18"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25815&fid=1024089",
-       "language": {
-        "raw": "CH-D",
-        "description": "Swiss German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
        },
        "note": null,
        "note_lang": null,
