@@ -1,0 +1,77 @@
+{
+ "date": "2027-03-04",
+ "venues": [
+  {
+   "name": "Riffraff",
+   "operator": "Neugass Kino",
+   "address": null,
+   "listings": [
+    {
+     "title": "Was haben wir gelacht",
+     "venue_title": "Was haben wir gelacht",
+     "subtitle": null,
+     "original_title": "Was haben wir gelacht",
+     "english_title": "Was haben wir gelacht",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/was-haben-wir-gelacht.html",
+     "directors": [
+      "Eva Müller",
+      "Isabel Schneider"
+     ],
+     "year": 2026,
+     "runtime_min": 98,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1698323,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [
+      "Special"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2336766",
+       "start": "2027-03-04T20:00+01:00",
+       "time": "20:00",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/was-haben-wir-gelacht.html?city=zurich&show=2336766#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": "Special",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "was-haben-wir-gelacht-2026",
+     "series_slugs": {}
+    }
+   ]
+  }
+ ]
+}

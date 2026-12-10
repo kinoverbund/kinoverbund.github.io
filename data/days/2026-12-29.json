@@ -31,7 +31,7 @@
      "labels": [
       "LunchKino"
      ],
-     "english": false,
+     "english": true,
      "curated": true,
      "curated_reasons": [
       "special"
@@ -45,11 +45,11 @@
        "auditoriums": [],
        "ticket_url": "https://arthouse.ch/tickets/2336313",
        "language": {
-        "raw": "",
-        "description": "Language not stated",
+        "raw": "D/e",
+        "description": "German; subtitles: English",
         "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
+        "english_subtitles": true,
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -65,7 +65,7 @@
        "label": "LunchKino",
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": true
       }
      ],

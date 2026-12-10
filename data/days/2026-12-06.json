@@ -4060,8 +4060,10 @@
      "series": [],
      "labels": [],
      "english": false,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -4089,10 +4091,10 @@
        "note_lang": null,
        "series": [],
        "label": null,
-       "last": true,
+       "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ],
      "series_slugs": {}
@@ -6001,7 +6003,6 @@
        "curated": false
       }
      ],
-     "film_slug": "ray-gunn-2026",
      "series_slugs": {}
     },
     {
@@ -7607,7 +7608,6 @@
        "curated": false
       }
      ],
-     "film_slug": "ray-gunn-2026",
      "series_slugs": {}
     },
     {
@@ -11298,6 +11298,7 @@
        "curated": true
       }
      ],
+     "film_slug": "was-haben-wir-gelacht-2026",
      "series_slugs": {}
     },
     {
@@ -11602,7 +11603,6 @@
        "curated": true
       }
      ],
-     "film_slug": "gabin-2026",
      "series_slugs": {}
     },
     {
