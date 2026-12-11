@@ -1497,6 +1497,7 @@
     "special"
    ],
    "new": false,
+   "film_slug": "the-lord-of-the-rings-trilogy-extended-2001",
    "series_slugs": {
     "The Ones We Love": "the-ones-we-love-neugass-kino"
    },
@@ -1513,6 +1514,43 @@
         "Riffraff 1"
        ],
        "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/the-lord-of-the-rings-trilogy-extended.html?city=zurich&show=2296296#tickets",
+       "language": {
+        "raw": "en/de",
+        "description": "English; subtitles: German",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "The Ones We Love"
+       ],
+       "label": "The Ones We Love",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-03-29",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2336891",
+       "start": "2027-03-29T10:30+02:00",
+       "time": "10:30",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/the-lord-of-the-rings-trilogy-extended.html?city=zurich&show=2336891#tickets",
        "language": {
         "raw": "en/de",
         "description": "English; subtitles: German",

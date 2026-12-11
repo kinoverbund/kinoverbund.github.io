@@ -80,6 +80,76 @@
    ]
   },
   {
+   "name": "Riffraff",
+   "operator": "Neugass Kino",
+   "address": null,
+   "listings": [
+    {
+     "title": "Şerife Tavşan",
+     "venue_title": "Madame Serife",
+     "subtitle": null,
+     "original_title": "Şerife Tavşan",
+     "english_title": "Şerife Tavşan",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/madame-serife.html",
+     "directors": [
+      "Tareq Daoud"
+     ],
+     "year": 2026,
+     "runtime_min": 105,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1572284,
+     "tmdb_kind": "movie",
+     "original_language": "tr",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [
+      "Special"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2336779",
+       "start": "2027-01-23T17:30+01:00",
+       "time": "17:30",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/madame-serife.html?city=zurich&show=2336779#tickets",
+       "language": {
+        "raw": "tr/de,fr",
+        "description": "Turkish; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": "Special",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "series_slugs": {}
+    }
+   ]
+  },
+  {
    "name": "Xenix",
    "operator": "Xenix",
    "address": null,

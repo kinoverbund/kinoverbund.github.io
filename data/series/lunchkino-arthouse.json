@@ -44,41 +44,6 @@
    "venue": "Arthouse Le Paris",
    "dates": [
     {
-     "date": "2026-12-03",
-     "screenings": [
-      {
-       "id": "arthouse:2323505",
-       "start": "2026-12-03T12:15+01:00",
-       "time": "12:15",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2323505",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "LunchKino"
-       ],
-       "label": "LunchKino",
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": true
-      }
-     ]
-    },
-    {
      "date": "2026-12-04",
      "screenings": [
       {
@@ -967,7 +932,7 @@
    "curated_reasons": [
     "special"
    ],
-   "new": true,
+   "new": false,
    "film_slug": "kochschule-schwarz-2026",
    "series_slugs": {
     "LunchKino": "lunchkino-arthouse"
@@ -1251,7 +1216,7 @@
    "curated_reasons": [
     "special"
    ],
-   "new": true,
+   "new": false,
    "film_slug": "fjord-2026",
    "series_slugs": {
     "LunchKino": "lunchkino-arthouse"
@@ -1500,7 +1465,7 @@
    "curated_reasons": [
     "special"
    ],
-   "new": true,
+   "new": false,
    "film_slug": "everest-the-other-side-2026",
    "series_slugs": {
     "LunchKino": "lunchkino-arthouse"
