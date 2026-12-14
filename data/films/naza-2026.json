@@ -8,72 +8,6 @@
    "original_title": "NAZA",
    "english_title": "NAZA",
    "kind": "film",
-   "film_url": "https://arthouse.ch/movies/naza",
-   "directors": [
-    "Rachel Szor, Yuval Abraham"
-   ],
-   "year": 2026,
-   "runtime_min": 80,
-   "country": "Grossbritannien",
-   "program_films": [],
-   "tmdb_id": 1755291,
-   "tmdb_kind": "movie",
-   "original_language": "en",
-   "source": "arthouse",
-   "series": [],
-   "labels": [],
-   "english": true,
-   "curated": false,
-   "curated_reasons": [],
-   "new": false,
-   "film_slug": "naza-2026",
-   "series_slugs": {},
-   "venue": "Arthouse Piccadilly",
-   "dates": [
-    {
-     "date": "2026-12-06",
-     "screenings": [
-      {
-       "id": "arthouse:2330355",
-       "start": "2026-12-06T11:10+01:00",
-       "time": "11:10",
-       "auditoriums": [
-        "Piccadilly 2"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2330355",
-       "language": {
-        "raw": "Ov/d/e",
-        "description": "Original version; subtitles: German, English",
-        "english_audio": false,
-        "english_subtitles": true,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "NAZA",
-   "venue_title": "NAZA",
-   "subtitle": null,
-   "original_title": "NAZA",
-   "english_title": "NAZA",
-   "kind": "film",
    "film_url": "https://www.riffraff-houdini.ch/de-ch/film/naza.html",
    "directors": [
     "Yuval Abraham",
@@ -90,48 +24,15 @@
    "series": [],
    "labels": [],
    "english": true,
-   "curated": false,
-   "curated_reasons": [],
+   "curated": true,
+   "curated_reasons": [
+    "one venue"
+   ],
    "new": false,
    "film_slug": "naza-2026",
    "series_slugs": {},
    "venue": "Riffraff",
    "dates": [
-    {
-     "date": "2026-12-06",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2329456",
-       "start": "2026-12-06T17:00+01:00",
-       "time": "17:00",
-       "auditoriums": [
-        "Riffraff 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/naza.html?city=zurich&show=2329456#tickets",
-       "language": {
-        "raw": "ov/de,en",
-        "description": "Original version; subtitles: German, English",
-        "english_audio": false,
-        "english_subtitles": true,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-07",
      "screenings": [
@@ -163,7 +64,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2329474",
@@ -193,7 +94,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2329475",
@@ -223,7 +124,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -258,7 +159,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -293,7 +194,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2329511",
@@ -323,7 +224,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -358,7 +259,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -393,7 +294,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2335023",
@@ -423,7 +324,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2335036",
@@ -453,7 +354,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -488,7 +389,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2335068",
@@ -518,7 +419,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -553,7 +454,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -588,7 +489,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2335119",
@@ -618,7 +519,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -653,7 +554,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -688,7 +589,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2335183",
@@ -718,7 +619,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     }

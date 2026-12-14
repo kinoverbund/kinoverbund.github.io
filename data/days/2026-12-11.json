@@ -1820,7 +1820,6 @@
        "curated": false
       }
      ],
-     "film_slug": "kinley-und-der-ruf-der-wildnis-2026",
      "series_slugs": {}
     },
     {
@@ -8771,8 +8770,10 @@
      "series": [],
      "labels": [],
      "english": true,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -8803,7 +8804,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2335023",
@@ -8833,7 +8834,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2335036",
@@ -8863,7 +8864,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ],
      "film_slug": "naza-2026",

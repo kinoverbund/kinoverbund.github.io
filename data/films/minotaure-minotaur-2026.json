@@ -8,23 +8,23 @@
    "original_title": "Minotaure",
    "english_title": "Minotaur",
    "kind": "film",
-   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/minotaur.html",
+   "film_url": "https://arthouse.ch/movies/minotaur",
    "directors": [
     "Andrey Zvyagintsev"
    ],
    "year": 2026,
    "runtime_min": 135,
-   "country": null,
+   "country": "Frankreich",
    "program_films": [],
    "tmdb_id": 848700,
    "tmdb_kind": "movie",
    "original_language": "fr",
-   "source": "riffraff_houdini",
+   "source": "arthouse",
    "series": [
-    "Sneaky Sunday"
+    "LunchKino"
    ],
    "labels": [
-    "Sneaky Sunday"
+    "LunchKino"
    ],
    "english": false,
    "curated": true,
@@ -34,24 +34,22 @@
    "new": false,
    "film_slug": "minotaure-minotaur-2026",
    "series_slugs": {
-    "Sneaky Sunday": "sneaky-sunday-neugass-kino"
+    "LunchKino": "lunchkino-arthouse"
    },
-   "venue": "Riffraff",
+   "venue": "Arthouse Le Paris",
    "dates": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-09",
      "screenings": [
       {
-       "id": "riffraff_houdini:2310299",
-       "start": "2026-12-06T21:00+01:00",
-       "time": "21:00",
-       "auditoriums": [
-        "Riffraff 3"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/minotaur.html?city=zurich&show=2310299#tickets",
+       "id": "arthouse:2323525",
+       "start": "2026-12-09T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2323525",
        "language": {
-        "raw": "ru/de,fr",
-        "description": "Russian; subtitles: German, French",
+        "raw": "Ov/d,f",
+        "description": "Original version; subtitles: German, French",
         "english_audio": false,
         "english_subtitles": false,
         "english_friendly": false
@@ -65,16 +63,47 @@
        "note": null,
        "note_lang": null,
        "series": [
-        "Sneaky Sunday"
+        "LunchKino"
        ],
-       "label": "Sneaky Sunday",
+       "label": "LunchKino",
        "last": false,
        "guest": false,
        "english": false,
        "curated": true
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "title": "Minotaure (Minotaur)",
+   "venue_title": "Minotaur",
+   "subtitle": null,
+   "original_title": "Minotaure",
+   "english_title": "Minotaur",
+   "kind": "film",
+   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/minotaur.html",
+   "directors": [
+    "Andrey Zvyagintsev"
+   ],
+   "year": 2026,
+   "runtime_min": 135,
+   "country": null,
+   "program_films": [],
+   "tmdb_id": 848700,
+   "tmdb_kind": "movie",
+   "original_language": "fr",
+   "source": "riffraff_houdini",
+   "series": [],
+   "labels": [],
+   "english": false,
+   "curated": false,
+   "curated_reasons": [],
+   "new": false,
+   "film_slug": "minotaure-minotaur-2026",
+   "series_slugs": {},
+   "venue": "Riffraff",
+   "dates": [
     {
      "date": "2026-12-10",
      "screenings": [
@@ -707,80 +736,6 @@
        "guest": false,
        "english": false,
        "curated": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Minotaure (Minotaur)",
-   "venue_title": "Minotaur",
-   "subtitle": null,
-   "original_title": "Minotaure",
-   "english_title": "Minotaur",
-   "kind": "film",
-   "film_url": "https://arthouse.ch/movies/minotaur",
-   "directors": [
-    "Andrey Zvyagintsev"
-   ],
-   "year": 2026,
-   "runtime_min": 135,
-   "country": "Frankreich",
-   "program_films": [],
-   "tmdb_id": 848700,
-   "tmdb_kind": "movie",
-   "original_language": "fr",
-   "source": "arthouse",
-   "series": [
-    "LunchKino"
-   ],
-   "labels": [
-    "LunchKino"
-   ],
-   "english": false,
-   "curated": true,
-   "curated_reasons": [
-    "special"
-   ],
-   "new": false,
-   "film_slug": "minotaure-minotaur-2026",
-   "series_slugs": {
-    "LunchKino": "lunchkino-arthouse"
-   },
-   "venue": "Arthouse Le Paris",
-   "dates": [
-    {
-     "date": "2026-12-09",
-     "screenings": [
-      {
-       "id": "arthouse:2323525",
-       "start": "2026-12-09T12:15+01:00",
-       "time": "12:15",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2323525",
-       "language": {
-        "raw": "Ov/d,f",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "LunchKino"
-       ],
-       "label": "LunchKino",
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": true
       }
      ]
     }
