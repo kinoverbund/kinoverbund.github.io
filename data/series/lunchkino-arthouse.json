@@ -44,41 +44,6 @@
    "venue": "Arthouse Le Paris",
    "dates": [
     {
-     "date": "2026-12-07",
-     "screenings": [
-      {
-       "id": "arthouse:2323513",
-       "start": "2026-12-07T12:15+01:00",
-       "time": "12:15",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2323513",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "LunchKino"
-       ],
-       "label": "LunchKino",
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": true
-      }
-     ]
-    },
-    {
      "date": "2026-12-08",
      "screenings": [
       {
@@ -217,7 +182,6 @@
    "english": false,
    "curated": true,
    "curated_reasons": [
-    "one venue",
     "special"
    ],
    "new": false,
@@ -467,10 +431,10 @@
    "english": false,
    "curated": true,
    "curated_reasons": [
-    "one venue",
     "special"
    ],
    "new": false,
+   "film_slug": "derborence-le-temps-des-animaux-derborence-the-age-of-animals-2026",
    "series_slugs": {
     "LunchKino": "lunchkino-arthouse"
    },
@@ -1376,6 +1340,225 @@
        "time": "12:15",
        "auditoriums": [],
        "ticket_url": "https://arthouse.ch/tickets/2336348",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Cycle of Love",
+   "venue_title": "The Cycle of Love",
+   "subtitle": null,
+   "original_title": "The Cycle of Love",
+   "english_title": "The Cycle of Love",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/the-cycle-of-love",
+   "directors": [
+    "Orlando von Einsiedel"
+   ],
+   "year": 2025,
+   "runtime_min": 98,
+   "country": "Grossbritannien",
+   "program_films": [],
+   "tmdb_id": 1537518,
+   "tmdb_kind": "movie",
+   "original_language": "en",
+   "source": "arthouse",
+   "series": [
+    "LunchKino"
+   ],
+   "labels": [
+    "LunchKino"
+   ],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": true,
+   "series_slugs": {
+    "LunchKino": "lunchkino-arthouse"
+   },
+   "venue": "Arthouse Le Paris",
+   "dates": [
+    {
+     "date": "2027-01-14",
+     "screenings": [
+      {
+       "id": "arthouse:2340466",
+       "start": "2027-01-14T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2340466",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Happy Family",
+   "venue_title": "A Happy Family",
+   "subtitle": null,
+   "original_title": "A Happy Family",
+   "english_title": "A Happy Family",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/a-happy-family",
+   "directors": [
+    "Jan-Eric Mack"
+   ],
+   "year": 2026,
+   "runtime_min": 120,
+   "country": "Schweiz",
+   "program_films": [],
+   "tmdb_id": 1700314,
+   "tmdb_kind": "movie",
+   "original_language": "de",
+   "source": "arthouse",
+   "series": [
+    "LunchKino"
+   ],
+   "labels": [
+    "LunchKino"
+   ],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": true,
+   "series_slugs": {
+    "LunchKino": "lunchkino-arthouse"
+   },
+   "venue": "Arthouse Le Paris",
+   "dates": [
+    {
+     "date": "2027-01-25",
+     "screenings": [
+      {
+       "id": "arthouse:2340472",
+       "start": "2027-01-25T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2340472",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gardi Hutter - Da Zero",
+   "venue_title": "Gardi Hutter - Da Zero",
+   "subtitle": null,
+   "original_title": "Gardi Hutter - Da Zero",
+   "english_title": "Gardi Hutter - Da Zero",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/gardi-hutter-da-zero",
+   "directors": [
+    "Miriam Ernst"
+   ],
+   "year": 2026,
+   "runtime_min": 90,
+   "country": "Schweiz",
+   "program_films": [],
+   "tmdb_id": 1767398,
+   "tmdb_kind": "movie",
+   "original_language": "de",
+   "source": "arthouse",
+   "series": [
+    "LunchKino"
+   ],
+   "labels": [
+    "LunchKino"
+   ],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": true,
+   "series_slugs": {
+    "LunchKino": "lunchkino-arthouse"
+   },
+   "venue": "Arthouse Le Paris",
+   "dates": [
+    {
+     "date": "2027-02-09",
+     "screenings": [
+      {
+       "id": "arthouse:2340478",
+       "start": "2027-02-09T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2340478",
        "language": {
         "raw": "",
         "description": "Language not stated",

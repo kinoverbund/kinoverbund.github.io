@@ -1,0 +1,79 @@
+{
+ "date": "2027-02-09",
+ "venues": [
+  {
+   "name": "Arthouse Le Paris",
+   "operator": "Arthouse",
+   "address": null,
+   "listings": [
+    {
+     "title": "Gardi Hutter - Da Zero",
+     "venue_title": "Gardi Hutter - Da Zero",
+     "subtitle": null,
+     "original_title": "Gardi Hutter - Da Zero",
+     "english_title": "Gardi Hutter - Da Zero",
+     "kind": "film",
+     "film_url": "https://arthouse.ch/movies/gardi-hutter-da-zero",
+     "directors": [
+      "Miriam Ernst"
+     ],
+     "year": 2026,
+     "runtime_min": 90,
+     "country": "Schweiz",
+     "program_films": [],
+     "tmdb_id": 1767398,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "arthouse",
+     "series": [
+      "LunchKino"
+     ],
+     "labels": [
+      "LunchKino"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "arthouse:2340478",
+       "start": "2027-02-09T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2340478",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "series_slugs": {
+      "LunchKino": "lunchkino-arthouse"
+     }
+    }
+   ]
+  }
+ ]
+}
