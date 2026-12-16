@@ -450,6 +450,103 @@
    ]
   },
   {
+   "name": "Riffraff",
+   "operator": "Neugass Kino",
+   "address": null,
+   "listings": [
+    {
+     "title": "किंग (King)",
+     "venue_title": "King",
+     "subtitle": null,
+     "original_title": "किंग",
+     "english_title": "King",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/king.html",
+     "directors": [
+      "Siddharth Anand"
+     ],
+     "year": 2026,
+     "runtime_min": 197,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1145110,
+     "tmdb_kind": "movie",
+     "original_language": "hi",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340598",
+       "start": "2026-12-25T15:30+01:00",
+       "time": "15:30",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/king.html?city=zurich&show=2340598#tickets",
+       "language": {
+        "raw": "hi/en",
+        "description": "Hindi; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2340597",
+       "start": "2026-12-25T19:30+01:00",
+       "time": "19:30",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/king.html?city=zurich&show=2340597#tickets",
+       "language": {
+        "raw": "hi/en",
+        "description": "Hindi; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "king-2026",
+     "series_slugs": {}
+    }
+   ]
+  },
+  {
    "name": "Xenix",
    "operator": "Xenix",
    "address": null,
@@ -651,7 +748,6 @@
        "curated": true
       }
      ],
-     "film_slug": "the-birdcage-1996",
      "series_slugs": {
       "Jim Carrey & Robin Williams": "jim-carrey-robin-williams-xenix"
      }
