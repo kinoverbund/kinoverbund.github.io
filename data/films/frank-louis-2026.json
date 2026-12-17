@@ -8,107 +8,6 @@
    "original_title": "Frank & Louis",
    "english_title": "Frank & Louis",
    "kind": "film",
-   "film_url": "https://arthouse.ch/movies/frank-louis",
-   "directors": [
-    "Petra Volpe"
-   ],
-   "year": 2026,
-   "runtime_min": 96,
-   "country": "Schweiz",
-   "program_films": [],
-   "tmdb_id": 1596287,
-   "tmdb_kind": "movie",
-   "original_language": "en",
-   "source": "arthouse",
-   "series": [],
-   "labels": [],
-   "english": true,
-   "curated": false,
-   "curated_reasons": [],
-   "new": false,
-   "film_slug": "frank-louis-2026",
-   "series_slugs": {},
-   "venue": "Arthouse Movie",
-   "dates": [
-    {
-     "date": "2026-12-09",
-     "screenings": [
-      {
-       "id": "arthouse:2328986",
-       "start": "2026-12-09T13:10+01:00",
-       "time": "13:10",
-       "auditoriums": [
-        "Movie 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2328986",
-       "language": {
-        "raw": "E/d,f",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "screenings": [
-      {
-       "id": "arthouse:2334087",
-       "start": "2026-12-13T11:00+01:00",
-       "time": "11:00",
-       "auditoriums": [
-        "Movie 2"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2334087",
-       "language": {
-        "raw": "E/d,f",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Frank & Louis",
-   "venue_title": "Frank & Louis",
-   "subtitle": null,
-   "original_title": "Frank & Louis",
-   "english_title": "Frank & Louis",
-   "kind": "film",
    "film_url": "https://www.riffraff-houdini.ch/de-ch/film/frank-louis.html",
    "directors": [
     "Petra Volpe"
@@ -131,41 +30,6 @@
    "series_slugs": {},
    "venue": "Houdini",
    "dates": [
-    {
-     "date": "2026-12-09",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2330997",
-       "start": "2026-12-09T18:00+01:00",
-       "time": "18:00",
-       "auditoriums": [
-        "Houdini 1"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/frank-louis.html?city=zurich&show=2330997#tickets",
-       "language": {
-        "raw": "en/de,fr",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-10",
      "screenings": [
@@ -599,6 +463,72 @@
        "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/frank-louis.html?city=zurich&show=2338714#tickets",
        "language": {
         "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Frank & Louis",
+   "venue_title": "Frank & Louis",
+   "subtitle": null,
+   "original_title": "Frank & Louis",
+   "english_title": "Frank & Louis",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/frank-louis",
+   "directors": [
+    "Petra Volpe"
+   ],
+   "year": 2026,
+   "runtime_min": 96,
+   "country": "Schweiz",
+   "program_films": [],
+   "tmdb_id": 1596287,
+   "tmdb_kind": "movie",
+   "original_language": "en",
+   "source": "arthouse",
+   "series": [],
+   "labels": [],
+   "english": true,
+   "curated": false,
+   "curated_reasons": [],
+   "new": false,
+   "film_slug": "frank-louis-2026",
+   "series_slugs": {},
+   "venue": "Arthouse Movie",
+   "dates": [
+    {
+     "date": "2026-12-13",
+     "screenings": [
+      {
+       "id": "arthouse:2334087",
+       "start": "2026-12-13T11:00+01:00",
+       "time": "11:00",
+       "auditoriums": [
+        "Movie 2"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2334087",
+       "language": {
+        "raw": "E/d,f",
         "description": "English; subtitles: German, French",
         "english_audio": true,
         "english_subtitles": false,

@@ -1,14 +1,7 @@
 {
- "generated_at": "2026-12-16T04:40:35+01:00",
- "today": "2026-12-16",
+ "generated_at": "2026-12-17T04:42:16+01:00",
+ "today": "2026-12-17",
  "days": [
-  {
-   "date": "2026-12-09",
-   "screenings": 215,
-   "english": 100,
-   "curated": 15,
-   "film": 0
-  },
   {
    "date": "2026-12-10",
    "screenings": 189,
@@ -158,7 +151,7 @@
   },
   {
    "date": "2026-12-31",
-   "screenings": 3,
+   "screenings": 4,
    "english": 0,
    "curated": 3,
    "film": 0
@@ -193,9 +186,9 @@
   },
   {
    "date": "2027-01-05",
-   "screenings": 3,
-   "english": 2,
-   "curated": 3,
+   "screenings": 4,
+   "english": 3,
+   "curated": 4,
    "film": 0
   },
   {
@@ -389,16 +382,16 @@
   },
   {
    "date": "2027-02-02",
-   "screenings": 2,
-   "english": 0,
-   "curated": 2,
+   "screenings": 4,
+   "english": 1,
+   "curated": 3,
    "film": 0
   },
   {
    "date": "2027-02-03",
-   "screenings": 4,
+   "screenings": 6,
    "english": 1,
-   "curated": 4,
+   "curated": 6,
    "film": 0
   },
   {
@@ -531,31 +524,31 @@
  "sources": {
   "arena": {
    "ok": true,
-   "run_at": "2026-12-16T03:32:05+00:00"
+   "run_at": "2026-12-17T03:32:13+00:00"
   },
   "arthouse": {
    "ok": true,
-   "run_at": "2026-12-16T03:33:05+00:00"
+   "run_at": "2026-12-17T03:33:09+00:00"
   },
   "bluecinema": {
    "ok": true,
-   "run_at": "2026-12-16T03:34:29+00:00"
+   "run_at": "2026-12-17T03:34:38+00:00"
   },
   "filmstelle": {
    "ok": true,
-   "run_at": "2026-12-16T03:38:46+00:00"
+   "run_at": "2026-12-17T03:39:24+00:00"
   },
   "kinokoni": {
    "ok": true,
-   "run_at": "2026-12-16T03:38:49+00:00"
+   "run_at": "2026-12-17T03:39:26+00:00"
   },
   "riffraff_houdini": {
    "ok": true,
-   "run_at": "2026-12-16T03:38:50+00:00"
+   "run_at": "2026-12-17T03:39:28+00:00"
   },
   "xenix": {
    "ok": true,
-   "run_at": "2026-12-16T03:40:09+00:00"
+   "run_at": "2026-12-17T03:40:54+00:00"
   }
  },
  "venues": [
@@ -567,11 +560,10 @@
    "website": "https://www.arena.ch",
    "formats": [
     "dcp",
-    "4dx",
-    "onyx"
+    "onyx",
+    "4dx"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -588,7 +580,6 @@
     "2026-12-23"
    ],
    "screenings": {
-    "2026-12-09": 60,
     "2026-12-10": 49,
     "2026-12-11": 49,
     "2026-12-12": 78,
@@ -621,7 +612,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -656,7 +646,6 @@
     "2027-02-09"
    ],
    "screenings": {
-    "2026-12-09": 4,
     "2026-12-10": 4,
     "2026-12-11": 4,
     "2026-12-12": 4,
@@ -699,7 +688,7 @@
     {
      "name": "LunchKino",
      "slug": "lunchkino-arthouse",
-     "first": "2026-12-09",
+     "first": "2026-12-10",
      "last": "2027-02-09"
     },
     {
@@ -732,7 +721,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -747,6 +735,7 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
+    "2026-12-31",
     "2027-01-04",
     "2027-01-06",
     "2027-01-15",
@@ -758,7 +747,6 @@
     "2027-04-16"
    ],
    "screenings": {
-    "2026-12-09": 8,
     "2026-12-10": 8,
     "2026-12-11": 8,
     "2026-12-12": 8,
@@ -773,6 +761,7 @@
     "2026-12-21": 7,
     "2026-12-22": 7,
     "2026-12-23": 7,
+    "2026-12-31": 1,
     "2027-01-04": 1,
     "2027-01-06": 1,
     "2027-01-15": 1,
@@ -831,7 +820,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -859,7 +847,6 @@
     "2027-06-19"
    ],
    "screenings": {
-    "2026-12-09": 7,
     "2026-12-10": 6,
     "2026-12-11": 6,
     "2026-12-12": 6,
@@ -926,13 +913,12 @@
    "website": "https://www.bluecinema.ch",
    "formats": [
     "dcp",
+    "imax",
     "4dx",
     "3d",
-    "imax",
     "infinity-vision"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -958,7 +944,6 @@
     "2027-01-10"
    ],
    "screenings": {
-    "2026-12-09": 39,
     "2026-12-10": 35,
     "2026-12-11": 42,
     "2026-12-12": 57,
@@ -1025,7 +1010,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -1042,7 +1026,6 @@
     "2026-12-23"
    ],
    "screenings": {
-    "2026-12-09": 23,
     "2026-12-10": 23,
     "2026-12-11": 24,
     "2026-12-12": 24,
@@ -1083,7 +1066,6 @@
     "3d"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -1100,7 +1082,6 @@
     "2026-12-23"
    ],
    "screenings": {
-    "2026-12-09": 12,
     "2026-12-10": 12,
     "2026-12-11": 12,
     "2026-12-12": 12,
@@ -1133,7 +1114,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -1147,10 +1127,10 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2027-01-05"
    ],
    "screenings": {
-    "2026-12-09": 5,
     "2026-12-10": 5,
     "2026-12-11": 5,
     "2026-12-12": 5,
@@ -1164,14 +1144,22 @@
     "2026-12-20": 6,
     "2026-12-21": 4,
     "2026-12-22": 4,
-    "2026-12-23": 6
+    "2026-12-23": 6,
+    "2027-01-05": 1
    },
    "sources": [
     "bluecinema"
    ],
    "instagram": "https://www.instagram.com/bluecinema.ch",
    "since": null,
-   "series": []
+   "series": [
+    {
+     "name": "Iconic Night",
+     "slug": "iconic-night-blue-cinema",
+     "first": "2027-01-05",
+     "last": "2027-01-05"
+    }
+   ]
   },
   {
    "slug": "filmstelle",
@@ -1212,7 +1200,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -1238,7 +1225,6 @@
     "2027-01-27"
    ],
    "screenings": {
-    "2026-12-09": 24,
     "2026-12-10": 23,
     "2026-12-11": 20,
     "2026-12-12": 20,
@@ -1287,7 +1273,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -1302,10 +1287,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2027-01-20"
+    "2027-01-20",
+    "2027-02-02"
    ],
    "screenings": {
-    "2026-12-09": 17,
     "2026-12-10": 10,
     "2026-12-11": 10,
     "2026-12-12": 13,
@@ -1320,7 +1305,8 @@
     "2026-12-21": 18,
     "2026-12-22": 18,
     "2026-12-23": 18,
-    "2027-01-20": 1
+    "2027-01-20": 1,
+    "2027-02-02": 1
    },
    "sources": [
     "kinokoni"
@@ -1352,7 +1338,6 @@
     "dcp"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -1384,13 +1369,14 @@
     "2027-01-23",
     "2027-01-24",
     "2027-01-29",
+    "2027-02-02",
+    "2027-02-03",
     "2027-02-05",
     "2027-03-04",
     "2027-03-28",
     "2027-03-29"
    ],
    "screenings": {
-    "2026-12-09": 13,
     "2026-12-10": 12,
     "2026-12-11": 16,
     "2026-12-12": 16,
@@ -1422,6 +1408,8 @@
     "2027-01-23": 1,
     "2027-01-24": 2,
     "2027-01-29": 1,
+    "2027-02-02": 1,
+    "2027-02-03": 2,
     "2027-02-05": 1,
     "2027-03-04": 1,
     "2027-03-28": 1,
@@ -1434,16 +1422,16 @@
    "since": 1998,
    "series": [
     {
-     "name": "The Ones We Love",
-     "slug": "the-ones-we-love-neugass-kino",
-     "first": "2026-12-09",
-     "last": "2027-03-29"
-    },
-    {
      "name": "Sneaky Sunday",
      "slug": "sneaky-sunday-neugass-kino",
      "first": "2026-12-13",
      "last": "2027-01-24"
+    },
+    {
+     "name": "The Ones We Love",
+     "slug": "the-ones-we-love-neugass-kino",
+     "first": "2026-12-15",
+     "last": "2027-03-29"
     },
     {
      "name": "Queer Things",
@@ -1460,12 +1448,11 @@
    "address": "Kanzleistrasse 52, 8004 Zürich",
    "website": "https://www.xenix.ch",
    "formats": [
-    "digital",
     "dcp",
+    "digital",
     "35mm"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -1523,7 +1510,6 @@
     "2027-02-03"
    ],
    "screenings": {
-    "2026-12-09": 3,
     "2026-12-10": 2,
     "2026-12-11": 3,
     "2026-12-12": 3,
@@ -1587,21 +1573,9 @@
    "since": 1980,
    "series": [
     {
-     "name": "Jim Carrey & Robin Williams",
-     "slug": "jim-carrey-robin-williams-xenix",
-     "first": "2026-12-09",
-     "last": "2027-01-06"
-    },
-    {
-     "name": "Kinderkino",
-     "slug": "kinderkino-xenix",
-     "first": "2026-12-09",
-     "last": "2027-02-03"
-    },
-    {
      "name": "Na Hong-jin",
      "slug": "na-hong-jin-xenix",
-     "first": "2026-12-09",
+     "first": "2026-12-10",
      "last": "2027-01-05"
     },
     {
@@ -1609,6 +1583,12 @@
      "slug": "wie-neu-xenix",
      "first": "2026-12-10",
      "last": "2027-01-21"
+    },
+    {
+     "name": "Jim Carrey & Robin Williams",
+     "slug": "jim-carrey-robin-williams-xenix",
+     "first": "2026-12-11",
+     "last": "2027-01-06"
     },
     {
      "name": "Double Feature «Rubber Face»",
@@ -1627,6 +1607,12 @@
      "slug": "in-celluloid-we-trust-xenix",
      "first": "2026-12-13",
      "last": "2027-01-06"
+    },
+    {
+     "name": "Kinderkino",
+     "slug": "kinderkino-xenix",
+     "first": "2026-12-13",
+     "last": "2027-02-03"
     },
     {
      "name": "Weihnachtsprogramm am 24. Dezember",
@@ -1683,6 +1669,7 @@
   "Kinderkino": "kinderkino-xenix",
   "Jim Carrey & Robin Williams": "jim-carrey-robin-williams-xenix",
   "In Celluloid We trust": "in-celluloid-we-trust-xenix",
+  "Iconic Night": "iconic-night-blue-cinema",
   "Horror Night": "horror-night-blue-cinema",
   "Hello Family": "hello-family-blue-cinema",
   "En Route": "en-route-xenix",
@@ -1708,6 +1695,7 @@
    "en-route-xenix",
    "hello-family-blue-cinema",
    "horror-night-blue-cinema",
+   "iconic-night-blue-cinema",
    "in-celluloid-we-trust-xenix",
    "jim-carrey-robin-williams-xenix",
    "kinderkino-xenix",
@@ -1745,10 +1733,8 @@
    "augure-omen-2023",
    "avengers-doomsday-2026",
    "bashu-the-little-stranger-1986",
-   "behemoth-2026",
    "berliner-philharmoniker-silvesterkonzert-2026-new-years-eve-concert-with-berliner-philharmoniker-2026",
    "bye-bye-tiberiade-bye-bye-tiberias-2023",
-   "carol-2015",
    "ceci-nest-pas-un-film-francais-this-is-not-a-french-film-2026",
    "chreis-7",
    "club-kid-2026",
@@ -1757,6 +1743,7 @@
    "dao-2026",
    "das-erbe-der-bergler-alpine-saga-2006",
    "das-neinhorn-der-film-the-unicorn-that-said-no-2027",
+   "day-drinker-2027",
    "dead-poets-society-1989",
    "der-perfekte-urlaub-the-perfect-holiday-2026",
    "der-regenbogenfisch-the-rainbow-fish-2026",
@@ -1776,7 +1763,6 @@
    "festive-fun-with-peppa-2026",
    "fjord-2026",
    "focker-in-law-2026",
-   "forgotten-island-2026",
    "forrest-gump-1994",
    "frank-louis-2026",
    "frau-winkler-verlasst-das-haus-how-can-i-help-2026",
@@ -1797,10 +1783,10 @@
    "home-alone-1990",
    "hook-1991",
    "hope-2026",
-   "how-to-rob-a-bank-2026",
    "howl-s-moving-castle-2004",
    "i-play-rocky-2026",
    "insomnia-2002",
+   "intouchables-the-intouchables-2011",
    "it-s-a-wonderful-life-1946",
    "je-so-pazzo-2026",
    "jim-queen-jim-queen-and-the-quest-for-chloroqueer-2026",
@@ -1808,8 +1794,7 @@
    "jumanji-open-world-2026",
    "juste-une-illusion-just-an-illusion-2026",
    "king-2026",
-   "kinley-und-der-ruf-der-wildnis-2026",
-   "kochschule-schwarz-2026",
+   "kochschule-schwarz-cookery-school-schwarz-2026",
    "komplizinnen-1987",
    "kurzfilmprogramm-faire-part",
    "la-bola-negra-2026",
@@ -1838,13 +1823,13 @@
    "o-riso-e-a-faca-i-only-rest-in-the-storm-2025",
    "ojczyzna-fatherland-2026",
    "oldboy-2003",
-   "one-hour-photo-2002",
    "only-lovers-left-alive-2013",
    "other-mommy-2026",
    "outnow-kinoquiz-v-am-rande-des-universums-2027",
    "paddington-2-2017",
    "pat-mat-zimni-radovanky-pat-mat-winter-fun-2018",
    "resident-evil-2026",
+   "riffraff-roulette",
    "s-a-december-tale-2-the-lost-letter-2026",
    "saint-omer-2022",
    "schellen-ursli-little-mountain-boy-2015",
@@ -1853,7 +1838,6 @@
    "shaun-the-sheep-the-beast-of-mossy-bottom-2026",
    "sing-2016",
    "some-like-it-hot-1959",
-   "spider-man-brand-new-day-2026",
    "staatsschutz-prosecution-2026",
    "strm-nordwarts-zur-freiheit-2026",
    "tekkonkinkreet-2006",
@@ -1870,6 +1854,7 @@
    "the-fisher-king-1991",
    "the-hunger-games-sunrise-on-the-reaping-2026",
    "the-lord-of-the-rings-trilogy-extended-2001",
+   "the-lost-world-jurassic-park-1997",
    "the-mask-1994",
    "the-odyssey-2026",
    "the-only-living-pickpocket-in-new-york-2026",

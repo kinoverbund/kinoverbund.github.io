@@ -32,101 +32,6 @@
    "venue": "blue Capitol",
    "dates": [
     {
-     "date": "2026-12-09",
-     "screenings": [
-      {
-       "id": "bluecinema:3348838",
-       "start": "2026-12-09T13:00+01:00",
-       "time": "13:00",
-       "auditoriums": [
-        "Capitol 2"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3348838/seating",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "bluecinema:3348813",
-       "start": "2026-12-09T15:30+01:00",
-       "time": "15:30",
-       "auditoriums": [
-        "Capitol 5"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3348813/seating",
-       "language": {
-        "raw": "EN/DE/FR",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      },
-      {
-       "id": "bluecinema:3348826",
-       "start": "2026-12-09T18:15+01:00",
-       "time": "18:15",
-       "auditoriums": [
-        "Capitol 2"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3348826/seating",
-       "language": {
-        "raw": "EN/DE/FR",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-10",
      "screenings": [
       {
@@ -1038,104 +943,6 @@
    "series_slugs": {},
    "venue": "blue Abaton",
    "dates": [
-    {
-     "date": "2026-12-09",
-     "screenings": [
-      {
-       "id": "bluecinema:3348420",
-       "start": "2026-12-09T13:30+01:00",
-       "time": "13:30",
-       "auditoriums": [
-        "Abaton B"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3348420/seating",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "bluecinema:3348374",
-       "start": "2026-12-09T15:55+01:00",
-       "time": "15:55",
-       "auditoriums": [
-        "Abaton 2"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3348374/seating",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [
-         "4dx",
-         "3d"
-        ],
-        "assumed": true,
-        "raw": "4DX 3D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "bluecinema:3348429",
-       "start": "2026-12-09T17:45+01:00",
-       "time": "17:45",
-       "auditoriums": [
-        "Abaton 4"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3348429/seating",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-10",
      "screenings": [
@@ -2128,24 +1935,24 @@
   },
   {
    "title": "Hexed",
-   "venue_title": "Wie verhext",
+   "venue_title": "Hexed",
    "subtitle": null,
    "original_title": "Hexed",
    "english_title": "Hexed",
    "kind": "film",
-   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html",
+   "film_url": "https://www.bluecinema.ch/de/movies/3161228?cinemas=cc9b2e82-3ec8-4681-a06b-a8fc9f1d0b9d",
    "directors": [
     "Jason Hand",
     "Josie Trinidad"
    ],
    "year": 2026,
    "runtime_min": 109,
-   "country": null,
+   "country": "Vereinigte Staaten von Amerika",
    "program_films": [],
    "tmdb_id": 1538497,
    "tmdb_kind": "movie",
    "original_language": "en",
-   "source": "riffraff_houdini",
+   "source": "bluecinema",
    "series": [],
    "labels": [],
    "english": false,
@@ -2154,21 +1961,21 @@
    "new": false,
    "film_slug": "hexed-2026",
    "series_slugs": {},
-   "venue": "Houdini",
+   "venue": "blue Corso",
    "dates": [
     {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "screenings": [
       {
-       "id": "riffraff_houdini:2331003",
-       "start": "2026-12-09T13:40+01:00",
-       "time": "13:40",
+       "id": "bluecinema:3350546",
+       "start": "2026-12-10T14:15+01:00",
+       "time": "14:15",
        "auditoriums": [
-        "Houdini 4"
+        "Corso 4"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2331003#tickets",
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3350546/seating",
        "language": {
-        "raw": "de",
+        "raw": "DE",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -2178,7 +1985,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": null
+        "raw": "2D"
        },
        "note": null,
        "note_lang": null,
@@ -2195,15 +2002,15 @@
      "date": "2026-12-11",
      "screenings": [
       {
-       "id": "riffraff_houdini:2333430",
-       "start": "2026-12-11T15:20+01:00",
-       "time": "15:20",
+       "id": "bluecinema:3350502",
+       "start": "2026-12-11T14:15+01:00",
+       "time": "14:15",
        "auditoriums": [
-        "Houdini 3"
+        "Corso 4"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2333430#tickets",
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3350502/seating",
        "language": {
-        "raw": "de",
+        "raw": "DE",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -2213,7 +2020,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": null
+        "raw": "2D"
        },
        "note": null,
        "note_lang": null,
@@ -2230,15 +2037,15 @@
      "date": "2026-12-12",
      "screenings": [
       {
-       "id": "riffraff_houdini:2332146",
-       "start": "2026-12-12T15:20+01:00",
-       "time": "15:20",
+       "id": "bluecinema:3350500",
+       "start": "2026-12-12T14:15+01:00",
+       "time": "14:15",
        "auditoriums": [
-        "Houdini 3"
+        "Corso 4"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2332146#tickets",
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3350500/seating",
        "language": {
-        "raw": "de",
+        "raw": "DE",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -2248,7 +2055,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": null
+        "raw": "2D"
        },
        "note": null,
        "note_lang": null,
@@ -2265,15 +2072,15 @@
      "date": "2026-12-13",
      "screenings": [
       {
-       "id": "riffraff_houdini:2333458",
-       "start": "2026-12-13T15:20+01:00",
-       "time": "15:20",
+       "id": "bluecinema:3350499",
+       "start": "2026-12-13T14:15+01:00",
+       "time": "14:15",
        "auditoriums": [
-        "Houdini 3"
+        "Corso 3"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2333458#tickets",
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3350499/seating",
        "language": {
-        "raw": "de",
+        "raw": "DE",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -2283,7 +2090,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": null
+        "raw": "2D"
        },
        "note": null,
        "note_lang": null,
@@ -2300,15 +2107,15 @@
      "date": "2026-12-14",
      "screenings": [
       {
-       "id": "riffraff_houdini:2333486",
-       "start": "2026-12-14T15:20+01:00",
-       "time": "15:20",
+       "id": "bluecinema:3350496",
+       "start": "2026-12-14T14:15+01:00",
+       "time": "14:15",
        "auditoriums": [
-        "Houdini 4"
+        "Corso 4"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2333486#tickets",
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3350496/seating",
        "language": {
-        "raw": "de",
+        "raw": "DE",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -2318,7 +2125,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": null
+        "raw": "2D"
        },
        "note": null,
        "note_lang": null,
@@ -2335,15 +2142,15 @@
      "date": "2026-12-15",
      "screenings": [
       {
-       "id": "riffraff_houdini:2333749",
-       "start": "2026-12-15T15:20+01:00",
-       "time": "15:20",
+       "id": "bluecinema:3350493",
+       "start": "2026-12-15T14:15+01:00",
+       "time": "14:15",
        "auditoriums": [
-        "Houdini 3"
+        "Corso 4"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2333749#tickets",
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3350493/seating",
        "language": {
-        "raw": "de",
+        "raw": "DE",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -2353,7 +2160,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": null
+        "raw": "2D"
        },
        "note": null,
        "note_lang": null,
@@ -2370,15 +2177,15 @@
      "date": "2026-12-16",
      "screenings": [
       {
-       "id": "riffraff_houdini:2333882",
-       "start": "2026-12-16T15:20+01:00",
-       "time": "15:20",
+       "id": "bluecinema:3350611",
+       "start": "2026-12-16T14:00+01:00",
+       "time": "14:00",
        "auditoriums": [
-        "Houdini 3"
+        "Corso 4"
        ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2333882#tickets",
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3350611/seating",
        "language": {
-        "raw": "de",
+        "raw": "DE",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -2388,217 +2195,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2340209",
-       "start": "2026-12-17T13:40+01:00",
-       "time": "13:40",
-       "auditoriums": [
-        "Houdini 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340209#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2340213",
-       "start": "2026-12-19T13:40+01:00",
-       "time": "13:40",
-       "auditoriums": [
-        "Houdini 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340213#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2340214",
-       "start": "2026-12-20T13:40+01:00",
-       "time": "13:40",
-       "auditoriums": [
-        "Houdini 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340214#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2340215",
-       "start": "2026-12-21T13:40+01:00",
-       "time": "13:40",
-       "auditoriums": [
-        "Houdini 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340215#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2340216",
-       "start": "2026-12-22T13:40+01:00",
-       "time": "13:40",
-       "auditoriums": [
-        "Houdini 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340216#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2340217",
-       "start": "2026-12-23T13:40+01:00",
-       "time": "13:40",
-       "auditoriums": [
-        "Houdini 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340217#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
+        "raw": "2D"
        },
        "note": null,
        "note_lang": null,
@@ -2635,7 +2232,7 @@
    "source": "arena",
    "series": [],
    "labels": [],
-   "english": true,
+   "english": false,
    "curated": false,
    "curated_reasons": [],
    "new": false,
@@ -2643,163 +2240,6 @@
    "series_slugs": {},
    "venue": "Arena Sihlcity",
    "dates": [
-    {
-     "date": "2026-12-09",
-     "screenings": [
-      {
-       "id": "arena:25415",
-       "start": "2026-12-09T14:00+01:00",
-       "time": "14:00",
-       "auditoriums": [
-        "Saal 9 3D"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25415&fid=1023625",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [
-         "4dx"
-        ],
-        "assumed": true,
-        "raw": "4DX"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arena:25441",
-       "start": "2026-12-09T14:20+01:00",
-       "time": "14:20",
-       "auditoriums": [
-        "Saal 16"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25441&fid=1023625",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arena:25451",
-       "start": "2026-12-09T14:30+01:00",
-       "time": "14:30",
-       "auditoriums": [
-        "Saal 18"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25451&fid=1023625",
-       "language": {
-        "raw": "EN/de,fr",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      },
-      {
-       "id": "arena:25495",
-       "start": "2026-12-09T15:50+01:00",
-       "time": "15:50",
-       "auditoriums": [
-        "Saal 7"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25495&fid=1023625",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arena:25592",
-       "start": "2026-12-09T18:10+01:00",
-       "time": "18:10",
-       "auditoriums": [
-        "Saal 2"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=25592&fid=1023625",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-10",
      "screenings": [
@@ -3940,24 +3380,24 @@
   },
   {
    "title": "Hexed",
-   "venue_title": "Hexed",
+   "venue_title": "Wie verhext",
    "subtitle": null,
    "original_title": "Hexed",
    "english_title": "Hexed",
    "kind": "film",
-   "film_url": "https://www.bluecinema.ch/de/movies/3161228?cinemas=cc9b2e82-3ec8-4681-a06b-a8fc9f1d0b9d",
+   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html",
    "directors": [
     "Jason Hand",
     "Josie Trinidad"
    ],
    "year": 2026,
    "runtime_min": 109,
-   "country": "Vereinigte Staaten von Amerika",
+   "country": null,
    "program_films": [],
    "tmdb_id": 1538497,
    "tmdb_kind": "movie",
    "original_language": "en",
-   "source": "bluecinema",
+   "source": "riffraff_houdini",
    "series": [],
    "labels": [],
    "english": false,
@@ -3966,91 +3406,21 @@
    "new": false,
    "film_slug": "hexed-2026",
    "series_slugs": {},
-   "venue": "blue Corso",
+   "venue": "Houdini",
    "dates": [
-    {
-     "date": "2026-12-09",
-     "screenings": [
-      {
-       "id": "bluecinema:3348833",
-       "start": "2026-12-09T14:00+01:00",
-       "time": "14:00",
-       "auditoriums": [
-        "Corso 2"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3348833/seating",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "screenings": [
-      {
-       "id": "bluecinema:3350546",
-       "start": "2026-12-10T14:15+01:00",
-       "time": "14:15",
-       "auditoriums": [
-        "Corso 4"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3350546/seating",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-11",
      "screenings": [
       {
-       "id": "bluecinema:3350502",
-       "start": "2026-12-11T14:15+01:00",
-       "time": "14:15",
+       "id": "riffraff_houdini:2333430",
+       "start": "2026-12-11T15:20+01:00",
+       "time": "15:20",
        "auditoriums": [
-        "Corso 4"
+        "Houdini 3"
        ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3350502/seating",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2333430#tickets",
        "language": {
-        "raw": "DE",
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -4060,7 +3430,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": "2D"
+        "raw": null
        },
        "note": null,
        "note_lang": null,
@@ -4077,15 +3447,15 @@
      "date": "2026-12-12",
      "screenings": [
       {
-       "id": "bluecinema:3350500",
-       "start": "2026-12-12T14:15+01:00",
-       "time": "14:15",
+       "id": "riffraff_houdini:2332146",
+       "start": "2026-12-12T15:20+01:00",
+       "time": "15:20",
        "auditoriums": [
-        "Corso 4"
+        "Houdini 3"
        ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3350500/seating",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2332146#tickets",
        "language": {
-        "raw": "DE",
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -4095,7 +3465,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": "2D"
+        "raw": null
        },
        "note": null,
        "note_lang": null,
@@ -4112,15 +3482,15 @@
      "date": "2026-12-13",
      "screenings": [
       {
-       "id": "bluecinema:3350499",
-       "start": "2026-12-13T14:15+01:00",
-       "time": "14:15",
+       "id": "riffraff_houdini:2333458",
+       "start": "2026-12-13T15:20+01:00",
+       "time": "15:20",
        "auditoriums": [
-        "Corso 3"
+        "Houdini 3"
        ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3350499/seating",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2333458#tickets",
        "language": {
-        "raw": "DE",
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -4130,7 +3500,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": "2D"
+        "raw": null
        },
        "note": null,
        "note_lang": null,
@@ -4147,15 +3517,15 @@
      "date": "2026-12-14",
      "screenings": [
       {
-       "id": "bluecinema:3350496",
-       "start": "2026-12-14T14:15+01:00",
-       "time": "14:15",
+       "id": "riffraff_houdini:2333486",
+       "start": "2026-12-14T15:20+01:00",
+       "time": "15:20",
        "auditoriums": [
-        "Corso 4"
+        "Houdini 4"
        ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3350496/seating",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2333486#tickets",
        "language": {
-        "raw": "DE",
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -4165,7 +3535,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": "2D"
+        "raw": null
        },
        "note": null,
        "note_lang": null,
@@ -4182,15 +3552,15 @@
      "date": "2026-12-15",
      "screenings": [
       {
-       "id": "bluecinema:3350493",
-       "start": "2026-12-15T14:15+01:00",
-       "time": "14:15",
+       "id": "riffraff_houdini:2333749",
+       "start": "2026-12-15T15:20+01:00",
+       "time": "15:20",
        "auditoriums": [
-        "Corso 4"
+        "Houdini 3"
        ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3350493/seating",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2333749#tickets",
        "language": {
-        "raw": "DE",
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -4200,7 +3570,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": "2D"
+        "raw": null
        },
        "note": null,
        "note_lang": null,
@@ -4217,15 +3587,15 @@
      "date": "2026-12-16",
      "screenings": [
       {
-       "id": "bluecinema:3350611",
-       "start": "2026-12-16T14:00+01:00",
-       "time": "14:00",
+       "id": "riffraff_houdini:2333882",
+       "start": "2026-12-16T15:20+01:00",
+       "time": "15:20",
        "auditoriums": [
-        "Corso 4"
+        "Houdini 3"
        ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3350611/seating",
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2333882#tickets",
        "language": {
-        "raw": "DE",
+        "raw": "de",
         "description": "German",
         "english_audio": false,
         "english_subtitles": false,
@@ -4235,7 +3605,217 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": "2D"
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340209",
+       "start": "2026-12-17T13:40+01:00",
+       "time": "13:40",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340209#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340213",
+       "start": "2026-12-19T13:40+01:00",
+       "time": "13:40",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340213#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340214",
+       "start": "2026-12-20T13:40+01:00",
+       "time": "13:40",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340214#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340215",
+       "start": "2026-12-21T13:40+01:00",
+       "time": "13:40",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340215#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340216",
+       "start": "2026-12-22T13:40+01:00",
+       "time": "13:40",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340216#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340217",
+       "start": "2026-12-23T13:40+01:00",
+       "time": "13:40",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340217#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
        },
        "note": null,
        "note_lang": null,
@@ -4280,71 +3860,6 @@
    "series_slugs": {},
    "venue": "KINOKONI Zürich",
    "dates": [
-    {
-     "date": "2026-12-09",
-     "screenings": [
-      {
-       "id": "kinokoni:50-10607",
-       "start": "2026-12-09T15:00+01:00",
-       "time": "15:00",
-       "auditoriums": [
-        "FilmLounge 5"
-       ],
-       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10607/seats",
-       "language": {
-        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      },
-      {
-       "id": "kinokoni:50-10611",
-       "start": "2026-12-09T17:10+01:00",
-       "time": "17:10",
-       "auditoriums": [
-        "Saal1"
-       ],
-       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10611/seats",
-       "language": {
-        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-12",
      "screenings": [
