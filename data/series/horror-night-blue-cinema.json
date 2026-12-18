@@ -15,21 +15,21 @@
  },
  "films": [
   {
-   "title": "Hokum",
-   "venue_title": "Hokum",
+   "title": "Werwulf",
+   "venue_title": "Werwulf",
    "subtitle": null,
-   "original_title": "Hokum",
-   "english_title": "Hokum",
+   "original_title": "Werwulf",
+   "english_title": "Werwulf",
    "kind": "film",
-   "film_url": "https://www.bluecinema.ch/de/movies/3304873?cinemas=8b8e41ef-4836-4d0c-90ce-72a7a4cfdb09",
+   "film_url": "https://www.bluecinema.ch/de/movies/3297940?cinemas=8b8e41ef-4836-4d0c-90ce-72a7a4cfdb09",
    "directors": [
-    "Damian Mc Carthy"
+    "Robert Eggers"
    ],
    "year": 2026,
-   "runtime_min": 107,
-   "country": "Ireland",
+   "runtime_min": 120,
+   "country": "Vereinigte Staaten von Amerika",
    "program_films": [],
-   "tmdb_id": 1430077,
+   "tmdb_id": 1421903,
    "tmdb_kind": "movie",
    "original_language": "en",
    "source": "bluecinema",
@@ -42,27 +42,27 @@
    "curated_reasons": [
     "special"
    ],
-   "new": false,
-   "film_slug": "hokum-2026",
+   "new": true,
+   "film_slug": "werwulf-2026",
    "series_slugs": {
     "Horror Night": "horror-night-blue-cinema"
    },
    "venue": "blue Capitol",
    "dates": [
     {
-     "date": "2026-12-10",
+     "date": "2027-01-07",
      "screenings": [
       {
-       "id": "bluecinema:3342284",
-       "start": "2026-12-10T20:00+01:00",
+       "id": "bluecinema:3351311",
+       "start": "2027-01-07T20:00+01:00",
        "time": "20:00",
        "auditoriums": [
         "Capitol 1"
        ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3342284/seating",
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3351311/seating",
        "language": {
-        "raw": "EN/DE",
-        "description": "English; subtitles: German",
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
         "english_audio": true,
         "english_subtitles": false,
         "english_friendly": true
