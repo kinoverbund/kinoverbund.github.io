@@ -32,7 +32,7 @@
    "labels": [
     "StricKino"
    ],
-   "english": false,
+   "english": true,
    "curated": true,
    "curated_reasons": [
     "rep",
@@ -51,14 +51,16 @@
        "id": "arthouse:2250099",
        "start": "2027-01-04T18:00+01:00",
        "time": "18:00",
-       "auditoriums": [],
+       "auditoriums": [
+        "Movie 2"
+       ],
        "ticket_url": "https://arthouse.ch/tickets/2250099",
        "language": {
-        "raw": "",
-        "description": "Language not stated",
-        "english_audio": false,
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
         "english_subtitles": false,
-        "english_friendly": false
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -74,7 +76,7 @@
        "label": "StricKino",
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": true
       }
      ]

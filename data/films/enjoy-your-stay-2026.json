@@ -8,72 +8,6 @@
    "original_title": "Enjoy Your Stay",
    "english_title": "Enjoy Your Stay",
    "kind": "film",
-   "film_url": "https://arthouse.ch/movies/enjoy-your-stay",
-   "directors": [
-    "Dominik Locher"
-   ],
-   "year": 2026,
-   "runtime_min": 100,
-   "country": "Schweiz",
-   "program_films": [],
-   "tmdb_id": 1616187,
-   "tmdb_kind": "movie",
-   "original_language": "en",
-   "source": "arthouse",
-   "series": [],
-   "labels": [],
-   "english": false,
-   "curated": false,
-   "curated_reasons": [],
-   "new": false,
-   "film_slug": "enjoy-your-stay-2026",
-   "series_slugs": {},
-   "venue": "Arthouse Movie",
-   "dates": [
-    {
-     "date": "2026-12-13",
-     "screenings": [
-      {
-       "id": "arthouse:2334083",
-       "start": "2026-12-13T10:45+01:00",
-       "time": "10:45",
-       "auditoriums": [
-        "Movie 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2334083",
-       "language": {
-        "raw": "Ov/d,f",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Enjoy Your Stay",
-   "venue_title": "Enjoy Your Stay",
-   "subtitle": null,
-   "original_title": "Enjoy Your Stay",
-   "english_title": "Enjoy Your Stay",
-   "kind": "film",
    "film_url": "https://www.riffraff-houdini.ch/de-ch/film/enjoy-your-stay.html",
    "directors": [
     "Dominik Locher"
@@ -89,48 +23,15 @@
    "series": [],
    "labels": [],
    "english": false,
-   "curated": false,
-   "curated_reasons": [],
+   "curated": true,
+   "curated_reasons": [
+    "one venue"
+   ],
    "new": false,
    "film_slug": "enjoy-your-stay-2026",
    "series_slugs": {},
    "venue": "Houdini",
    "dates": [
-    {
-     "date": "2026-12-13",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2333450",
-       "start": "2026-12-13T15:10+01:00",
-       "time": "15:10",
-       "auditoriums": [
-        "Houdini 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/enjoy-your-stay.html?city=zurich&show=2333450#tickets",
-       "language": {
-        "raw": "ov/de,fr",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-14",
      "screenings": [
@@ -162,7 +63,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -197,7 +98,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -232,7 +133,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -267,7 +168,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -302,7 +203,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -337,7 +238,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -372,7 +273,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -407,7 +308,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -442,7 +343,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -477,7 +378,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     }
