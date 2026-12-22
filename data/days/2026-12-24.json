@@ -2,6 +2,2124 @@
  "date": "2026-12-24",
  "venues": [
   {
+   "name": "Arena Sihlcity",
+   "operator": "Arena Cinemas",
+   "address": null,
+   "listings": [
+    {
+     "title": "Festive Fun with Peppa",
+     "venue_title": "Festive Fun with Peppa Cinema Experience",
+     "subtitle": null,
+     "original_title": "Festive Fun with Peppa",
+     "english_title": "Festive Fun with Peppa",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1025403",
+     "directors": [],
+     "year": 2026,
+     "runtime_min": 60,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1778515,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26612",
+       "start": "2026-12-24T13:10+01:00",
+       "time": "13:10",
+       "auditoriums": [
+        "Saal 17"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26612&fid=1025403",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "festive-fun-with-peppa-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Angry Birds Movie 3",
+     "venue_title": "The Angry Birds Movie 3",
+     "subtitle": null,
+     "original_title": "The Angry Birds Movie 3",
+     "english_title": "The Angry Birds Movie 3",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1021871",
+     "directors": [
+      "John Rice"
+     ],
+     "year": 2026,
+     "runtime_min": 98,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1300926,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26618",
+       "start": "2026-12-24T13:15+01:00",
+       "time": "13:15",
+       "auditoriums": [
+        "Saal 14"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26618&fid=1021871",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "arena:26625",
+       "start": "2026-12-24T13:25+01:00",
+       "time": "13:25",
+       "auditoriums": [
+        "Saal 18"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26625&fid=1021871",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26759",
+       "start": "2026-12-24T15:45+01:00",
+       "time": "15:45",
+       "auditoriums": [
+        "Saal 14"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26759&fid=1021871",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "arena:26773",
+       "start": "2026-12-24T15:55+01:00",
+       "time": "15:55",
+       "auditoriums": [
+        "Saal 18"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26773&fid=1021871",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-angry-birds-movie-3-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Julenissens verksted (Santa's Workshop)",
+     "venue_title": "Santa's Workshop",
+     "subtitle": null,
+     "original_title": "Julenissens verksted",
+     "english_title": "Santa's Workshop",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1024944",
+     "directors": [
+      "Mette Tange",
+      "Rasmus A. Sivertsen"
+     ],
+     "year": 2026,
+     "runtime_min": 71,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1578318,
+     "tmdb_kind": "movie",
+     "original_language": "no",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26633",
+       "start": "2026-12-24T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Saal 16"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26633&fid=1024944",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "julenissens-verksted-santa-s-workshop-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Der Regenbogenfisch (The Rainbow Fish)",
+     "venue_title": "De Rägebogefisch",
+     "subtitle": null,
+     "original_title": "Der Regenbogenfisch",
+     "english_title": "The Rainbow Fish",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1024089",
+     "directors": [
+      "Florian Moch"
+     ],
+     "year": 2026,
+     "runtime_min": 69,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1625344,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26647",
+       "start": "2026-12-24T13:40+01:00",
+       "time": "13:40",
+       "auditoriums": [
+        "Saal 1"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26647&fid=1024089",
+       "language": {
+        "raw": "CH-D",
+        "description": "Swiss German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "der-regenbogenfisch-the-rainbow-fish-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Astérix - Le Royaume de Nubie (Asterix: The Kingdom of Nubia)",
+     "venue_title": "Astérix - Le Royaume de Nubie",
+     "subtitle": null,
+     "original_title": "Astérix - Le Royaume de Nubie",
+     "english_title": "Asterix: The Kingdom of Nubia",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1022370",
+     "directors": [
+      "Alexandre Heboyan"
+     ],
+     "year": 2026,
+     "runtime_min": 86,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1084728,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26654",
+       "start": "2026-12-24T13:40+01:00",
+       "time": "13:40",
+       "auditoriums": [
+        "Saal 12"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26654&fid=1022370",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26878",
+       "start": "2026-12-24T18:15+01:00",
+       "time": "18:15",
+       "auditoriums": [
+        "Saal 14"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26878&fid=1022370",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "asterix-le-royaume-de-nubie-asterix-the-kingdom-of-nubia-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Jumanji: Open World",
+     "venue_title": "Jumanji: Open World",
+     "subtitle": null,
+     "original_title": "Jumanji: Open World",
+     "english_title": "Jumanji: Open World",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1021550",
+     "directors": [
+      "Jake Kasdan"
+     ],
+     "year": 2026,
+     "runtime_min": 126,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1260649,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26661",
+       "start": "2026-12-24T13:45+01:00",
+       "time": "13:45",
+       "auditoriums": [
+        "Saal 4"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26661&fid=1021550",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "Mega"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26689",
+       "start": "2026-12-24T14:00+01:00",
+       "time": "14:00",
+       "auditoriums": [
+        "Saal 10 3D"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26689&fid=1021550",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [
+         "4dx"
+        ],
+        "assumed": true,
+        "raw": "4DX"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26724",
+       "start": "2026-12-24T14:15+01:00",
+       "time": "14:15",
+       "auditoriums": [
+        "Saal 8"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26724&fid=1021550",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "arena:26731",
+       "start": "2026-12-24T14:35+01:00",
+       "time": "14:35",
+       "auditoriums": [
+        "Saal 2"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26731&fid=1021550",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26857",
+       "start": "2026-12-24T17:40+01:00",
+       "time": "17:40",
+       "auditoriums": [
+        "Saal 2"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26857&fid=1021550",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26899",
+       "start": "2026-12-24T18:25+01:00",
+       "time": "18:25",
+       "auditoriums": [
+        "Saal 18"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26899&fid=1021550",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "arena:26997",
+       "start": "2026-12-24T20:50+01:00",
+       "time": "20:50",
+       "auditoriums": [
+        "Saal 2"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26997&fid=1021550",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:27011",
+       "start": "2026-12-24T21:10+01:00",
+       "time": "21:10",
+       "auditoriums": [
+        "Saal 12"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27011&fid=1021550",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:27025",
+       "start": "2026-12-24T21:10+01:00",
+       "time": "21:10",
+       "auditoriums": [
+        "Saal 18"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27025&fid=1021550",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "jumanji-open-world-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Hexed",
+     "venue_title": "Hexed",
+     "subtitle": null,
+     "original_title": "Hexed",
+     "english_title": "Hexed",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1023625",
+     "directors": [
+      "Jason Hand",
+      "Josie Trinidad"
+     ],
+     "year": 2026,
+     "runtime_min": 109,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1538497,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26675",
+       "start": "2026-12-24T13:50+01:00",
+       "time": "13:50",
+       "auditoriums": [
+        "Saal 5"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26675&fid=1023625",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [
+         "onyx"
+        ],
+        "assumed": true,
+        "raw": "Onyx"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26780",
+       "start": "2026-12-24T16:00+01:00",
+       "time": "16:00",
+       "auditoriums": [
+        "Saal 12"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26780&fid=1023625",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "hexed-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Dune: Part Three",
+     "venue_title": "Dune: Part Three",
+     "subtitle": null,
+     "original_title": "Dune: Part Three",
+     "english_title": "Dune: Part Three",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1020572",
+     "directors": [
+      "Denis Villeneuve"
+     ],
+     "year": 2026,
+     "runtime_min": 151,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1170608,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26682",
+       "start": "2026-12-24T13:50+01:00",
+       "time": "13:50",
+       "auditoriums": [
+        "Saal 6"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26682&fid=1020572",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "arena:26787",
+       "start": "2026-12-24T16:30+01:00",
+       "time": "16:30",
+       "auditoriums": [
+        "Saal 5"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26787&fid=1020572",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [
+         "onyx"
+        ],
+        "assumed": true,
+        "raw": "Onyx"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "arena:26794",
+       "start": "2026-12-24T16:40+01:00",
+       "time": "16:40",
+       "auditoriums": [
+        "Saal 11"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26794&fid=1020572",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26822",
+       "start": "2026-12-24T17:10+01:00",
+       "time": "17:10",
+       "auditoriums": [
+        "Saal 8"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26822&fid=1020572",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "arena:26913",
+       "start": "2026-12-24T19:55+01:00",
+       "time": "19:55",
+       "auditoriums": [
+        "Saal 5"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26913&fid=1020572",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [
+         "onyx"
+        ],
+        "assumed": true,
+        "raw": "Onyx"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "arena:26920",
+       "start": "2026-12-24T20:00+01:00",
+       "time": "20:00",
+       "auditoriums": [
+        "Saal 11"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26920&fid=1020572",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26969",
+       "start": "2026-12-24T20:30+01:00",
+       "time": "20:30",
+       "auditoriums": [
+        "Saal 6"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26969&fid=1020572",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26976",
+       "start": "2026-12-24T20:30+01:00",
+       "time": "20:30",
+       "auditoriums": [
+        "Saal 8"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26976&fid=1020572",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "dune-part-three-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Cat in the Hat",
+     "venue_title": "The Cat in the Hat",
+     "subtitle": null,
+     "original_title": "The Cat in the Hat",
+     "english_title": "The Cat in the Hat",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1020293",
+     "directors": [
+      "Alessandro Carloni",
+      "Erica Rivinoja"
+     ],
+     "year": 2026,
+     "runtime_min": 107,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1117898,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26696",
+       "start": "2026-12-24T14:00+01:00",
+       "time": "14:00",
+       "auditoriums": [
+        "Saal 11"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26696&fid=1020293",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-cat-in-the-hat-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "venue_title": "The Hunger Games: Sunrise on the Reaping",
+     "subtitle": null,
+     "original_title": "The Hunger Games: Sunrise on the Reaping",
+     "english_title": "The Hunger Games: Sunrise on the Reaping",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1022875",
+     "directors": [
+      "Francis Lawrence"
+     ],
+     "year": 2026,
+     "runtime_min": 158,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1300968,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26710",
+       "start": "2026-12-24T14:10+01:00",
+       "time": "14:10",
+       "auditoriums": [
+        "Saal 19"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26710&fid=1022875",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26927",
+       "start": "2026-12-24T20:00+01:00",
+       "time": "20:00",
+       "auditoriums": [
+        "Saal 19"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26927&fid=1022875",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26962",
+       "start": "2026-12-24T20:25+01:00",
+       "time": "20:25",
+       "auditoriums": [
+        "Saal 14"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26962&fid=1022875",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Emil und die Detektive (Emil and the Detectives)",
+     "venue_title": "Emil und die Detektive",
+     "subtitle": null,
+     "original_title": "Emil und die Detektive",
+     "english_title": "Emil and the Detectives",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1023868",
+     "directors": [
+      "David Dietl"
+     ],
+     "year": 2026,
+     "runtime_min": 100,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1426805,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26738",
+       "start": "2026-12-24T15:00+01:00",
+       "time": "15:00",
+       "auditoriums": [
+        "Saal 17"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26738&fid=1023868",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "emil-und-die-detektive-emil-and-the-detectives-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Ebenezer",
+     "venue_title": "Ebenezer",
+     "subtitle": null,
+     "original_title": "Ebenezer",
+     "english_title": "Ebenezer",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1023473",
+     "directors": [
+      "Ti West"
+     ],
+     "year": 2026,
+     "runtime_min": 115,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1567605,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26745",
+       "start": "2026-12-24T15:35+01:00",
+       "time": "15:35",
+       "auditoriums": [
+        "Saal 16"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26745&fid=1023473",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26892",
+       "start": "2026-12-24T18:25+01:00",
+       "time": "18:25",
+       "auditoriums": [
+        "Saal 16"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26892&fid=1023473",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "ebenezer-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Focker-in-Law",
+     "venue_title": "Focker-In-Law",
+     "subtitle": null,
+     "original_title": "Focker-in-Law",
+     "english_title": "Focker-in-Law",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1022748",
+     "directors": [
+      "John Hamburg"
+     ],
+     "year": 2026,
+     "runtime_min": 105,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1400336,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26753",
+       "start": "2026-12-24T15:40+01:00",
+       "time": "15:40",
+       "auditoriums": [
+        "Saal 15"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26753&fid=1022748",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26850",
+       "start": "2026-12-24T17:35+01:00",
+       "time": "17:35",
+       "auditoriums": [
+        "Saal 19"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26850&fid=1022748",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "arena:26885",
+       "start": "2026-12-24T18:15+01:00",
+       "time": "18:15",
+       "auditoriums": [
+        "Saal 15"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26885&fid=1022748",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26990",
+       "start": "2026-12-24T20:45+01:00",
+       "time": "20:45",
+       "auditoriums": [
+        "Saal 15"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26990&fid=1022748",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "focker-in-law-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "S Миколай та загублений лист (A December Tale 2: The Lost Letter)",
+     "venue_title": "S Nicholas and the Lost Letter",
+     "subtitle": null,
+     "original_title": "S Миколай та загублений лист",
+     "english_title": "A December Tale 2: The Lost Letter",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1025774",
+     "directors": [
+      "Oleksandr Kyriienko"
+     ],
+     "year": 2026,
+     "runtime_min": 90,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1658835,
+     "tmdb_kind": "movie",
+     "original_language": "uk",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26766",
+       "start": "2026-12-24T15:50+01:00",
+       "time": "15:50",
+       "auditoriums": [
+        "Saal 1"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26766&fid=1025774",
+       "language": {
+        "raw": "UK/en",
+        "description": "Ukrainian; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "s-a-december-tale-2-the-lost-letter-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Avengers: Doomsday",
+     "venue_title": "Avengers: Doomsday",
+     "subtitle": null,
+     "original_title": "Avengers: Doomsday",
+     "english_title": "Avengers: Doomsday",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1021164",
+     "directors": [
+      "Anthony Russo",
+      "Joe Russo"
+     ],
+     "year": 2026,
+     "runtime_min": 150,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1003596,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26829",
+       "start": "2026-12-24T17:15+01:00",
+       "time": "17:15",
+       "auditoriums": [
+        "Saal 6"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26829&fid=1021164",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "avengers-doomsday-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "You Can See Everything",
+     "venue_title": "You Can See Everything",
+     "subtitle": null,
+     "original_title": "You Can See Everything",
+     "english_title": "You Can See Everything",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1025649",
+     "directors": [
+      "Nathan Fielder",
+      "Lance Oppenheim"
+     ],
+     "year": 2026,
+     "runtime_min": 175,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1765072,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26843",
+       "start": "2026-12-24T17:30+01:00",
+       "time": "17:30",
+       "auditoriums": [
+        "Saal 17"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26843&fid=1025649",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "you-can-see-everything-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir (Agnes & Amir)",
+     "venue_title": "Lieblingsmenschen",
+     "subtitle": null,
+     "original_title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+     "english_title": "Agnes & Amir",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1024844",
+     "directors": [
+      "Helena Hufnagel"
+     ],
+     "year": 2026,
+     "runtime_min": 108,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1185542,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26867",
+       "start": "2026-12-24T17:50+01:00",
+       "time": "17:50",
+       "auditoriums": [
+        "Saal 3"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26867&fid=1024844",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "lieblingsmenschen-die-auergewohnliche-freundschaft-von-agnes-amir-agnes-amir-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Der perfekte Urlaub (The Perfect Holiday)",
+     "venue_title": "Der perfekte Urlaub",
+     "subtitle": null,
+     "original_title": "Der perfekte Urlaub",
+     "english_title": "The Perfect Holiday",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1022061",
+     "directors": [
+      "Bora Dagtekin"
+     ],
+     "year": 2026,
+     "runtime_min": 126,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1525072,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:26871",
+       "start": "2026-12-24T18:10+01:00",
+       "time": "18:10",
+       "auditoriums": [
+        "Saal 1"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26871&fid=1022061",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "der-perfekte-urlaub-the-perfect-holiday-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "La notte delle fragole",
+     "venue_title": "La notte delle fragole",
+     "subtitle": null,
+     "original_title": "La notte delle fragole",
+     "english_title": "La notte delle fragole",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1025642",
+     "directors": [
+      "Alessandro Genovesi"
+     ],
+     "year": 2026,
+     "runtime_min": 92,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1708090,
+     "tmdb_kind": "movie",
+     "original_language": "it",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": true,
+     "screenings": [
+      {
+       "id": "arena:26906",
+       "start": "2026-12-24T18:45+01:00",
+       "time": "18:45",
+       "auditoriums": [
+        "Saal 12"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26906&fid=1025642",
+       "language": {
+        "raw": "IT/de,fr",
+        "description": "Italian; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "la-notte-delle-fragole-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Other Mommy",
+     "venue_title": "Other Mommy",
+     "subtitle": null,
+     "original_title": "Other Mommy",
+     "english_title": "Other Mommy",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1022692",
+     "directors": [
+      "Rob Savage"
+     ],
+     "year": 2026,
+     "runtime_min": 93,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1400837,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:27004",
+       "start": "2026-12-24T21:10+01:00",
+       "time": "21:10",
+       "auditoriums": [
+        "Saal 1"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27004&fid=1022692",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "other-mommy-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Resident Evil",
+     "venue_title": "Resident Evil",
+     "subtitle": null,
+     "original_title": "Resident Evil",
+     "english_title": "Resident Evil",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1023554",
+     "directors": [
+      "Zack Cregger"
+     ],
+     "year": 2026,
+     "runtime_min": 93,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1423191,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:27018",
+       "start": "2026-12-24T21:10+01:00",
+       "time": "21:10",
+       "auditoriums": [
+        "Saal 16"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27018&fid=1023554",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "resident-evil-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Hokum",
+     "venue_title": "Hokum",
+     "subtitle": null,
+     "original_title": "Hokum",
+     "english_title": "Hokum",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1024259",
+     "directors": [
+      "Damian Mc Carthy"
+     ],
+     "year": 2026,
+     "runtime_min": 101,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1430077,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:27032",
+       "start": "2026-12-24T21:15+01:00",
+       "time": "21:15",
+       "auditoriums": [
+        "Saal 17"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27032&fid=1024259",
+       "language": {
+        "raw": "EN/de",
+        "description": "English; subtitles: German",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "hokum-2026",
+     "series_slugs": {}
+    }
+   ]
+  },
+  {
    "name": "Arthouse Le Paris",
    "operator": "Arthouse",
    "address": null,
@@ -142,6 +2260,130 @@
        "curated": false
       },
       {
+       "id": "bluecinema:3353105",
+       "start": "2026-12-24T10:15+01:00",
+       "time": "10:15",
+       "auditoriums": [
+        "Abaton 1"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353105/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3353122",
+       "start": "2026-12-24T11:15+01:00",
+       "time": "11:15",
+       "auditoriums": [
+        "Abaton 3"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353122/seating",
+       "language": {
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3353103",
+       "start": "2026-12-24T13:45+01:00",
+       "time": "13:45",
+       "auditoriums": [
+        "Abaton 1"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353103/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3353082",
+       "start": "2026-12-24T14:00+01:00",
+       "time": "14:00",
+       "auditoriums": [
+        "Abaton 2"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353082/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [
+         "4dx",
+         "3d",
+         "infinity-vision"
+        ],
+        "assumed": true,
+        "raw": "4DX Infinity Vision 3D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
        "id": "bluecinema:3352437",
        "start": "2026-12-24T14:10+01:00",
        "time": "14:10",
@@ -176,6 +2418,217 @@
       }
      ],
      "film_slug": "avengers-doomsday-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Astérix - Le Royaume de Nubie (Asterix: The Kingdom of Nubia)",
+     "venue_title": "Astérix - Le Royaume de Nubie",
+     "subtitle": null,
+     "original_title": "Astérix - Le Royaume de Nubie",
+     "english_title": "Asterix: The Kingdom of Nubia",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3160964?cinemas=565d43d4-136b-473b-bed8-68237088c5fb",
+     "directors": [
+      "Alexandre Heboyan"
+     ],
+     "year": 2026,
+     "runtime_min": 86,
+     "country": "Frankreich",
+     "program_films": [],
+     "tmdb_id": 1084728,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3353065",
+       "start": "2026-12-24T10:15+01:00",
+       "time": "10:15",
+       "auditoriums": [
+        "Abaton 8"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353065/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3353066",
+       "start": "2026-12-24T15:15+01:00",
+       "time": "15:15",
+       "auditoriums": [
+        "Abaton 8"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353066/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "asterix-le-royaume-de-nubie-asterix-the-kingdom-of-nubia-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Julenissens verksted (Santa's Workshop)",
+     "venue_title": "Santa's Workshop",
+     "subtitle": null,
+     "original_title": "Julenissens verksted",
+     "english_title": "Santa's Workshop",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3311561?cinemas=565d43d4-136b-473b-bed8-68237088c5fb",
+     "directors": [
+      "Mette Tange",
+      "Rasmus A. Sivertsen"
+     ],
+     "year": 2026,
+     "runtime_min": 73,
+     "country": "Norwegen",
+     "program_films": [],
+     "tmdb_id": 1578318,
+     "tmdb_kind": "movie",
+     "original_language": "no",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3353169",
+       "start": "2026-12-24T10:15+01:00",
+       "time": "10:15",
+       "auditoriums": [
+        "Abaton 9"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353169/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "julenissens-verksted-santa-s-workshop-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Der Regenbogenfisch (The Rainbow Fish)",
+     "venue_title": "De Rägebogefisch",
+     "subtitle": null,
+     "original_title": "Der Regenbogenfisch",
+     "english_title": "The Rainbow Fish",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3150382?cinemas=565d43d4-136b-473b-bed8-68237088c5fb",
+     "directors": [
+      "Florian Moch"
+     ],
+     "year": 2026,
+     "runtime_min": 69,
+     "country": "Deutschland",
+     "program_films": [],
+     "tmdb_id": 1625344,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3353280",
+       "start": "2026-12-24T10:15+01:00",
+       "time": "10:15",
+       "auditoriums": [
+        "Abaton 6"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353280/seating",
+       "language": {
+        "raw": "GSW",
+        "description": "Swiss German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "der-regenbogenfisch-the-rainbow-fish-2026",
      "series_slugs": {}
     },
     {
@@ -237,6 +2690,36 @@
        "curated": false
       },
       {
+       "id": "bluecinema:3353146",
+       "start": "2026-12-24T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Abaton 5"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353146/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
        "id": "bluecinema:3352494",
        "start": "2026-12-24T14:00+01:00",
        "time": "14:00",
@@ -271,6 +2754,1598 @@
      ],
      "film_slug": "dune-part-three-2026",
      "series_slugs": {}
+    },
+    {
+     "title": "Ebenezer",
+     "venue_title": "Ebenezer",
+     "subtitle": null,
+     "original_title": "Ebenezer",
+     "english_title": "Ebenezer",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3160963?cinemas=565d43d4-136b-473b-bed8-68237088c5fb",
+     "directors": [
+      "Ti West"
+     ],
+     "year": 2026,
+     "runtime_min": 115,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1567605,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3353154",
+       "start": "2026-12-24T10:45+01:00",
+       "time": "10:45",
+       "auditoriums": [
+        "Abaton 7"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353154/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "ebenezer-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Jumanji: Open World",
+     "venue_title": "Jumanji: Open World",
+     "subtitle": null,
+     "original_title": "Jumanji: Open World",
+     "english_title": "Jumanji: Open World",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3161227?cinemas=565d43d4-136b-473b-bed8-68237088c5fb",
+     "directors": [
+      "Jake Kasdan"
+     ],
+     "year": 2026,
+     "runtime_min": 121,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1260649,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3353210",
+       "start": "2026-12-24T10:45+01:00",
+       "time": "10:45",
+       "auditoriums": [
+        "Abaton 10"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353210/seating",
+       "language": {
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3353150",
+       "start": "2026-12-24T11:00+01:00",
+       "time": "11:00",
+       "auditoriums": [
+        "Abaton 4"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353150/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3353234",
+       "start": "2026-12-24T11:15+01:00",
+       "time": "11:15",
+       "auditoriums": [
+        "Abaton 2"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353234/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [
+         "4dx",
+         "3d"
+        ],
+        "assumed": true,
+        "raw": "4DX 3D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3353208",
+       "start": "2026-12-24T13:45+01:00",
+       "time": "13:45",
+       "auditoriums": [
+        "Abaton 10"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353208/seating",
+       "language": {
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3353147",
+       "start": "2026-12-24T14:00+01:00",
+       "time": "14:00",
+       "auditoriums": [
+        "Abaton 4"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353147/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3353227",
+       "start": "2026-12-24T14:45+01:00",
+       "time": "14:45",
+       "auditoriums": [
+        "Abaton 3"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353227/seating",
+       "language": {
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "jumanji-open-world-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Angry Birds Movie 3",
+     "venue_title": "The Angry Birds Movie 3",
+     "subtitle": null,
+     "original_title": "The Angry Birds Movie 3",
+     "english_title": "The Angry Birds Movie 3",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3161230?cinemas=565d43d4-136b-473b-bed8-68237088c5fb",
+     "directors": [
+      "John Rice"
+     ],
+     "year": 2026,
+     "runtime_min": 98,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1300926,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3353266",
+       "start": "2026-12-24T10:45+01:00",
+       "time": "10:45",
+       "auditoriums": [
+        "Abaton 5"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353266/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3353262",
+       "start": "2026-12-24T12:20+01:00",
+       "time": "12:20",
+       "auditoriums": [
+        "Abaton 6"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353262/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3353255",
+       "start": "2026-12-24T15:00+01:00",
+       "time": "15:00",
+       "auditoriums": [
+        "Abaton 9"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353255/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-angry-birds-movie-3-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Hexed",
+     "venue_title": "Hexed",
+     "subtitle": null,
+     "original_title": "Hexed",
+     "english_title": "Hexed",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3161228?cinemas=565d43d4-136b-473b-bed8-68237088c5fb",
+     "directors": [
+      "Jason Hand",
+      "Josie Trinidad"
+     ],
+     "year": 2026,
+     "runtime_min": 109,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1538497,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3353241",
+       "start": "2026-12-24T12:10+01:00",
+       "time": "12:10",
+       "auditoriums": [
+        "Abaton 9"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353241/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "hexed-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Cat in the Hat",
+     "venue_title": "The Cat in the Hat",
+     "subtitle": null,
+     "original_title": "The Cat in the Hat",
+     "english_title": "The Cat in the Hat",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3095511?cinemas=565d43d4-136b-473b-bed8-68237088c5fb",
+     "directors": [
+      "Erica Rivinoja",
+      "Alessandro Carloni"
+     ],
+     "year": 2026,
+     "runtime_min": 107,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1117898,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3353220",
+       "start": "2026-12-24T12:35+01:00",
+       "time": "12:35",
+       "auditoriums": [
+        "Abaton 8"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353220/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-cat-in-the-hat-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "venue_title": "The Hunger Games: Sunrise on the Reaping",
+     "subtitle": null,
+     "original_title": "The Hunger Games: Sunrise on the Reaping",
+     "english_title": "The Hunger Games: Sunrise on the Reaping",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3095510?cinemas=565d43d4-136b-473b-bed8-68237088c5fb",
+     "directors": [
+      "Francis Lawrence"
+     ],
+     "year": 2026,
+     "runtime_min": 158,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1300968,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3353053",
+       "start": "2026-12-24T13:45+01:00",
+       "time": "13:45",
+       "auditoriums": [
+        "Abaton 7"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353053/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Focker-in-Law",
+     "venue_title": "Focker-In-Law",
+     "subtitle": null,
+     "original_title": "Focker-in-Law",
+     "english_title": "Focker-in-Law",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3161229?cinemas=565d43d4-136b-473b-bed8-68237088c5fb",
+     "directors": [
+      "John Hamburg"
+     ],
+     "year": 2026,
+     "runtime_min": 105,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1400336,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3353166",
+       "start": "2026-12-24T14:55+01:00",
+       "time": "14:55",
+       "auditoriums": [
+        "Abaton 6"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3353166/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "focker-in-law-2026",
+     "series_slugs": {}
+    }
+   ]
+  },
+  {
+   "name": "blue Capitol",
+   "operator": "blue Cinema",
+   "address": null,
+   "listings": [
+    {
+     "title": "Astérix - Le Royaume de Nubie (Asterix: The Kingdom of Nubia)",
+     "venue_title": "Astérix - Le Royaume de Nubie",
+     "subtitle": null,
+     "original_title": "Astérix - Le Royaume de Nubie",
+     "english_title": "Asterix: The Kingdom of Nubia",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3160964?cinemas=8b8e41ef-4836-4d0c-90ce-72a7a4cfdb09",
+     "directors": [
+      "Alexandre Heboyan"
+     ],
+     "year": 2026,
+     "runtime_min": 86,
+     "country": "Frankreich",
+     "program_films": [],
+     "tmdb_id": 1084728,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354064",
+       "start": "2026-12-24T13:00+01:00",
+       "time": "13:00",
+       "auditoriums": [
+        "Capitol 6"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354064/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3354078",
+       "start": "2026-12-24T15:30+01:00",
+       "time": "15:30",
+       "auditoriums": [
+        "Capitol 4"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354078/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "asterix-le-royaume-de-nubie-asterix-the-kingdom-of-nubia-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Angry Birds Movie 3",
+     "venue_title": "The Angry Birds Movie 3",
+     "subtitle": null,
+     "original_title": "The Angry Birds Movie 3",
+     "english_title": "The Angry Birds Movie 3",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3161230?cinemas=8b8e41ef-4836-4d0c-90ce-72a7a4cfdb09",
+     "directors": [
+      "John Rice"
+     ],
+     "year": 2026,
+     "runtime_min": 98,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1300926,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354535",
+       "start": "2026-12-24T13:00+01:00",
+       "time": "13:00",
+       "auditoriums": [
+        "Capitol 1"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354535/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3354523",
+       "start": "2026-12-24T15:35+01:00",
+       "time": "15:35",
+       "auditoriums": [
+        "Capitol 3"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354523/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-angry-birds-movie-3-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Cat in the Hat",
+     "venue_title": "The Cat in the Hat",
+     "subtitle": null,
+     "original_title": "The Cat in the Hat",
+     "english_title": "The Cat in the Hat",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3095511?cinemas=8b8e41ef-4836-4d0c-90ce-72a7a4cfdb09",
+     "directors": [
+      "Erica Rivinoja",
+      "Alessandro Carloni"
+     ],
+     "year": 2026,
+     "runtime_min": 107,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1117898,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354729",
+       "start": "2026-12-24T13:00+01:00",
+       "time": "13:00",
+       "auditoriums": [
+        "Capitol 3"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354729/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-cat-in-the-hat-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Hexed",
+     "venue_title": "Hexed",
+     "subtitle": null,
+     "original_title": "Hexed",
+     "english_title": "Hexed",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3161228?cinemas=8b8e41ef-4836-4d0c-90ce-72a7a4cfdb09",
+     "directors": [
+      "Jason Hand",
+      "Josie Trinidad"
+     ],
+     "year": 2026,
+     "runtime_min": 109,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1538497,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354925",
+       "start": "2026-12-24T13:00+01:00",
+       "time": "13:00",
+       "auditoriums": [
+        "Capitol 4"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354925/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "hexed-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir (Agnes & Amir)",
+     "venue_title": "Lieblingsmenschen",
+     "subtitle": null,
+     "original_title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+     "english_title": "Agnes & Amir",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3286548?cinemas=8b8e41ef-4836-4d0c-90ce-72a7a4cfdb09",
+     "directors": [
+      "Helena Hufnagel"
+     ],
+     "year": 2026,
+     "runtime_min": 108,
+     "country": "Deutschland",
+     "program_films": [],
+     "tmdb_id": 1185542,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354107",
+       "start": "2026-12-24T13:05+01:00",
+       "time": "13:05",
+       "auditoriums": [
+        "Capitol 2"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354107/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "lieblingsmenschen-die-auergewohnliche-freundschaft-von-agnes-amir-agnes-amir-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "venue_title": "The Hunger Games: Sunrise on the Reaping",
+     "subtitle": null,
+     "original_title": "The Hunger Games: Sunrise on the Reaping",
+     "english_title": "The Hunger Games: Sunrise on the Reaping",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3095510?cinemas=8b8e41ef-4836-4d0c-90ce-72a7a4cfdb09",
+     "directors": [
+      "Francis Lawrence"
+     ],
+     "year": 2026,
+     "runtime_min": 158,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1300968,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354040",
+       "start": "2026-12-24T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Capitol 5"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354040/seating",
+       "language": {
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "I Play Rocky",
+     "venue_title": "I Play Rocky",
+     "subtitle": null,
+     "original_title": "I Play Rocky",
+     "english_title": "I Play Rocky",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3304872?cinemas=8b8e41ef-4836-4d0c-90ce-72a7a4cfdb09",
+     "directors": [
+      "Peter Farrelly"
+     ],
+     "year": 2026,
+     "runtime_min": 128,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1286656,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354824",
+       "start": "2026-12-24T15:15+01:00",
+       "time": "15:15",
+       "auditoriums": [
+        "Capitol 6"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354824/seating",
+       "language": {
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "i-play-rocky-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Jumanji: Open World",
+     "venue_title": "Jumanji: Open World",
+     "subtitle": null,
+     "original_title": "Jumanji: Open World",
+     "english_title": "Jumanji: Open World",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3161227?cinemas=8b8e41ef-4836-4d0c-90ce-72a7a4cfdb09",
+     "directors": [
+      "Jake Kasdan"
+     ],
+     "year": 2026,
+     "runtime_min": 121,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1260649,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354574",
+       "start": "2026-12-24T15:30+01:00",
+       "time": "15:30",
+       "auditoriums": [
+        "Capitol 1"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354574/seating",
+       "language": {
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "jumanji-open-world-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Eurotrash",
+     "venue_title": "Eurotrash",
+     "subtitle": null,
+     "original_title": "Eurotrash",
+     "english_title": "Eurotrash",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3314167?cinemas=8b8e41ef-4836-4d0c-90ce-72a7a4cfdb09",
+     "directors": [
+      "Frauke Finsterwalder"
+     ],
+     "year": 2026,
+     "runtime_min": 99,
+     "country": "Deutschland",
+     "program_films": [],
+     "tmdb_id": 1399459,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": true,
+     "screenings": [
+      {
+       "id": "bluecinema:3354964",
+       "start": "2026-12-24T15:30+01:00",
+       "time": "15:30",
+       "auditoriums": [
+        "Capitol 2"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354964/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "eurotrash-2026",
+     "series_slugs": {}
+    }
+   ]
+  },
+  {
+   "name": "blue Corso",
+   "operator": "blue Cinema",
+   "address": null,
+   "listings": [
+    {
+     "title": "Dune: Part Three",
+     "venue_title": "Dune: Part Three",
+     "subtitle": null,
+     "original_title": "Dune: Part Three",
+     "english_title": "Dune: Part Three",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3149931?cinemas=cc9b2e82-3ec8-4681-a06b-a8fc9f1d0b9d",
+     "directors": [
+      "Denis Villeneuve"
+     ],
+     "year": 2026,
+     "runtime_min": 151,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1170608,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354449",
+       "start": "2026-12-24T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Corso 1"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354449/seating",
+       "language": {
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "dune-part-three-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Avengers: Doomsday",
+     "venue_title": "Avengers: Doomsday",
+     "subtitle": null,
+     "original_title": "Avengers: Doomsday",
+     "english_title": "Avengers: Doomsday",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3051782?cinemas=cc9b2e82-3ec8-4681-a06b-a8fc9f1d0b9d",
+     "directors": [
+      "Anthony Russo",
+      "Joe Russo"
+     ],
+     "year": 2026,
+     "runtime_min": 150,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1003596,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354194",
+       "start": "2026-12-24T13:50+01:00",
+       "time": "13:50",
+       "auditoriums": [
+        "Corso 4"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354194/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [
+         "3d"
+        ],
+        "assumed": true,
+        "raw": "3D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "bluecinema:3354273",
+       "start": "2026-12-24T13:50+01:00",
+       "time": "13:50",
+       "auditoriums": [
+        "Corso 2"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354273/seating",
+       "language": {
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "avengers-doomsday-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Angry Birds Movie 3",
+     "venue_title": "The Angry Birds Movie 3",
+     "subtitle": null,
+     "original_title": "The Angry Birds Movie 3",
+     "english_title": "The Angry Birds Movie 3",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3161230?cinemas=cc9b2e82-3ec8-4681-a06b-a8fc9f1d0b9d",
+     "directors": [
+      "John Rice"
+     ],
+     "year": 2026,
+     "runtime_min": 98,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1300926,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354524",
+       "start": "2026-12-24T14:15+01:00",
+       "time": "14:15",
+       "auditoriums": [
+        "Corso 3"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354524/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-angry-birds-movie-3-2026",
+     "series_slugs": {}
+    }
+   ]
+  },
+  {
+   "name": "blue Metropol",
+   "operator": "blue Cinema",
+   "address": null,
+   "listings": [
+    {
+     "title": "Avengers: Doomsday",
+     "venue_title": "Avengers: Doomsday",
+     "subtitle": null,
+     "original_title": "Avengers: Doomsday",
+     "english_title": "Avengers: Doomsday",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3051782?cinemas=afa91289-6085-432a-9fbe-4b40d3f12d04",
+     "directors": [
+      "Anthony Russo",
+      "Joe Russo"
+     ],
+     "year": 2026,
+     "runtime_min": 150,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1003596,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354198",
+       "start": "2026-12-24T13:45+01:00",
+       "time": "13:45",
+       "auditoriums": [
+        "Metropol 2"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354198/seating",
+       "language": {
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "avengers-doomsday-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Jumanji: Open World",
+     "venue_title": "Jumanji: Open World",
+     "subtitle": null,
+     "original_title": "Jumanji: Open World",
+     "english_title": "Jumanji: Open World",
+     "kind": "film",
+     "film_url": "https://www.bluecinema.ch/de/movies/3161227?cinemas=afa91289-6085-432a-9fbe-4b40d3f12d04",
+     "directors": [
+      "Jake Kasdan"
+     ],
+     "year": 2026,
+     "runtime_min": 121,
+     "country": "Vereinigte Staaten von Amerika",
+     "program_films": [],
+     "tmdb_id": 1260649,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "bluecinema",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "bluecinema:3354605",
+       "start": "2026-12-24T14:15+01:00",
+       "time": "14:15",
+       "auditoriums": [
+        "Metropol 1"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3354605/seating",
+       "language": {
+        "raw": "EN/DE/FR",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "jumanji-open-world-2026",
+     "series_slugs": {}
     }
    ]
   },
@@ -279,6 +4354,371 @@
    "operator": "Neugass Kino",
    "address": null,
    "listings": [
+    {
+     "title": "Être paysan·ne",
+     "venue_title": "Buure",
+     "subtitle": null,
+     "original_title": "Être paysan·ne",
+     "english_title": "Être paysan·ne",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/buure.html",
+     "directors": [
+      "Frédéric Gonseth",
+      "Catherine Azad"
+     ],
+     "year": 2026,
+     "runtime_min": 90,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1678130,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340381",
+       "start": "2026-12-24T11:20+01:00",
+       "time": "11:20",
+       "auditoriums": [
+        "Houdini 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/buure.html?city=zurich&show=2340381#tickets",
+       "language": {
+        "raw": "ov/de",
+        "description": "Original version; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "etre-paysanne-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Derborence Le Temps des Animaux (Derborence The Age of Animals)",
+     "venue_title": "Derborence - Die Zeit der Tiere",
+     "subtitle": null,
+     "original_title": "Derborence Le Temps des Animaux",
+     "english_title": "Derborence The Age of Animals",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/derborence-die-zeit-der-tiere.html",
+     "directors": [
+      "Vincent Chabloz"
+     ],
+     "year": 2026,
+     "runtime_min": 84,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1735045,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340370",
+       "start": "2026-12-24T11:30+01:00",
+       "time": "11:30",
+       "auditoriums": [
+        "Houdini 2"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/derborence-die-zeit-der-tiere.html?city=zurich&show=2340370#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "derborence-le-temps-des-animaux-derborence-the-age-of-animals-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Wild Horse Nine",
+     "venue_title": "Wild Horse Nine",
+     "subtitle": null,
+     "original_title": "Wild Horse Nine",
+     "english_title": "Wild Horse Nine",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/wild-horse-nine.html",
+     "directors": [
+      "Martin McDonagh"
+     ],
+     "year": 2026,
+     "runtime_min": 117,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 891621,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340893",
+       "start": "2026-12-24T11:30+01:00",
+       "time": "11:30",
+       "auditoriums": [
+        "Houdini 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wild-horse-nine.html?city=zurich&show=2340893#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2340379",
+       "start": "2026-12-24T18:20+01:00",
+       "time": "18:20",
+       "auditoriums": [
+        "Houdini 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wild-horse-nine.html?city=zurich&show=2340379#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2340380",
+       "start": "2026-12-24T21:00+01:00",
+       "time": "21:00",
+       "auditoriums": [
+        "Houdini 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wild-horse-nine.html?city=zurich&show=2340380#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "wild-horse-nine-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Hexed",
+     "venue_title": "Wie verhext",
+     "subtitle": null,
+     "original_title": "Hexed",
+     "english_title": "Hexed",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html",
+     "directors": [
+      "Jason Hand",
+      "Josie Trinidad"
+     ],
+     "year": 2026,
+     "runtime_min": 109,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1538497,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340383",
+       "start": "2026-12-24T11:40+01:00",
+       "time": "11:40",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/wie-verhext.html?city=zurich&show=2340383#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "hexed-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Festive Fun with Peppa",
+     "venue_title": "Festtagsspass mit Peppa",
+     "subtitle": null,
+     "original_title": "Festive Fun with Peppa",
+     "english_title": "Festive Fun with Peppa",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html",
+     "directors": [
+      "Neville Astley",
+      "Mark Baker"
+     ],
+     "year": 2026,
+     "runtime_min": 60,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1778515,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340374",
+       "start": "2026-12-24T11:50+01:00",
+       "time": "11:50",
+       "auditoriums": [
+        "Houdini 5"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/festtagsspass-mit-peppa.html?city=zurich&show=2340374#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "festive-fun-with-peppa-2026",
+     "series_slugs": {}
+    },
     {
      "title": "Home Alone",
      "venue_title": "Kevin - Allein zu Haus",
@@ -307,6 +4747,7 @@
      "english": false,
      "curated": true,
      "curated_reasons": [
+      "one venue",
       "rep",
       "special"
      ],
@@ -349,6 +4790,1394 @@
      "series_slugs": {
       "The Ones We Love": "the-ones-we-love-neugass-kino"
      }
+    },
+    {
+     "title": "Astérix - Le Royaume de Nubie (Asterix: The Kingdom of Nubia)",
+     "venue_title": "Asterix und das Königreich Nubien",
+     "subtitle": null,
+     "original_title": "Astérix - Le Royaume de Nubie",
+     "english_title": "Asterix: The Kingdom of Nubia",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/asterix-und-das-koenigreich-nubien.html",
+     "directors": [
+      "Alexandre Heboyan"
+     ],
+     "year": 2026,
+     "runtime_min": 86,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1084728,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340365",
+       "start": "2026-12-24T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Houdini 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/asterix-und-das-koenigreich-nubien.html?city=zurich&show=2340365#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "asterix-le-royaume-de-nubie-asterix-the-kingdom-of-nubia-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Dune: Part Three",
+     "venue_title": "Dune: Part Three",
+     "subtitle": null,
+     "original_title": "Dune: Part Three",
+     "english_title": "Dune: Part Three",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/dune-part-three.html",
+     "directors": [
+      "Denis Villeneuve"
+     ],
+     "year": 2026,
+     "runtime_min": 150,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1170608,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340420",
+       "start": "2026-12-24T13:50+01:00",
+       "time": "13:50",
+       "auditoriums": [
+        "Houdini 2"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/dune-part-three.html?city=zurich&show=2340420#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2340385",
+       "start": "2026-12-24T17:10+01:00",
+       "time": "17:10",
+       "auditoriums": [
+        "Houdini 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/dune-part-three.html?city=zurich&show=2340385#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2340384",
+       "start": "2026-12-24T20:20+01:00",
+       "time": "20:20",
+       "auditoriums": [
+        "Houdini 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/dune-part-three.html?city=zurich&show=2340384#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2340366",
+       "start": "2026-12-24T20:40+01:00",
+       "time": "20:40",
+       "auditoriums": [
+        "Houdini 2"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/dune-part-three.html?city=zurich&show=2340366#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "dune-part-three-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Pat & Mat: Zimní radovánky (Pat & Mat: Winter Fun)",
+     "venue_title": "Pat & Mat: Mission Weihnachten (Kurzfilmprogramm)",
+     "subtitle": null,
+     "original_title": null,
+     "english_title": null,
+     "kind": "program",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/pat-mat-mission-weihnachten-kurzfilmprogramm.html",
+     "directors": [],
+     "year": 2018,
+     "runtime_min": 48,
+     "country": null,
+     "program_films": [
+      {
+       "title": "Pat & Mat: Zimní radovánky (Pat & Mat: Winter Fun)",
+       "original_title": "Pat & Mat: Zimní radovánky",
+       "directors": [
+        "Marek Beneš"
+       ],
+       "year": 2018,
+       "runtime_min": null,
+       "country": null,
+       "language_raw": null,
+       "format_raw": null,
+       "start": null,
+       "notes": [],
+       "venue_title": "Pat & Mat: Mission Weihnachten",
+       "english_title": "Pat & Mat: Winter Fun",
+       "tmdb_id": 555609,
+       "tmdb_kind": "movie",
+       "original_language": "cs",
+       "language": null,
+       "format": null
+      }
+     ],
+     "tmdb_id": null,
+     "tmdb_kind": null,
+     "original_language": null,
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "one venue",
+      "rep",
+      "special"
+     ],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340377",
+       "start": "2026-12-24T14:20+01:00",
+       "time": "14:20",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/pat-mat-mission-weihnachten-kurzfilmprogramm.html?city=zurich&show=2340377#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "pat-mat-zimni-radovanky-pat-mat-winter-fun-2018",
+     "series_slugs": {}
+    },
+    {
+     "title": "Les Braves (Coward)",
+     "venue_title": "Coward",
+     "subtitle": null,
+     "original_title": "Les Braves",
+     "english_title": "Coward",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/coward.html",
+     "directors": [
+      "Lukas Dhont"
+     ],
+     "year": 2026,
+     "runtime_min": 127,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1437981,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340389",
+       "start": "2026-12-24T14:20+01:00",
+       "time": "14:20",
+       "auditoriums": [
+        "Houdini 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/coward.html?city=zurich&show=2340389#tickets",
+       "language": {
+        "raw": "fr/de",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2340390",
+       "start": "2026-12-24T18:10+01:00",
+       "time": "18:10",
+       "auditoriums": [
+        "Houdini 5"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/coward.html?city=zurich&show=2340390#tickets",
+       "language": {
+        "raw": "fr/de",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2340391",
+       "start": "2026-12-24T21:00+01:00",
+       "time": "21:00",
+       "auditoriums": [
+        "Houdini 5"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/coward.html?city=zurich&show=2340391#tickets",
+       "language": {
+        "raw": "fr/de",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "les-braves-coward-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Frau Winkler verlässt das Haus (How Can I Help)",
+     "venue_title": "Frau Winkler verlässt das Haus",
+     "subtitle": null,
+     "original_title": "Frau Winkler verlässt das Haus",
+     "english_title": "How Can I Help",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/frau-winkler-verlaesst-das-haus.html",
+     "directors": [
+      "Doris Dörrie"
+     ],
+     "year": 2026,
+     "runtime_min": 108,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1176971,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340373",
+       "start": "2026-12-24T15:50+01:00",
+       "time": "15:50",
+       "auditoriums": [
+        "Houdini 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/frau-winkler-verlaesst-das-haus.html?city=zurich&show=2340373#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "frau-winkler-verlasst-das-haus-how-can-i-help-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Congo Boy",
+     "venue_title": "Congo Boy",
+     "subtitle": null,
+     "original_title": "Congo Boy",
+     "english_title": "Congo Boy",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/congo-boy.html",
+     "directors": [
+      "Rafiki Fariala"
+     ],
+     "year": 2026,
+     "runtime_min": 94,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1666683,
+     "tmdb_kind": "movie",
+     "original_language": "sg",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340376",
+       "start": "2026-12-24T15:50+01:00",
+       "time": "15:50",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/congo-boy.html?city=zurich&show=2340376#tickets",
+       "language": {
+        "raw": "ov/de,fr",
+        "description": "Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "congo-boy-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Der Regenbogenfisch (The Rainbow Fish)",
+     "venue_title": "De Rägebogefisch",
+     "subtitle": null,
+     "original_title": "Der Regenbogenfisch",
+     "english_title": "The Rainbow Fish",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/de-raegebogefisch.html",
+     "directors": [
+      "Florian Moch"
+     ],
+     "year": 2026,
+     "runtime_min": 69,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1625344,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340378",
+       "start": "2026-12-24T16:10+01:00",
+       "time": "16:10",
+       "auditoriums": [
+        "Houdini 5"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/de-raegebogefisch.html?city=zurich&show=2340378#tickets",
+       "language": {
+        "raw": "ch",
+        "description": "Swiss German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "der-regenbogenfisch-the-rainbow-fish-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "You Can See Everything",
+     "venue_title": "You Can See Everything",
+     "subtitle": null,
+     "original_title": "You Can See Everything",
+     "english_title": "You Can See Everything",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/you-can-see-everything.html",
+     "directors": [
+      "Nathan Fielder",
+      "Lance Oppenheim"
+     ],
+     "year": 2026,
+     "runtime_min": 175,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1765072,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340371",
+       "start": "2026-12-24T17:00+01:00",
+       "time": "17:00",
+       "auditoriums": [
+        "Houdini 2"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/you-can-see-everything.html?city=zurich&show=2340371#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2340372",
+       "start": "2026-12-24T20:10+01:00",
+       "time": "20:10",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/you-can-see-everything.html?city=zurich&show=2340372#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "you-can-see-everything-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Time and Water",
+     "venue_title": "Time and Water",
+     "subtitle": null,
+     "original_title": "Time and Water",
+     "english_title": "Time and Water",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/time-and-water.html",
+     "directors": [
+      "Sara Dosa"
+     ],
+     "year": 2026,
+     "runtime_min": 94,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1596278,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2340367",
+       "start": "2026-12-24T18:00+01:00",
+       "time": "18:00",
+       "auditoriums": [
+        "Houdini 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/time-and-water.html?city=zurich&show=2340367#tickets",
+       "language": {
+        "raw": "ov/de,fr",
+        "description": "Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "time-and-water-2026",
+     "series_slugs": {}
+    }
+   ]
+  },
+  {
+   "name": "KINOKONI Zürich",
+   "operator": "KINOKONI",
+   "address": null,
+   "listings": [
+    {
+     "title": "Avengers: Doomsday",
+     "venue_title": "Avengers: Doomsday",
+     "subtitle": null,
+     "original_title": "Avengers: Doomsday",
+     "english_title": "Avengers: Doomsday",
+     "kind": "film",
+     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/avengers-doomsday",
+     "directors": [
+      "Joe Russo",
+      "Anthony Russo"
+     ],
+     "year": 2026,
+     "runtime_min": 150,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1003596,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "kinokoni",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "kinokoni:50-10943",
+       "start": "2026-12-24T14:00+01:00",
+       "time": "14:00",
+       "auditoriums": [
+        "Saal6"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10943/seats",
+       "language": {
+        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "kinokoni:50-10946",
+       "start": "2026-12-24T17:20+01:00",
+       "time": "17:20",
+       "auditoriums": [
+        "Saal6"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10946/seats",
+       "language": {
+        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "avengers-doomsday-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Eurotrash",
+     "venue_title": "Eurotrash",
+     "subtitle": null,
+     "original_title": "Eurotrash",
+     "english_title": "Eurotrash",
+     "kind": "film",
+     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/eurotrash",
+     "directors": [
+      "Frauke Finsterwalder"
+     ],
+     "year": 2026,
+     "runtime_min": 99,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1399459,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "kinokoni",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": true,
+     "screenings": [
+      {
+       "id": "kinokoni:50-11019",
+       "start": "2026-12-24T14:00+01:00",
+       "time": "14:00",
+       "auditoriums": [
+        "Saal2"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-11019/seats",
+       "language": {
+        "raw": "Deutsch",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "eurotrash-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Dune: Part Three",
+     "venue_title": "Dune: Part Three",
+     "subtitle": null,
+     "original_title": "Dune: Part Three",
+     "english_title": "Dune: Part Three",
+     "kind": "film",
+     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/dune-part-three",
+     "directors": [
+      "Denis Villeneuve"
+     ],
+     "year": 2026,
+     "runtime_min": 151,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1170608,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "kinokoni",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "kinokoni:50-10942",
+       "start": "2026-12-24T14:20+01:00",
+       "time": "14:20",
+       "auditoriums": [
+        "Saal3"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10942/seats",
+       "language": {
+        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "kinokoni:50-10945",
+       "start": "2026-12-24T16:30+01:00",
+       "time": "16:30",
+       "auditoriums": [
+        "Saal1"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10945/seats",
+       "language": {
+        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "dune-part-three-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Der Regenbogenfisch (The Rainbow Fish)",
+     "venue_title": "De Rägebogefisch",
+     "subtitle": null,
+     "original_title": "Der Regenbogenfisch",
+     "english_title": "The Rainbow Fish",
+     "kind": "film",
+     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/de-raegebogefisch",
+     "directors": [
+      "Florian Moch"
+     ],
+     "year": 2026,
+     "runtime_min": 69,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1625344,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "kinokoni",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "kinokoni:50-10951",
+       "start": "2026-12-24T14:20+01:00",
+       "time": "14:20",
+       "auditoriums": [
+        "Saal1"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10951/seats",
+       "language": {
+        "raw": "Deutsch",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "der-regenbogenfisch-the-rainbow-fish-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Angry Birds Movie 3",
+     "venue_title": "The Angry Birds 3 - Der Film",
+     "subtitle": null,
+     "original_title": "The Angry Birds Movie 3",
+     "english_title": "The Angry Birds Movie 3",
+     "kind": "film",
+     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/the-angry-birds-3-der-film",
+     "directors": [
+      "John Rice"
+     ],
+     "year": 2026,
+     "runtime_min": 97,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1300926,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "kinokoni",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "kinokoni:50-10950",
+       "start": "2026-12-24T14:30+01:00",
+       "time": "14:30",
+       "auditoriums": [
+        "FilmLounge 5"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10950/seats",
+       "language": {
+        "raw": "Deutsch",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-angry-birds-movie-3-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Jumanji: Open World",
+     "venue_title": "Jumanji: Open World",
+     "subtitle": null,
+     "original_title": "Jumanji: Open World",
+     "english_title": "Jumanji: Open World",
+     "kind": "film",
+     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/jumanji-open-world",
+     "directors": [
+      "Jake Kasdan"
+     ],
+     "year": 2026,
+     "runtime_min": 121,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1260649,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "kinokoni",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "kinokoni:50-10949",
+       "start": "2026-12-24T15:00+01:00",
+       "time": "15:00",
+       "auditoriums": [
+        "FilmLounge 4"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10949/seats",
+       "language": {
+        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "kinokoni:50-10953",
+       "start": "2026-12-24T17:50+01:00",
+       "time": "17:50",
+       "auditoriums": [
+        "FilmLounge 4"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10953/seats",
+       "language": {
+        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "jumanji-open-world-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "You Can See Everything",
+     "venue_title": "You Can See Everything",
+     "subtitle": null,
+     "original_title": "You Can See Everything",
+     "english_title": "You Can See Everything",
+     "kind": "film",
+     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/you-can-see-everything",
+     "directors": [
+      "Nathan Fielder",
+      "Lance Oppenheim"
+     ],
+     "year": 2026,
+     "runtime_min": 175,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1765072,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "kinokoni",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "kinokoni:50-10944",
+       "start": "2026-12-24T16:40+01:00",
+       "time": "16:40",
+       "auditoriums": [
+        "Saal2"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-10944/seats",
+       "language": {
+        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "you-can-see-everything-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "venue_title": "Die Tribute von Panem: Sunrise on the Reaping",
+     "subtitle": null,
+     "original_title": "The Hunger Games: Sunrise on the Reaping",
+     "english_title": "The Hunger Games: Sunrise on the Reaping",
+     "kind": "film",
+     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/die-tribute-von-panem-sunrise-on-the-reaping",
+     "directors": [
+      "Francis Lawrence"
+     ],
+     "year": 2026,
+     "runtime_min": 158,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1300968,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "kinokoni",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "kinokoni:50-11020",
+       "start": "2026-12-24T17:10+01:00",
+       "time": "17:10",
+       "auditoriums": [
+        "FilmLounge 5"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-11020/seats",
+       "language": {
+        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Wild Horse Nine",
+     "venue_title": "Wild Horse Nine",
+     "subtitle": null,
+     "original_title": "Wild Horse Nine",
+     "english_title": "Wild Horse Nine",
+     "kind": "film",
+     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/wild-horse-nine",
+     "directors": [
+      "Martin McDonagh"
+     ],
+     "year": 2026,
+     "runtime_min": 118,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 891621,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "kinokoni",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "kinokoni:50-11021",
+       "start": "2026-12-24T17:40+01:00",
+       "time": "17:40",
+       "auditoriums": [
+        "Saal3"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-11021/seats",
+       "language": {
+        "raw": "Deutsch Untertitel; English/Englisch; Französisch Untertitel",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "wild-horse-nine-2026",
+     "series_slugs": {}
     }
    ]
   },
@@ -357,6 +6186,431 @@
    "operator": "Neugass Kino",
    "address": null,
    "listings": [
+    {
+     "title": "NAZA",
+     "venue_title": "NAZA",
+     "subtitle": null,
+     "original_title": "NAZA",
+     "english_title": "NAZA",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/naza.html",
+     "directors": [
+      "Yuval Abraham",
+      "Rachel Szor"
+     ],
+     "year": 2026,
+     "runtime_min": 78,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1755291,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2341253",
+       "start": "2026-12-24T13:00+01:00",
+       "time": "13:00",
+       "auditoriums": [
+        "Riffraff 2"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/naza.html?city=zurich&show=2341253#tickets",
+       "language": {
+        "raw": "ov/de,en",
+        "description": "Original version; subtitles: German, English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "naza-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "From Inside Out - Die Architektur von Peter Zumthor (From Inside Out: The Architecture of Peter Zumthor)",
+     "venue_title": "From Inside Out - Die Architektur von Peter Zumthor",
+     "subtitle": null,
+     "original_title": "From Inside Out - Die Architektur von Peter Zumthor",
+     "english_title": "From Inside Out: The Architecture of Peter Zumthor",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/from-inside-out-die-architektur-von-peter-zumthor.html",
+     "directors": [
+      "Wim Wenders"
+     ],
+     "year": 2026,
+     "runtime_min": 114,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1355885,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2341256",
+       "start": "2026-12-24T13:00+01:00",
+       "time": "13:00",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/from-inside-out-die-architektur-von-peter-zumthor.html?city=zurich&show=2341256#tickets",
+       "language": {
+        "raw": "de/en,fr",
+        "description": "German; subtitles: English, French",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "from-inside-out-die-architektur-von-peter-zumthor-from-inside-out-the-architecture-of-peter-zumthor-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "LA BOLA NEGRA",
+     "venue_title": "La bola negra",
+     "subtitle": null,
+     "original_title": "La bola negra",
+     "english_title": "LA BOLA NEGRA",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/la-bola-negra.html",
+     "directors": [
+      "Javier Ambrossi",
+      "Javier Calvo"
+     ],
+     "year": 2026,
+     "runtime_min": 160,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1422041,
+     "tmdb_kind": "movie",
+     "original_language": "es",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2341246",
+       "start": "2026-12-24T13:20+01:00",
+       "time": "13:20",
+       "auditoriums": [
+        "Riffraff 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/la-bola-negra.html?city=zurich&show=2341246#tickets",
+       "language": {
+        "raw": "ov/de,fr",
+        "description": "Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2341244",
+       "start": "2026-12-24T17:50+01:00",
+       "time": "17:50",
+       "auditoriums": [
+        "Riffraff 2"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/la-bola-negra.html?city=zurich&show=2341244#tickets",
+       "language": {
+        "raw": "ov/de,fr",
+        "description": "Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2341247",
+       "start": "2026-12-24T20:20+01:00",
+       "time": "20:20",
+       "auditoriums": [
+        "Riffraff 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/la-bola-negra.html?city=zurich&show=2341247#tickets",
+       "language": {
+        "raw": "ov/de,fr",
+        "description": "Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "la-bola-negra-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "You Can See Everything",
+     "venue_title": "You Can See Everything",
+     "subtitle": null,
+     "original_title": "You Can See Everything",
+     "english_title": "You Can See Everything",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/you-can-see-everything.html",
+     "directors": [
+      "Nathan Fielder",
+      "Lance Oppenheim"
+     ],
+     "year": 2026,
+     "runtime_min": 175,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1765072,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2341248",
+       "start": "2026-12-24T13:20+01:00",
+       "time": "13:20",
+       "auditoriums": [
+        "Riffraff 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/you-can-see-everything.html?city=zurich&show=2341248#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2341251",
+       "start": "2026-12-24T16:40+01:00",
+       "time": "16:40",
+       "auditoriums": [
+        "Riffraff 4"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/you-can-see-everything.html?city=zurich&show=2341251#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
+       "id": "riffraff_houdini:2341250",
+       "start": "2026-12-24T19:00+01:00",
+       "time": "19:00",
+       "auditoriums": [
+        "Riffraff 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/you-can-see-everything.html?city=zurich&show=2341250#tickets",
+       "language": {
+        "raw": "en/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "you-can-see-everything-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Minotaure (Minotaur)",
+     "venue_title": "Minotaur",
+     "subtitle": null,
+     "original_title": "Minotaure",
+     "english_title": "Minotaur",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/minotaur.html",
+     "directors": [
+      "Andrey Zvyagintsev"
+     ],
+     "year": 2026,
+     "runtime_min": 141,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 848700,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2341255",
+       "start": "2026-12-24T15:00+01:00",
+       "time": "15:00",
+       "auditoriums": [
+        "Riffraff 2"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/minotaur.html?city=zurich&show=2341255#tickets",
+       "language": {
+        "raw": "ru/de,fr",
+        "description": "Russian; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "minotaure-minotaur-2026",
+     "series_slugs": {}
+    },
     {
      "title": "किंग (King)",
      "venue_title": "King",
@@ -379,8 +6633,10 @@
      "series": [],
      "labels": [],
      "english": true,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -411,7 +6667,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       },
       {
        "id": "riffraff_houdini:2340311",
@@ -441,10 +6697,102 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ],
      "film_slug": "king-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "Du fioul dans les artères (Flesh & Fuel)",
+     "venue_title": "Flesh and Fuel",
+     "subtitle": null,
+     "original_title": "Du fioul dans les artères",
+     "english_title": "Flesh & Fuel",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/flesh-and-fuel.html",
+     "directors": [
+      "Pierre le Gall"
+     ],
+     "year": 2026,
+     "runtime_min": 91,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1084814,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
+     "new": false,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2341245",
+       "start": "2026-12-24T17:00+01:00",
+       "time": "17:00",
+       "auditoriums": [
+        "Riffraff 3"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/flesh-and-fuel.html?city=zurich&show=2341245#tickets",
+       "language": {
+        "raw": "ov/de,fr",
+        "description": "Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      },
+      {
+       "id": "riffraff_houdini:2341242",
+       "start": "2026-12-24T21:00+01:00",
+       "time": "21:00",
+       "auditoriums": [
+        "Riffraff 2"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/flesh-and-fuel.html?city=zurich&show=2341242#tickets",
+       "language": {
+        "raw": "ov/de,fr",
+        "description": "Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "du-fioul-dans-les-arteres-flesh-fuel-2026",
      "series_slugs": {}
     }
    ]
@@ -484,6 +6832,7 @@
      "curated": true,
      "curated_reasons": [
       "venue",
+      "one venue",
       "special"
      ],
      "new": false,
@@ -552,6 +6901,7 @@
      "curated": true,
      "curated_reasons": [
       "venue",
+      "one venue",
       "rep",
       "special"
      ],

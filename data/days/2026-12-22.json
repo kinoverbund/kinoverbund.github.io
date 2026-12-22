@@ -643,6 +643,127 @@
      "series_slugs": {}
     },
     {
+     "title": "Hexed",
+     "venue_title": "Hexed",
+     "subtitle": null,
+     "original_title": "Hexed",
+     "english_title": "Hexed",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1023625",
+     "directors": [
+      "Jason Hand",
+      "Josie Trinidad"
+     ],
+     "year": 2026,
+     "runtime_min": 109,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1538497,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": true,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arena:27036",
+       "start": "2026-12-22T13:50+01:00",
+       "time": "13:50",
+       "auditoriums": [
+        "Saal 4"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27036&fid=1023625",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "Mega"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26303",
+       "start": "2026-12-22T14:30+01:00",
+       "time": "14:30",
+       "auditoriums": [
+        "Saal 19"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26303&fid=1023625",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26311",
+       "start": "2026-12-22T15:20+01:00",
+       "time": "15:20",
+       "auditoriums": [
+        "Saal 17"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26311&fid=1023625",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      }
+     ],
+     "film_slug": "hexed-2026",
+     "series_slugs": {}
+    },
+    {
      "title": "The Cat in the Hat",
      "venue_title": "The Cat in the Hat",
      "subtitle": null,
@@ -971,97 +1092,6 @@
       }
      ],
      "film_slug": "focker-in-law-2026",
-     "series_slugs": {}
-    },
-    {
-     "title": "Hexed",
-     "venue_title": "Hexed",
-     "subtitle": null,
-     "original_title": "Hexed",
-     "english_title": "Hexed",
-     "kind": "film",
-     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1023625",
-     "directors": [
-      "Jason Hand",
-      "Josie Trinidad"
-     ],
-     "year": 2026,
-     "runtime_min": 109,
-     "country": null,
-     "program_films": [],
-     "tmdb_id": 1538497,
-     "tmdb_kind": "movie",
-     "original_language": "en",
-     "source": "arena",
-     "series": [],
-     "labels": [],
-     "english": true,
-     "curated": false,
-     "curated_reasons": [],
-     "new": false,
-     "screenings": [
-      {
-       "id": "arena:26303",
-       "start": "2026-12-22T14:30+01:00",
-       "time": "14:30",
-       "auditoriums": [
-        "Saal 19"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26303&fid=1023625",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arena:26311",
-       "start": "2026-12-22T15:20+01:00",
-       "time": "15:20",
-       "auditoriums": [
-        "Saal 17"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26311&fid=1023625",
-       "language": {
-        "raw": "EN/de,fr",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ],
-     "film_slug": "hexed-2026",
      "series_slugs": {}
     },
     {
@@ -2079,7 +2109,7 @@
       "Nathan Fielder, Lance Oppenheim"
      ],
      "year": 2026,
-     "runtime_min": 170,
+     "runtime_min": 175,
      "country": "USA",
      "program_films": [],
      "tmdb_id": 1765072,
@@ -2234,7 +2264,7 @@
       "Nathan Fielder, Lance Oppenheim"
      ],
      "year": 2026,
-     "runtime_min": 170,
+     "runtime_min": 175,
      "country": "USA",
      "program_films": [],
      "tmdb_id": 1765072,
@@ -8352,7 +8382,6 @@
        "curated": true
       }
      ],
-     "film_slug": "chreis-7",
      "series_slugs": {}
     },
     {
@@ -9053,12 +9082,13 @@
        "note_lang": null,
        "series": [],
        "label": null,
-       "last": true,
+       "last": false,
        "guest": false,
        "english": false,
        "curated": true
       }
      ],
+     "film_slug": "jim-queen-jim-queen-and-the-quest-for-chloroqueer-2026",
      "series_slugs": {}
     },
     {

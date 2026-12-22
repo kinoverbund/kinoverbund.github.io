@@ -2,8 +2,8 @@
  "name": "Special Screening mit Cast & Crew",
  "venues": [
   "Arthouse Movie",
-  "Arthouse Le Paris",
-  "Arthouse Piccadilly"
+  "Arthouse Piccadilly",
+  "Arthouse Le Paris"
  ],
  "links": {},
  "about": null,
@@ -59,6 +59,524 @@
        "language": {
         "raw": "Dialekt/e",
         "description": "Swiss German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kochschule Schwarz (Cookery School Schwarz)",
+   "venue_title": "Kochschule Schwarz",
+   "subtitle": null,
+   "original_title": "Kochschule Schwarz",
+   "english_title": "Cookery School Schwarz",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/kochschule-schwarz",
+   "directors": [
+    "Dani Levy"
+   ],
+   "year": 2026,
+   "runtime_min": 105,
+   "country": "Deutschland",
+   "program_films": [],
+   "tmdb_id": 1470039,
+   "tmdb_kind": "movie",
+   "original_language": "de",
+   "source": "arthouse",
+   "series": [
+    "Special Screening mit Cast & Crew"
+   ],
+   "labels": [
+    "Special Screening mit Cast & Crew"
+   ],
+   "english": true,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": false,
+   "film_slug": "kochschule-schwarz-cookery-school-schwarz-2026",
+   "series_slugs": {
+    "Special Screening mit Cast & Crew": "special-screening-mit-cast-crew-arthouse"
+   },
+   "venue": "Arthouse Piccadilly",
+   "dates": [
+    {
+     "date": "2026-12-31",
+     "screenings": [
+      {
+       "id": "arthouse:2342953",
+       "start": "2026-12-31T15:15+01:00",
+       "time": "15:15",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342953",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      },
+      {
+       "id": "arthouse:2342952",
+       "start": "2026-12-31T17:45+01:00",
+       "time": "17:45",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342952",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "screenings": [
+      {
+       "id": "arthouse:2342866",
+       "start": "2027-01-01T15:15+01:00",
+       "time": "15:15",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342866",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      },
+      {
+       "id": "arthouse:2342867",
+       "start": "2027-01-01T17:45+01:00",
+       "time": "17:45",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342867",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "screenings": [
+      {
+       "id": "arthouse:2342957",
+       "start": "2027-01-02T15:15+01:00",
+       "time": "15:15",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342957",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      },
+      {
+       "id": "arthouse:2342956",
+       "start": "2027-01-02T17:45+01:00",
+       "time": "17:45",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342956",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "screenings": [
+      {
+       "id": "arthouse:2336366",
+       "start": "2027-01-03T14:30+01:00",
+       "time": "14:30",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2336366",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      },
+      {
+       "id": "arthouse:2342960",
+       "start": "2027-01-03T17:45+01:00",
+       "time": "17:45",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342960",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "screenings": [
+      {
+       "id": "arthouse:2342965",
+       "start": "2027-01-04T15:15+01:00",
+       "time": "15:15",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342965",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      },
+      {
+       "id": "arthouse:2342964",
+       "start": "2027-01-04T17:45+01:00",
+       "time": "17:45",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342964",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "screenings": [
+      {
+       "id": "arthouse:2342969",
+       "start": "2027-01-05T15:15+01:00",
+       "time": "15:15",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342969",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      },
+      {
+       "id": "arthouse:2342968",
+       "start": "2027-01-05T17:45+01:00",
+       "time": "17:45",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342968",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "screenings": [
+      {
+       "id": "arthouse:2342973",
+       "start": "2027-01-06T15:15+01:00",
+       "time": "15:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2342973",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Special Screening mit Cast & Crew"
+       ],
+       "label": "Special Screening mit Cast & Crew",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      },
+      {
+       "id": "arthouse:2342972",
+       "start": "2027-01-06T17:45+01:00",
+       "time": "17:45",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2342972",
+       "language": {
+        "raw": "D/e",
+        "description": "German; subtitles: English",
         "english_audio": false,
         "english_subtitles": true,
         "english_friendly": true
@@ -159,82 +677,6 @@
        "english": false,
        "curated": true,
        "label_translated": true
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Kochschule Schwarz (Cookery School Schwarz)",
-   "venue_title": "Kochschule Schwarz",
-   "subtitle": null,
-   "original_title": "Kochschule Schwarz",
-   "english_title": "Cookery School Schwarz",
-   "kind": "film",
-   "film_url": "https://arthouse.ch/movies/kochschule-schwarz",
-   "directors": [
-    "Dani Levy"
-   ],
-   "year": 2026,
-   "runtime_min": 105,
-   "country": "Deutschland",
-   "program_films": [],
-   "tmdb_id": 1470039,
-   "tmdb_kind": "movie",
-   "original_language": "de",
-   "source": "arthouse",
-   "series": [
-    "Special Screening mit Cast & Crew"
-   ],
-   "labels": [
-    "Special Screening mit Cast & Crew"
-   ],
-   "english": true,
-   "curated": true,
-   "curated_reasons": [
-    "special"
-   ],
-   "new": false,
-   "film_slug": "kochschule-schwarz-cookery-school-schwarz-2026",
-   "series_slugs": {
-    "Special Screening mit Cast & Crew": "special-screening-mit-cast-crew-arthouse"
-   },
-   "venue": "Arthouse Piccadilly",
-   "dates": [
-    {
-     "date": "2027-01-03",
-     "screenings": [
-      {
-       "id": "arthouse:2336366",
-       "start": "2027-01-03T14:30+01:00",
-       "time": "14:30",
-       "auditoriums": [
-        "Piccadilly 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2336366",
-       "language": {
-        "raw": "D/e",
-        "description": "German; subtitles: English",
-        "english_audio": false,
-        "english_subtitles": true,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "Special Screening mit Cast & Crew"
-       ],
-       "label": "Special Screening mit Cast & Crew",
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": true
       }
      ]
     }
