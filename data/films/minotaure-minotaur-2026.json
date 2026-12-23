@@ -31,101 +31,6 @@
    "venue": "Riffraff",
    "dates": [
     {
-     "date": "2026-12-15",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2335158",
-       "start": "2026-12-15T14:20+01:00",
-       "time": "14:20",
-       "auditoriums": [
-        "Riffraff 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/minotaur.html?city=zurich&show=2335158#tickets",
-       "language": {
-        "raw": "ru/de,fr",
-        "description": "Russian; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "riffraff_houdini:2335156",
-       "start": "2026-12-15T18:00+01:00",
-       "time": "18:00",
-       "auditoriums": [
-        "Riffraff 2"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/minotaur.html?city=zurich&show=2335156#tickets",
-       "language": {
-        "raw": "ru/de,fr",
-        "description": "Russian; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "riffraff_houdini:2335157",
-       "start": "2026-12-15T20:45+01:00",
-       "time": "20:45",
-       "auditoriums": [
-        "Riffraff 2"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/minotaur.html?city=zurich&show=2335157#tickets",
-       "language": {
-        "raw": "ru/de,fr",
-        "description": "Russian; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-16",
      "screenings": [
       {
@@ -921,71 +826,6 @@
    "series_slugs": {},
    "venue": "Arthouse Piccadilly",
    "dates": [
-    {
-     "date": "2026-12-15",
-     "screenings": [
-      {
-       "id": "arthouse:2334189",
-       "start": "2026-12-15T14:50+01:00",
-       "time": "14:50",
-       "auditoriums": [
-        "Piccadilly 2"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2334189",
-       "language": {
-        "raw": "Ov/d,f",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arthouse:2334188",
-       "start": "2026-12-15T20:30+01:00",
-       "time": "20:30",
-       "auditoriums": [
-        "Piccadilly 2"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2334188",
-       "language": {
-        "raw": "Ov/d,f",
-        "description": "Original version; subtitles: German, French",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-16",
      "screenings": [
@@ -2014,7 +1854,9 @@
        "id": "arthouse:2342325",
        "start": "2027-01-06T20:20+01:00",
        "time": "20:20",
-       "auditoriums": [],
+       "auditoriums": [
+        "Movie 2"
+       ],
        "ticket_url": "https://arthouse.ch/tickets/2342325",
        "language": {
         "raw": "Ov/d,f",

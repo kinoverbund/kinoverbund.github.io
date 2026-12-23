@@ -31,71 +31,6 @@
    "venue": "Houdini",
    "dates": [
     {
-     "date": "2026-12-15",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2333742",
-       "start": "2026-12-15T11:40+01:00",
-       "time": "11:40",
-       "auditoriums": [
-        "Houdini 2"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/frau-winkler-verlaesst-das-haus.html?city=zurich&show=2333742#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "riffraff_houdini:2333740",
-       "start": "2026-12-15T18:30+01:00",
-       "time": "18:30",
-       "auditoriums": [
-        "Houdini 4"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/frau-winkler-verlaesst-das-haus.html?city=zurich&show=2333740#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-16",
      "screenings": [
       {
@@ -681,67 +616,6 @@
    "series_slugs": {},
    "venue": "Arthouse Le Paris",
    "dates": [
-    {
-     "date": "2026-12-15",
-     "screenings": [
-      {
-       "id": "arthouse:2333948",
-       "start": "2026-12-15T15:00+01:00",
-       "time": "15:00",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2333948",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arthouse:2333946",
-       "start": "2026-12-15T17:40+01:00",
-       "time": "17:40",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2333946",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-16",
      "screenings": [
@@ -1842,7 +1716,9 @@
        "id": "arthouse:2342622",
        "start": "2027-01-06T12:50+01:00",
        "time": "12:50",
-       "auditoriums": [],
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
        "ticket_url": "https://arthouse.ch/tickets/2342622",
        "language": {
         "raw": "D",

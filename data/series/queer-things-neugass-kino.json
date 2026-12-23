@@ -166,6 +166,81 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Garance (Another Day)",
+   "venue_title": "Garance",
+   "subtitle": null,
+   "original_title": "Garance",
+   "english_title": "Another Day",
+   "kind": "film",
+   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/garance.html",
+   "directors": [
+    "Jeanne Herry"
+   ],
+   "year": 2026,
+   "runtime_min": 115,
+   "country": null,
+   "program_films": [],
+   "tmdb_id": 1507877,
+   "tmdb_kind": "movie",
+   "original_language": "fr",
+   "source": "riffraff_houdini",
+   "series": [
+    "Queer Things"
+   ],
+   "labels": [
+    "Queer Things"
+   ],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": true,
+   "series_slugs": {
+    "Queer Things": "queer-things-neugass-kino"
+   },
+   "venue": "Riffraff",
+   "dates": [
+    {
+     "date": "2027-02-10",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2344443",
+       "start": "2027-02-10T20:30+01:00",
+       "time": "20:30",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/garance.html?city=zurich&show=2344443#tickets",
+       "language": {
+        "raw": "fr/de",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Queer Things"
+       ],
+       "label": "Queer Things",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
   }
  ]
 }

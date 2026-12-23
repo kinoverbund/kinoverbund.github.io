@@ -1,0 +1,148 @@
+{
+ "date": "2027-03-02",
+ "venues": [
+  {
+   "name": "Xenix",
+   "operator": "Xenix",
+   "address": null,
+   "listings": [
+    {
+     "title": "The Wizard of Oz",
+     "venue_title": "The Wizard of Oz",
+     "subtitle": null,
+     "original_title": "The Wizard of Oz",
+     "english_title": "The Wizard of Oz",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/the-wizard-of-oz",
+     "directors": [
+      "Victor Fleming"
+     ],
+     "year": 1939,
+     "runtime_min": 192,
+     "country": "USA",
+     "program_films": [],
+     "tmdb_id": 630,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:the-wizard-of-oz@2027-03-02T18:00:00",
+       "start": "2027-03-02T18:00+01:00",
+       "time": "18:00",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "4K DCP, Farbe"
+       },
+       "note": "Introduced by Willem Conrad",
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": true,
+       "guest": true,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "the-wizard-of-oz-1939",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    },
+    {
+     "title": "Bram Stoker's Dracula",
+     "venue_title": "Bram Stoker’s Dracula",
+     "subtitle": null,
+     "original_title": "Bram Stoker's Dracula",
+     "english_title": "Bram Stoker's Dracula",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/bram-stokers-dracula",
+     "directors": [
+      "Francis Ford Coppola"
+     ],
+     "year": 1992,
+     "runtime_min": 128,
+     "country": "USA",
+     "program_films": [],
+     "tmdb_id": 6114,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:bram-stokers-dracula@2027-03-02T20:30:00",
+       "start": "2027-03-02T20:30+01:00",
+       "time": "20:30",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "4K DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "bram-stoker-s-dracula-1992",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    }
+   ]
+  }
+ ]
+}

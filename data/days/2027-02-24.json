@@ -1,0 +1,148 @@
+{
+ "date": "2027-02-24",
+ "venues": [
+  {
+   "name": "Xenix",
+   "operator": "Xenix",
+   "address": null,
+   "listings": [
+    {
+     "title": "The Rescuers Down Under",
+     "venue_title": "Bernard und Bianca im Känguruland",
+     "subtitle": null,
+     "original_title": "The Rescuers Down Under",
+     "english_title": "The Rescuers Down Under",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kinderkino/bernard-und-bianca-im-kaenguruland",
+     "directors": [
+      "Mike Gabriel",
+      "Hendel Butoy"
+     ],
+     "year": 1990,
+     "runtime_min": 77,
+     "country": "USA",
+     "program_films": [],
+     "tmdb_id": 11135,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "xenix",
+     "series": [
+      "Kinderkino"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:bernard-und-bianca-im-kaenguruland@2027-02-24T14:30:00",
+       "start": "2027-02-24T14:30+01:00",
+       "time": "14:30",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "D",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "digital",
+        "presentation": [],
+        "assumed": false,
+        "raw": "Digital HD, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kinderkino"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "the-rescuers-down-under-1990",
+     "series_slugs": {
+      "Kinderkino": "kinderkino-xenix"
+     }
+    },
+    {
+     "title": "Mauvais Sang",
+     "venue_title": "Mauvais sang",
+     "subtitle": null,
+     "original_title": "Mauvais Sang",
+     "english_title": "Mauvais Sang",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/mauvais-sang",
+     "directors": [
+      "Leos Carax"
+     ],
+     "year": 1986,
+     "runtime_min": 119,
+     "country": "F",
+     "program_films": [],
+     "tmdb_id": 64131,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:mauvais-sang@2027-02-24T20:30:00",
+       "start": "2027-02-24T20:30+01:00",
+       "time": "20:30",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "F/e",
+        "description": "French; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "4K DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "mauvais-sang-1986",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    }
+   ]
+  }
+ ]
+}

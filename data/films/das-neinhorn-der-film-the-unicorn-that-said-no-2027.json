@@ -22,14 +22,18 @@
    "tmdb_kind": "movie",
    "original_language": "de",
    "source": "bluecinema",
-   "series": [],
+   "series": [
+    "Kinolino"
+   ],
    "labels": [],
    "english": false,
    "curated": false,
    "curated_reasons": [],
    "new": true,
    "film_slug": "das-neinhorn-der-film-the-unicorn-that-said-no-2027",
-   "series_slugs": {},
+   "series_slugs": {
+    "Kinolino": "kinolino-blue-cinema"
+   },
    "venue": "blue Abaton",
    "dates": [
     {
@@ -124,6 +128,43 @@
        "guest": false,
        "english": false,
        "curated": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "screenings": [
+      {
+       "id": "bluecinema:3352905",
+       "start": "2027-01-31T14:30+01:00",
+       "time": "14:30",
+       "auditoriums": [
+        "Abaton 4"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3352905/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kinolino"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
       }
      ]
     }

@@ -401,6 +401,96 @@
      "series_slugs": {}
     },
     {
+     "title": "The Lost Lantern",
+     "venue_title": "The Last Lantern",
+     "subtitle": null,
+     "original_title": "The Lost Lantern",
+     "english_title": "The Lost Lantern",
+     "kind": "film",
+     "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1026002",
+     "directors": [
+      "Christian Keller"
+     ],
+     "year": null,
+     "runtime_min": 79,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1887864,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "arena",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": true,
+     "screenings": [
+      {
+       "id": "arena:26591",
+       "start": "2026-12-26T10:45+01:00",
+       "time": "10:45",
+       "auditoriums": [
+        "Saal 15"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26591&fid=1026002",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:26642",
+       "start": "2026-12-26T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Saal 15"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26642&fid=1026002",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "the-lost-lantern",
+     "series_slugs": {}
+    },
+    {
      "title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir (Agnes & Amir)",
      "venue_title": "Lieblingsmenschen",
      "subtitle": null,
@@ -538,36 +628,6 @@
         ],
         "assumed": true,
         "raw": "4DX"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arena:26663",
-       "start": "2026-12-26T13:45+01:00",
-       "time": "13:45",
-       "auditoriums": [
-        "Saal 4"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26663&fid=1021550",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "Mega"
        },
        "note": null,
        "note_lang": null,
@@ -1395,36 +1455,6 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
-      },
-      {
-       "id": "arena:26620",
-       "start": "2026-12-26T13:15+01:00",
-       "time": "13:15",
-       "auditoriums": [
-        "Saal 14"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26620&fid=1021871",
-       "language": {
-        "raw": "EN/de,fr",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
        "curated": false
       },
       {
@@ -9561,7 +9591,7 @@
       "John Rice"
      ],
      "year": 2026,
-     "runtime_min": 97,
+     "runtime_min": 98,
      "country": null,
      "program_films": [],
      "tmdb_id": 1300926,
@@ -10847,7 +10877,7 @@
      "source": "riffraff_houdini",
      "series": [],
      "labels": [],
-     "english": true,
+     "english": false,
      "curated": true,
      "curated_reasons": [
       "one venue"
@@ -10863,11 +10893,11 @@
        ],
        "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/king.html?city=zurich&show=2341207#tickets",
        "language": {
-        "raw": "hi/en",
-        "description": "Hindi; subtitles: English",
+        "raw": "",
+        "description": "Language not stated",
         "english_audio": false,
-        "english_subtitles": true,
-        "english_friendly": true
+        "english_subtitles": false,
+        "english_friendly": false
        },
        "format": {
         "format": "dcp",
@@ -10881,7 +10911,7 @@
        "label": null,
        "last": false,
        "guest": false,
-       "english": true,
+       "english": false,
        "curated": true
       }
      ],

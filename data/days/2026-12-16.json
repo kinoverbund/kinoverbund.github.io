@@ -1268,7 +1268,7 @@
        "note_lang": null,
        "series": [],
        "label": null,
-       "last": true,
+       "last": false,
        "guest": false,
        "english": false,
        "curated": false
@@ -1874,7 +1874,6 @@
        "curated": false
       }
      ],
-     "film_slug": "heart-of-the-beast-2026",
      "series_slugs": {}
     },
     {
@@ -2024,7 +2023,6 @@
        "curated": false
       }
      ],
-     "film_slug": "verity-2026",
      "series_slugs": {}
     },
     {
@@ -2138,7 +2136,7 @@
        "note_lang": null,
        "series": [],
        "label": null,
-       "last": true,
+       "last": false,
        "guest": false,
        "english": false,
        "curated": false
@@ -2547,6 +2545,39 @@
        "guest": false,
        "english": true,
        "curated": false
+      },
+      {
+       "id": "arthouse:2334111",
+       "start": "2026-12-16T17:50+01:00",
+       "time": "17:50",
+       "auditoriums": [
+        "Movie 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2334111",
+       "language": {
+        "raw": "Ov/d/f/e",
+        "description": "Original version; subtitles: German, French, English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [
+         "3d"
+        ],
+        "assumed": true,
+        "raw": "3D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false,
+       "film_url": "https://arthouse.ch/movies/from-inside-out-3d-die-architektur-von-peter-z"
       }
      ],
      "film_slug": "from-inside-out-die-architektur-von-peter-zumthor-from-inside-out-the-architecture-of-peter-zumthor-2026",
@@ -2730,66 +2761,6 @@
       }
      ],
      "film_slug": "lieblingsmenschen-die-auergewohnliche-freundschaft-von-agnes-amir-agnes-amir-2026",
-     "series_slugs": {}
-    },
-    {
-     "title": "From Inside Out - Die Architektur von Peter Zumthor (From Inside Out: The Architecture of Peter Zumthor)",
-     "venue_title": "From Inside Out (3D) - Die Architektur von Peter Z",
-     "subtitle": null,
-     "original_title": "From Inside Out - Die Architektur von Peter Zumthor",
-     "english_title": "From Inside Out: The Architecture of Peter Zumthor",
-     "kind": "film",
-     "film_url": "https://arthouse.ch/movies/from-inside-out-3d-die-architektur-von-peter-z",
-     "directors": [
-      "Wim Wenders"
-     ],
-     "year": 2026,
-     "runtime_min": 114,
-     "country": "Deutschland",
-     "program_films": [],
-     "tmdb_id": 1355885,
-     "tmdb_kind": "movie",
-     "original_language": "de",
-     "source": "arthouse",
-     "series": [],
-     "labels": [],
-     "english": true,
-     "curated": false,
-     "curated_reasons": [],
-     "new": false,
-     "screenings": [
-      {
-       "id": "arthouse:2334111",
-       "start": "2026-12-16T17:50+01:00",
-       "time": "17:50",
-       "auditoriums": [
-        "Movie 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2334111",
-       "language": {
-        "raw": "Ov/d/f/e",
-        "description": "Original version; subtitles: German, French, English",
-        "english_audio": false,
-        "english_subtitles": true,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ],
-     "film_slug": "from-inside-out-die-architektur-von-peter-zumthor-from-inside-out-the-architecture-of-peter-zumthor-2026",
      "series_slugs": {}
     },
     {
@@ -7588,7 +7559,6 @@
        "curated": true
       }
      ],
-     "film_slug": "enjoy-your-stay-2026",
      "series_slugs": {}
     },
     {

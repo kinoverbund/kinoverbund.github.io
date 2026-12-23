@@ -1,0 +1,82 @@
+{
+ "date": "2027-02-18",
+ "venues": [
+  {
+   "name": "Xenix",
+   "operator": "Xenix",
+   "address": null,
+   "listings": [
+    {
+     "title": "The Lion King",
+     "venue_title": "The Lion King",
+     "subtitle": null,
+     "original_title": "The Lion King",
+     "english_title": "The Lion King",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/the-lion-king",
+     "directors": [
+      "Roger Allers",
+      "Rob Minkoff"
+     ],
+     "year": 1994,
+     "runtime_min": 89,
+     "country": "USA",
+     "program_films": [],
+     "tmdb_id": 8587,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:the-lion-king@2027-02-18T18:00:00",
+       "start": "2027-02-18T18:00+01:00",
+       "time": "18:00",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "DCP, Farbe"
+       },
+       "note": "With Animator Dustin Rees",
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": false,
+       "guest": true,
+       "english": true,
+       "curated": true,
+       "note_translated": true
+      }
+     ],
+     "film_slug": "the-lion-king-1994",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    }
+   ]
+  }
+ ]
+}

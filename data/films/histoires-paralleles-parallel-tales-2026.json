@@ -31,71 +31,6 @@
    "venue": "Arthouse Movie",
    "dates": [
     {
-     "date": "2026-12-15",
-     "screenings": [
-      {
-       "id": "arthouse:2334099",
-       "start": "2026-12-15T14:50+01:00",
-       "time": "14:50",
-       "auditoriums": [
-        "Movie 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2334099",
-       "language": {
-        "raw": "F/d",
-        "description": "French; subtitles: German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arthouse:2334098",
-       "start": "2026-12-15T20:30+01:00",
-       "time": "20:30",
-       "auditoriums": [
-        "Movie 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2334098",
-       "language": {
-        "raw": "F/d",
-        "description": "French; subtitles: German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-16",
      "screenings": [
       {
@@ -447,7 +382,9 @@
        "id": "arthouse:2342328",
        "start": "2027-01-06T14:10+01:00",
        "time": "14:10",
-       "auditoriums": [],
+       "auditoriums": [
+        "Movie 1"
+       ],
        "ticket_url": "https://arthouse.ch/tickets/2342328",
        "language": {
         "raw": "F/d",

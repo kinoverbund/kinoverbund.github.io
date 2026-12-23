@@ -75,6 +75,217 @@
      }
     }
    ]
+  },
+  {
+   "name": "Xenix",
+   "operator": "Xenix",
+   "address": null,
+   "listings": [
+    {
+     "title": "The Rescuers Down Under",
+     "venue_title": "Bernard und Bianca im Känguruland",
+     "subtitle": null,
+     "original_title": "The Rescuers Down Under",
+     "english_title": "The Rescuers Down Under",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kinderkino/bernard-und-bianca-im-kaenguruland",
+     "directors": [
+      "Mike Gabriel",
+      "Hendel Butoy"
+     ],
+     "year": 1990,
+     "runtime_min": 77,
+     "country": "USA",
+     "program_films": [],
+     "tmdb_id": 11135,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "xenix",
+     "series": [
+      "Kinderkino"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:bernard-und-bianca-im-kaenguruland@2027-03-03T14:30:00",
+       "start": "2027-03-03T14:30+01:00",
+       "time": "14:30",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "D",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "digital",
+        "presentation": [],
+        "assumed": false,
+        "raw": "Digital HD, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kinderkino"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "the-rescuers-down-under-1990",
+     "series_slugs": {
+      "Kinderkino": "kinderkino-xenix"
+     }
+    },
+    {
+     "title": "花樣年華 (In the Mood for Love)",
+     "venue_title": "In the Mood for Love",
+     "subtitle": "Fa yeung nin wah",
+     "original_title": "花樣年華",
+     "english_title": "In the Mood for Love",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/in-the-mood-for-love",
+     "directors": [
+      "Wong Kar-wai"
+     ],
+     "year": 2000,
+     "runtime_min": 99,
+     "country": "HK/F",
+     "program_films": [],
+     "tmdb_id": 843,
+     "tmdb_kind": "movie",
+     "original_language": "cn",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:in-the-mood-for-love@2027-03-03T18:00:00",
+       "start": "2027-03-03T18:00+01:00",
+       "time": "18:00",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "OV/df",
+        "description": "Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "4K DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "in-the-mood-for-love-2000",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    },
+    {
+     "title": "LA BOLA NEGRA",
+     "venue_title": "La bola negra",
+     "subtitle": null,
+     "original_title": "La bola negra",
+     "english_title": "LA BOLA NEGRA",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/la-bola-negra",
+     "directors": [
+      "Javier Ambrossi",
+      "Javier Calvo"
+     ],
+     "year": 2026,
+     "runtime_min": 159,
+     "country": "ES/F",
+     "program_films": [],
+     "tmdb_id": 1422041,
+     "tmdb_kind": "movie",
+     "original_language": "es",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:la-bola-negra@2027-03-03T20:15:00",
+       "start": "2027-03-03T20:15+01:00",
+       "time": "20:15",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "Sp/df",
+        "description": "Spanish; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "4K DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "la-bola-negra-2026",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    }
+   ]
   }
  ]
 }

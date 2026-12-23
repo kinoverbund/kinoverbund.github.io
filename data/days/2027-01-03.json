@@ -881,17 +881,11 @@
      "tmdb_kind": "movie",
      "original_language": "de",
      "source": "arthouse",
-     "series": [
-      "Special Screening mit Cast & Crew"
-     ],
-     "labels": [
-      "Special Screening mit Cast & Crew"
-     ],
+     "series": [],
+     "labels": [],
      "english": true,
-     "curated": true,
-     "curated_reasons": [
-      "special"
-     ],
+     "curated": false,
+     "curated_reasons": [],
      "new": false,
      "screenings": [
       {
@@ -917,14 +911,12 @@
        },
        "note": null,
        "note_lang": null,
-       "series": [
-        "Special Screening mit Cast & Crew"
-       ],
-       "label": "Special Screening mit Cast & Crew",
+       "series": [],
+       "label": null,
        "last": false,
        "guest": false,
        "english": true,
-       "curated": true
+       "curated": false
       },
       {
        "id": "arthouse:2342960",
@@ -949,20 +941,16 @@
        },
        "note": null,
        "note_lang": null,
-       "series": [
-        "Special Screening mit Cast & Crew"
-       ],
-       "label": "Special Screening mit Cast & Crew",
+       "series": [],
+       "label": null,
        "last": false,
        "guest": false,
        "english": true,
-       "curated": true
+       "curated": false
       }
      ],
      "film_slug": "kochschule-schwarz-cookery-school-schwarz-2026",
-     "series_slugs": {
-      "Special Screening mit Cast & Crew": "special-screening-mit-cast-crew-arthouse"
-     }
+     "series_slugs": {}
     },
     {
      "title": "Eurotrash",
@@ -1274,6 +1262,69 @@
       }
      ],
      "film_slug": "everest-the-other-side-2026",
+     "series_slugs": {}
+    },
+    {
+     "title": "The Siege of Paradise",
+     "venue_title": "Cinque Terre - Sturm aufs Paradies (The Siege of Paradise)",
+     "subtitle": null,
+     "original_title": "The Siege of Paradise",
+     "english_title": "The Siege of Paradise",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/cinque-terre-sturm-aufs-paradies-the-siege-of-paradise.html",
+     "directors": [
+      "Gar O'Rourke"
+     ],
+     "year": 2026,
+     "runtime_min": 86,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1632613,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "riffraff_houdini",
+     "series": [],
+     "labels": [
+      "Preview"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2332326",
+       "start": "2027-01-03T18:30+01:00",
+       "time": "18:30",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/cinque-terre-sturm-aufs-paradies-the-siege-of-paradise.html?city=zurich&show=2332326#tickets",
+       "language": {
+        "raw": "ov/de",
+        "description": "Original version; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": "Preview",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
      "series_slugs": {}
     },
     {

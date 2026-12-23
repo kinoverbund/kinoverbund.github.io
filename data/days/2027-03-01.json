@@ -1,0 +1,148 @@
+{
+ "date": "2027-03-01",
+ "venues": [
+  {
+   "name": "Xenix",
+   "operator": "Xenix",
+   "address": null,
+   "listings": [
+    {
+     "title": "Mauvais Sang",
+     "venue_title": "Mauvais sang",
+     "subtitle": null,
+     "original_title": "Mauvais Sang",
+     "english_title": "Mauvais Sang",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/mauvais-sang",
+     "directors": [
+      "Leos Carax"
+     ],
+     "year": 1986,
+     "runtime_min": 119,
+     "country": "F",
+     "program_films": [],
+     "tmdb_id": 64131,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:mauvais-sang@2027-03-01T18:00:00",
+       "start": "2027-03-01T18:00+01:00",
+       "time": "18:00",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "F/e",
+        "description": "French; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "4K DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "mauvais-sang-1986",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    },
+    {
+     "title": "Strictly Ballroom",
+     "venue_title": "Strictly Ballroom",
+     "subtitle": null,
+     "original_title": "Strictly Ballroom",
+     "english_title": "Strictly Ballroom",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/strictly-ballroom",
+     "directors": [
+      "Baz Luhrmann"
+     ],
+     "year": 1992,
+     "runtime_min": 94,
+     "country": "AU",
+     "program_films": [],
+     "tmdb_id": 10409,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:strictly-ballroom@2027-03-01T20:30:00",
+       "start": "2027-03-01T20:30+01:00",
+       "time": "20:30",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "Sp•E/d",
+        "description": "Spanish, English; subtitles: German",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "digital",
+        "presentation": [],
+        "assumed": false,
+        "raw": "Digital HD, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "strictly-ballroom-1992",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    }
+   ]
+  }
+ ]
+}

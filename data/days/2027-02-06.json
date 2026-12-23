@@ -75,6 +75,216 @@
      }
     }
    ]
+  },
+  {
+   "name": "Xenix",
+   "operator": "Xenix",
+   "address": null,
+   "listings": [
+    {
+     "title": "Primetime",
+     "venue_title": "Primetime",
+     "subtitle": null,
+     "original_title": "Primetime",
+     "english_title": "Primetime",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/premiere/primetime",
+     "directors": [
+      "Lance Oppenheim"
+     ],
+     "year": 2026,
+     "runtime_min": 109,
+     "country": "USA",
+     "program_films": [],
+     "tmdb_id": 1375441,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "xenix",
+     "series": [
+      "Premiere"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:primetime@2027-02-06T17:00:00",
+       "start": "2027-02-06T17:00+01:00",
+       "time": "17:00",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "4K DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Premiere"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "primetime-2026",
+     "series_slugs": {
+      "Premiere": "premiere-xenix"
+     }
+    },
+    {
+     "title": "花樣年華 (In the Mood for Love)",
+     "venue_title": "In the Mood for Love",
+     "subtitle": "Fa yeung nin wah",
+     "original_title": "花樣年華",
+     "english_title": "In the Mood for Love",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/in-the-mood-for-love",
+     "directors": [
+      "Wong Kar-wai"
+     ],
+     "year": 2000,
+     "runtime_min": 99,
+     "country": "HK/F",
+     "program_films": [],
+     "tmdb_id": 843,
+     "tmdb_kind": "movie",
+     "original_language": "cn",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:in-the-mood-for-love@2027-02-06T20:00:00",
+       "start": "2027-02-06T20:00+01:00",
+       "time": "20:00",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "OV/df",
+        "description": "Original version; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "4K DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "in-the-mood-for-love-2000",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    },
+    {
+     "title": "Bram Stoker's Dracula",
+     "venue_title": "Bram Stoker’s Dracula",
+     "subtitle": null,
+     "original_title": "Bram Stoker's Dracula",
+     "english_title": "Bram Stoker's Dracula",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/bram-stokers-dracula",
+     "directors": [
+      "Francis Ford Coppola"
+     ],
+     "year": 1992,
+     "runtime_min": 128,
+     "country": "USA",
+     "program_films": [],
+     "tmdb_id": 6114,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:bram-stokers-dracula@2027-02-06T22:00:00",
+       "start": "2027-02-06T22:00+01:00",
+       "time": "22:00",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "4K DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "bram-stoker-s-dracula-1992",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    }
+   ]
   }
  ]
 }

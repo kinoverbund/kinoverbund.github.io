@@ -1,0 +1,114 @@
+{
+ "name": "借りぐらしのアリエッティ (Arrietty)",
+ "venues": [
+  {
+   "title": "借りぐらしのアリエッティ (Arrietty)",
+   "venue_title": "The Secret World of Arrietty",
+   "subtitle": null,
+   "original_title": "借りぐらしのアリエッティ",
+   "english_title": "Arrietty",
+   "kind": "film",
+   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/the-secret-world-of-arrietty.html",
+   "directors": [
+    "Hiromasa Yonebayashi"
+   ],
+   "year": 2010,
+   "runtime_min": 94,
+   "country": null,
+   "program_films": [],
+   "tmdb_id": 51739,
+   "tmdb_kind": "movie",
+   "original_language": "ja",
+   "source": "riffraff_houdini",
+   "series": [
+    "The Ones We Love"
+   ],
+   "labels": [
+    "The Ones We Love"
+   ],
+   "english": true,
+   "curated": true,
+   "curated_reasons": [
+    "rep",
+    "special"
+   ],
+   "new": true,
+   "film_slug": "arrietty-2010",
+   "series_slugs": {
+    "The Ones We Love": "the-ones-we-love-neugass-kino"
+   },
+   "venue": "Riffraff",
+   "dates": [
+    {
+     "date": "2027-02-09",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2344457",
+       "start": "2027-02-09T18:50+01:00",
+       "time": "18:50",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/the-secret-world-of-arrietty.html?city=zurich&show=2344457#tickets",
+       "language": {
+        "raw": "ja/de",
+        "description": "Japanese; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "The Ones We Love"
+       ],
+       "label": "The Ones We Love",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      },
+      {
+       "id": "riffraff_houdini:2344459",
+       "start": "2027-02-09T21:00+01:00",
+       "time": "21:00",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/the-secret-world-of-arrietty.html?city=zurich&show=2344459#tickets",
+       "language": {
+        "raw": "ja/en",
+        "description": "Japanese; subtitles: English",
+        "english_audio": false,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "The Ones We Love"
+       ],
+       "label": "The Ones We Love",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

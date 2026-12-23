@@ -1,0 +1,293 @@
+{
+ "date": "2027-02-10",
+ "venues": [
+  {
+   "name": "Riffraff",
+   "operator": "Neugass Kino",
+   "address": null,
+   "listings": [
+    {
+     "title": "Garance (Another Day)",
+     "venue_title": "Garance",
+     "subtitle": null,
+     "original_title": "Garance",
+     "english_title": "Another Day",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/garance.html",
+     "directors": [
+      "Jeanne Herry"
+     ],
+     "year": 2026,
+     "runtime_min": 115,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1507877,
+     "tmdb_kind": "movie",
+     "original_language": "fr",
+     "source": "riffraff_houdini",
+     "series": [
+      "Queer Things"
+     ],
+     "labels": [
+      "Queer Things"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2344443",
+       "start": "2027-02-10T20:30+01:00",
+       "time": "20:30",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/garance.html?city=zurich&show=2344443#tickets",
+       "language": {
+        "raw": "fr/de",
+        "description": "French; subtitles: German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Queer Things"
+       ],
+       "label": "Queer Things",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "series_slugs": {
+      "Queer Things": "queer-things-neugass-kino"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Xenix",
+   "operator": "Xenix",
+   "address": null,
+   "listings": [
+    {
+     "title": "The Rescuers Down Under",
+     "venue_title": "Bernard und Bianca im Känguruland",
+     "subtitle": null,
+     "original_title": "The Rescuers Down Under",
+     "english_title": "The Rescuers Down Under",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kinderkino/bernard-und-bianca-im-kaenguruland",
+     "directors": [
+      "Mike Gabriel",
+      "Hendel Butoy"
+     ],
+     "year": 1990,
+     "runtime_min": 77,
+     "country": "USA",
+     "program_films": [],
+     "tmdb_id": 11135,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "xenix",
+     "series": [
+      "Kinderkino"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:bernard-und-bianca-im-kaenguruland@2027-02-10T14:30:00",
+       "start": "2027-02-10T14:30+01:00",
+       "time": "14:30",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "D",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "digital",
+        "presentation": [],
+        "assumed": false,
+        "raw": "Digital HD, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kinderkino"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "the-rescuers-down-under-1990",
+     "series_slugs": {
+      "Kinderkino": "kinderkino-xenix"
+     }
+    },
+    {
+     "title": "Marie Antoinette",
+     "venue_title": "Marie Antoinette",
+     "subtitle": null,
+     "original_title": "Marie Antoinette",
+     "english_title": "Marie Antoinette",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/marie-antoinette",
+     "directors": [
+      "Sofia Coppola"
+     ],
+     "year": 2006,
+     "runtime_min": 123,
+     "country": "USA/F/J",
+     "program_films": [],
+     "tmdb_id": 1887,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "on film",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:marie-antoinette@2027-02-10T18:00:00",
+       "start": "2027-02-10T18:00+01:00",
+       "time": "18:00",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "E/df",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "35mm",
+        "presentation": [],
+        "assumed": false,
+        "raw": "35 mm, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "marie-antoinette-2006",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    },
+    {
+     "title": "LA BOLA NEGRA",
+     "venue_title": "La bola negra",
+     "subtitle": null,
+     "original_title": "La bola negra",
+     "english_title": "LA BOLA NEGRA",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/la-bola-negra",
+     "directors": [
+      "Javier Ambrossi",
+      "Javier Calvo"
+     ],
+     "year": 2026,
+     "runtime_min": 159,
+     "country": "ES/F",
+     "program_films": [],
+     "tmdb_id": 1422041,
+     "tmdb_kind": "movie",
+     "original_language": "es",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:la-bola-negra@2027-02-10T20:30:00",
+       "start": "2027-02-10T20:30+01:00",
+       "time": "20:30",
+       "auditoriums": [],
+       "ticket_url": null,
+       "language": {
+        "raw": "Sp/df",
+        "description": "Spanish; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "4K DCP, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "la-bola-negra-2026",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    }
+   ]
+  }
+ ]
+}

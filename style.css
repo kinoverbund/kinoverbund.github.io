@@ -552,6 +552,10 @@ button { font: inherit; color: inherit; }
   color: var(--ink-2);
 }
 .time .t-extra abbr { text-decoration: none; }
+.time .t-cut { text-transform: uppercase; }
+/* A format with its own page at the venue (Arthouse's 3D): a link like "All dates". */
+.time .t-extra a { display: inline-block; padding-block: 13px; margin-block: -13px; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--ink-3); text-underline-offset: 0.18em; }
+.time .t-extra a:hover { color: var(--ink); text-decoration-color: var(--red); }
 .time .t-last {
   margin-left: 6px;
   font-size: var(--step--1);

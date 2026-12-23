@@ -345,13 +345,15 @@ const inSeries = (e, label) => e.series.some((s) => [s, seriesName(s)].some((n) 
  * `place`: a venue named at the end of the info line, linked (a series at several venues).
  * `today`: the date that timetable rows mark as "Today".
  * `onFilm`: on the film's own page, which then gets no "All dates" link.
+ * `among`: the film's screenings at every venue, on its own page. Its one info line speaks for
+ * them all, so a format or cut they don't share goes beside each time instead.
  */
 // "Translated" after a text the build had machine-translated (user, 2026-10-24;
 // look: agent, pending user review). Words, not an icon or a tooltip, so it works
 // on touch and for screen readers; hand-kept English is unmarked.
 export const translatedMark = () => el("span", { class: "machine" }, "Translated");
 
-export function renderListing(e, { now = null, dates = null, onSeries = null, place = null, today = null, onFilm = false, filmDateHref = null } = {}) {
+export function renderListing(e, { now = null, dates = null, onSeries = null, place = null, today = null, onFilm = false, among = null, filmDateHref = null } = {}) {
   const times = dates ? dates.flatMap((d) => d.screenings) : e.screenings;
   // The year of the first screening listed, for anniversaries.
   const shownIn = Number((times[0]?.start || "").slice(0, 4)) || new Date().getFullYear();
@@ -374,10 +376,11 @@ export function renderListing(e, { now = null, dates = null, onSeries = null, pl
   const langs = times.map((t) => langText(t.language, e.original_language));
   const formats = times.map((t) => formatTag(t.format));
   const labelsPerTime = times.map((t) => (t.label && !inSeries(e, t.label) ? t.label : null));
+  const cuts = times.map((t) => t.cut || null);
   const notes = times.map((t) => t.note || null);
   // A note left in German says so, for screen readers (audit 2026-10-19).
   const noteLang = (i) => times[i].note_lang || null;
-  const shared = { lang: allSame(langs), format: allSame(formats), label: allSame(labelsPerTime), note: allSame(notes) };
+  const shared = { lang: allSame(langs), format: allSame((among || times).map((t) => formatTag(t.format))), cut: allSame((among || times).map((t) => t.cut || null)), label: allSame(labelsPerTime), note: allSame(notes) };
 
   // A program whose films all share a director, year, format or language shows it once,
   // on the program's line, unless the venue gives the program its own (user, 2026-10-17).
@@ -413,6 +416,7 @@ export function renderListing(e, { now = null, dates = null, onSeries = null, pl
     e.directors.length ? e.directors.join(", ") : lifted.directors,
     e.year ? yearText(e.year, shownIn) : lifted.year ? yearText(lifted.year, shownIn) : null,
     e.runtime_min ? `${e.runtime_min}M` : null,
+    shared.cut ? cuts[0] : null,
     shared.format ? formatNode(times[0].format, formats[0]) : null,
     place ? (venueHref(place) ? el("a", { href: venueHref(place), class: "info-place" }, place) : place) : null,
   ]);
@@ -434,7 +438,11 @@ export function renderListing(e, { now = null, dates = null, onSeries = null, pl
     const extra = [
       // Grouped by version on a day's listing; beside the time only on series pages.
       dates && !shared.lang && langs[i] ? langs[i] : null,
-      !shared.format && formats[i] ? formatNode(t.format, formats[i]) : null,
+      !shared.cut && cuts[i] ? el("span", { class: "t-cut" }, cuts[i]) : null,
+      // A format with a page of its own at the venue (Arthouse's 3D) links to it.
+      !shared.format && formats[i]
+        ? (t.film_url ? el("a", { href: t.film_url }, formatNode(t.format, formats[i])) : formatNode(t.format, formats[i]))
+        : null,
       !shared.label && labelsPerTime[i]
         ? (times[i].label_translated ? el("span", {}, labelsPerTime[i], translatedMark()) : labelsPerTime[i])
         : null,

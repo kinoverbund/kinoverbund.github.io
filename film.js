@@ -88,7 +88,8 @@ async function start() {
   const day = (d) => (d === today ? "today" : fmtShort.format(asDate(d)));
   const span = dates.length === 0 ? null
     : dates.length === 1 ? day(dates[0]) : `${day(dates[0])} to ${day(dates[dates.length - 1])}`;
-  const head = renderListing(lead, { dates: lead.dates, today, onFilm: true });
+  const among = rows.flatMap((v) => v.dates.flatMap((d) => d.screenings));
+  const head = renderListing(lead, { dates: lead.dates, today, onFilm: true, among });
   const info = head.querySelector(":scope > .info");
   fill($("page-facts"),
     info ? el("p", { class: "info" }, [...info.childNodes]) : null,
@@ -106,6 +107,7 @@ async function start() {
       now: v.dates.some((d) => d.date === today) ? now : null,
       today,
       onFilm: true,
+      among,
       filmDateHref: selectedDate ? null : (date) => filmHref(slug, date),
     });
     const part = (cls) => entry.querySelector(`:scope > .${cls}`);

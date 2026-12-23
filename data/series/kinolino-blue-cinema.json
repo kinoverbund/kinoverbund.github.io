@@ -90,6 +90,82 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Das NEINhorn – Der Film! (The Unicorn That Said No)",
+   "venue_title": "Das Neinhorn",
+   "subtitle": null,
+   "original_title": "Das NEINhorn – Der Film!",
+   "english_title": "The Unicorn That Said No",
+   "kind": "film",
+   "film_url": "https://www.bluecinema.ch/de/movies/3297944?cinemas=565d43d4-136b-473b-bed8-68237088c5fb",
+   "directors": [
+    "Marc-Uwe Kling",
+    "Johannes Weiland",
+    "Michael Sieber"
+   ],
+   "year": 2027,
+   "runtime_min": 72,
+   "country": "Deutschland",
+   "program_films": [],
+   "tmdb_id": 1619903,
+   "tmdb_kind": "movie",
+   "original_language": "de",
+   "source": "bluecinema",
+   "series": [
+    "Kinolino"
+   ],
+   "labels": [],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": true,
+   "film_slug": "das-neinhorn-der-film-the-unicorn-that-said-no-2027",
+   "series_slugs": {
+    "Kinolino": "kinolino-blue-cinema"
+   },
+   "venue": "blue Abaton",
+   "dates": [
+    {
+     "date": "2027-01-31",
+     "screenings": [
+      {
+       "id": "bluecinema:3352905",
+       "start": "2027-01-31T14:30+01:00",
+       "time": "14:30",
+       "auditoriums": [
+        "Abaton 4"
+       ],
+       "ticket_url": "https://www.bluecinema.ch/de/screening/3352905/seating",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kinolino"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
   }
  ]
 }
