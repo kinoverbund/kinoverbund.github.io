@@ -8,72 +8,6 @@
    "original_title": "Ojczyzna",
    "english_title": "Fatherland",
    "kind": "film",
-   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/vaterland.html",
-   "directors": [
-    "Pawel Pawlikowski"
-   ],
-   "year": 2026,
-   "runtime_min": 82,
-   "country": null,
-   "program_films": [],
-   "tmdb_id": 1437696,
-   "tmdb_kind": "movie",
-   "original_language": "pl",
-   "source": "riffraff_houdini",
-   "series": [],
-   "labels": [],
-   "english": false,
-   "curated": false,
-   "curated_reasons": [],
-   "new": false,
-   "film_slug": "ojczyzna-fatherland-2026",
-   "series_slugs": {},
-   "venue": "Houdini",
-   "dates": [
-    {
-     "date": "2026-12-16",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2333877",
-       "start": "2026-12-16T11:40+01:00",
-       "time": "11:40",
-       "auditoriums": [
-        "Houdini 5"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/vaterland.html?city=zurich&show=2333877#tickets",
-       "language": {
-        "raw": "de",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Ojczyzna (Fatherland)",
-   "venue_title": "Vaterland",
-   "subtitle": null,
-   "original_title": "Ojczyzna",
-   "english_title": "Fatherland",
-   "kind": "film",
    "film_url": "https://arthouse.ch/movies/vaterland",
    "directors": [
     "Pawel Pawlikowski"
@@ -89,74 +23,10 @@
    "series": [],
    "labels": [],
    "english": false,
-   "curated": false,
-   "curated_reasons": [],
-   "new": false,
-   "film_slug": "ojczyzna-fatherland-2026",
-   "series_slugs": {},
-   "venue": "Arthouse Movie",
-   "dates": [
-    {
-     "date": "2026-12-16",
-     "screenings": [
-      {
-       "id": "arthouse:2334112",
-       "start": "2026-12-16T12:50+01:00",
-       "time": "12:50",
-       "auditoriums": [
-        "Movie 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2334112",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Ojczyzna (Fatherland)",
-   "venue_title": "Vaterland",
-   "subtitle": null,
-   "original_title": "Ojczyzna",
-   "english_title": "Fatherland",
-   "kind": "film",
-   "film_url": "https://arthouse.ch/movies/vaterland",
-   "directors": [
-    "Pawel Pawlikowski"
+   "curated": true,
+   "curated_reasons": [
+    "one venue"
    ],
-   "year": 2026,
-   "runtime_min": 82,
-   "country": "Deutschland",
-   "program_films": [],
-   "tmdb_id": 1437696,
-   "tmdb_kind": "movie",
-   "original_language": "pl",
-   "source": "arthouse",
-   "series": [],
-   "labels": [],
-   "english": false,
-   "curated": false,
-   "curated_reasons": [],
    "new": false,
    "film_slug": "ojczyzna-fatherland-2026",
    "series_slugs": {},
@@ -193,7 +63,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -228,7 +98,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -263,7 +133,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -298,7 +168,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -333,7 +203,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -368,7 +238,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -403,7 +273,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -438,7 +308,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -473,7 +343,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -508,7 +378,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -543,7 +413,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -578,7 +448,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },

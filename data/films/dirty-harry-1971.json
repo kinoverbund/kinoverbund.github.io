@@ -1,0 +1,70 @@
+{
+ "name": "Dirty Harry",
+ "venues": [
+  {
+   "title": "Dirty Harry",
+   "venue_title": "Dirty Harry",
+   "subtitle": null,
+   "original_title": "Dirty Harry",
+   "english_title": "Dirty Harry",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/dirty-harry",
+   "directors": [
+    "Don Siegel"
+   ],
+   "year": 1971,
+   "runtime_min": 102,
+   "country": "USA",
+   "program_films": [],
+   "tmdb_id": 984,
+   "tmdb_kind": "movie",
+   "original_language": "en",
+   "source": "arthouse",
+   "series": [],
+   "labels": [],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "rep"
+   ],
+   "new": true,
+   "series_slugs": {},
+   "venue": "Arthouse Piccadilly",
+   "dates": [
+    {
+     "date": "2027-01-10",
+     "screenings": [
+      {
+       "id": "arthouse:2344831",
+       "start": "2027-01-10T20:00+01:00",
+       "time": "20:00",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2344831",
+       "language": {
+        "raw": "",
+        "description": "Language not stated",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

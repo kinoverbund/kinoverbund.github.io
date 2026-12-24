@@ -26,32 +26,33 @@
    "labels": [
     "LunchKino"
    ],
-   "english": false,
+   "english": true,
    "curated": true,
    "curated_reasons": [
     "special"
    ],
    "new": false,
+   "film_slug": "the-cycle-of-love-2025",
    "series_slugs": {
     "LunchKino": "lunchkino-arthouse"
    },
    "venue": "Arthouse Le Paris",
    "dates": [
     {
-     "date": "2027-01-14",
+     "date": "2027-01-07",
      "screenings": [
       {
-       "id": "arthouse:2340466",
-       "start": "2027-01-14T12:15+01:00",
+       "id": "arthouse:2344670",
+       "start": "2027-01-07T12:15+01:00",
        "time": "12:15",
        "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2340466",
+       "ticket_url": "https://arthouse.ch/tickets/2344670",
        "language": {
-        "raw": "",
-        "description": "Language not stated",
-        "english_audio": false,
+        "raw": "E/d,f",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
         "english_subtitles": false,
-        "english_friendly": false
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -67,7 +68,217 @@
        "label": "LunchKino",
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "screenings": [
+      {
+       "id": "arthouse:2344671",
+       "start": "2027-01-08T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2344671",
+       "language": {
+        "raw": "E/d,f",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "screenings": [
+      {
+       "id": "arthouse:2344672",
+       "start": "2027-01-09T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2344672",
+       "language": {
+        "raw": "E/d,f",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "screenings": [
+      {
+       "id": "arthouse:2344673",
+       "start": "2027-01-10T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2344673",
+       "language": {
+        "raw": "E/d,f",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "screenings": [
+      {
+       "id": "arthouse:2344674",
+       "start": "2027-01-11T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2344674",
+       "language": {
+        "raw": "E/d,f",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "screenings": [
+      {
+       "id": "arthouse:2344675",
+       "start": "2027-01-12T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2344675",
+       "language": {
+        "raw": "E/d,f",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "screenings": [
+      {
+       "id": "arthouse:2340466",
+       "start": "2027-01-14T12:15+01:00",
+       "time": "12:15",
+       "auditoriums": [],
+       "ticket_url": "https://arthouse.ch/tickets/2340466",
+       "language": {
+        "raw": "E/d,f",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "LunchKino"
+       ],
+       "label": "LunchKino",
+       "last": false,
+       "guest": false,
+       "english": true,
        "curated": true
       }
      ]

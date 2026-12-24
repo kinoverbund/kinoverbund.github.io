@@ -31,101 +31,6 @@
    "venue": "blue Capitol",
    "dates": [
     {
-     "date": "2026-12-16",
-     "screenings": [
-      {
-       "id": "bluecinema:3349719",
-       "start": "2026-12-16T15:30+01:00",
-       "time": "15:30",
-       "auditoriums": [
-        "Capitol 4"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3349719/seating",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "bluecinema:3349665",
-       "start": "2026-12-16T18:10+01:00",
-       "time": "18:10",
-       "auditoriums": [
-        "Capitol 2"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3349665/seating",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "bluecinema:3349641",
-       "start": "2026-12-16T21:00+01:00",
-       "time": "21:00",
-       "auditoriums": [
-        "Capitol 4"
-       ],
-       "ticket_url": "https://www.bluecinema.ch/de/screening/3349641/seating",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": "2D"
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-17",
      "screenings": [
       {
@@ -804,167 +709,6 @@
    "original_title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
    "english_title": "Agnes & Amir",
    "kind": "film",
-   "film_url": "https://arthouse.ch/movies/lieblingsmenschen",
-   "directors": [
-    "Helena Hufnagel"
-   ],
-   "year": 2026,
-   "runtime_min": 108,
-   "country": "Deutschland",
-   "program_films": [],
-   "tmdb_id": 1185542,
-   "tmdb_kind": "movie",
-   "original_language": "de",
-   "source": "arthouse",
-   "series": [],
-   "labels": [],
-   "english": false,
-   "curated": false,
-   "curated_reasons": [],
-   "new": false,
-   "film_slug": "lieblingsmenschen-die-auergewohnliche-freundschaft-von-agnes-amir-agnes-amir-2026",
-   "series_slugs": {},
-   "venue": "Arthouse Movie",
-   "dates": [
-    {
-     "date": "2026-12-16",
-     "screenings": [
-      {
-       "id": "arthouse:2334115",
-       "start": "2026-12-16T15:40+01:00",
-       "time": "15:40",
-       "auditoriums": [
-        "Movie 2"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2334115",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arthouse:2334116",
-       "start": "2026-12-16T18:10+01:00",
-       "time": "18:10",
-       "auditoriums": [
-        "Movie 2"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2334116",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "screenings": [
-      {
-       "id": "arthouse:2342997",
-       "start": "2026-12-31T15:50+01:00",
-       "time": "15:50",
-       "auditoriums": [
-        "Movie 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2342997",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arthouse:2342999",
-       "start": "2026-12-31T18:15+01:00",
-       "time": "18:15",
-       "auditoriums": [
-        "Movie 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2342999",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir (Agnes & Amir)",
-   "venue_title": "Lieblingsmenschen",
-   "subtitle": null,
-   "original_title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
-   "english_title": "Agnes & Amir",
-   "kind": "film",
    "film_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/detail?fid=1024844",
    "directors": [
     "Helena Hufnagel"
@@ -987,41 +731,6 @@
    "series_slugs": {},
    "venue": "Arena Sihlcity",
    "dates": [
-    {
-     "date": "2026-12-16",
-     "screenings": [
-      {
-       "id": "arena:26021",
-       "start": "2026-12-16T18:15+01:00",
-       "time": "18:15",
-       "auditoriums": [
-        "Saal 1"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26021&fid=1024844",
-       "language": {
-        "raw": "DE",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-17",
      "screenings": [
@@ -3007,6 +2716,102 @@
         "Piccadilly 1"
        ],
        "ticket_url": "https://arthouse.ch/tickets/2341729",
+       "language": {
+        "raw": "D",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir (Agnes & Amir)",
+   "venue_title": "Lieblingsmenschen",
+   "subtitle": null,
+   "original_title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+   "english_title": "Agnes & Amir",
+   "kind": "film",
+   "film_url": "https://arthouse.ch/movies/lieblingsmenschen",
+   "directors": [
+    "Helena Hufnagel"
+   ],
+   "year": 2026,
+   "runtime_min": 108,
+   "country": "Deutschland",
+   "program_films": [],
+   "tmdb_id": 1185542,
+   "tmdb_kind": "movie",
+   "original_language": "de",
+   "source": "arthouse",
+   "series": [],
+   "labels": [],
+   "english": false,
+   "curated": false,
+   "curated_reasons": [],
+   "new": false,
+   "film_slug": "lieblingsmenschen-die-auergewohnliche-freundschaft-von-agnes-amir-agnes-amir-2026",
+   "series_slugs": {},
+   "venue": "Arthouse Movie",
+   "dates": [
+    {
+     "date": "2026-12-31",
+     "screenings": [
+      {
+       "id": "arthouse:2342997",
+       "start": "2026-12-31T15:50+01:00",
+       "time": "15:50",
+       "auditoriums": [
+        "Movie 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342997",
+       "language": {
+        "raw": "D",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arthouse:2342999",
+       "start": "2026-12-31T18:15+01:00",
+       "time": "18:15",
+       "auditoriums": [
+        "Movie 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2342999",
        "language": {
         "raw": "D",
         "description": "German",

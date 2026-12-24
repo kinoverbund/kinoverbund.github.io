@@ -7,6 +7,142 @@
    "address": null,
    "listings": [
     {
+     "title": "Casablanca",
+     "venue_title": "Casablanca",
+     "subtitle": null,
+     "original_title": "Casablanca",
+     "english_title": "Casablanca",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/casablanca",
+     "directors": [
+      "Michael Curtiz"
+     ],
+     "year": 1942,
+     "runtime_min": 102,
+     "country": "USA",
+     "program_films": [],
+     "tmdb_id": 289,
+     "tmdb_kind": "movie",
+     "original_language": "en",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:299032",
+       "start": "2027-02-26T18:00+01:00",
+       "time": "18:00",
+       "auditoriums": [],
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/299032",
+       "language": {
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": false,
+        "raw": "4K DCP, s/w"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "casablanca-1942",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    },
+    {
+     "title": "英雄本色 (A Better Tomorrow)",
+     "venue_title": "A Better Tomorrow",
+     "subtitle": null,
+     "original_title": "英雄本色",
+     "english_title": "A Better Tomorrow",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/a-better-tomorrow",
+     "directors": [
+      "John Woo"
+     ],
+     "year": 1986,
+     "runtime_min": 95,
+     "country": "HK",
+     "program_films": [],
+     "tmdb_id": 11471,
+     "tmdb_kind": "movie",
+     "original_language": "cn",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:547349",
+       "start": "2027-02-26T20:15+01:00",
+       "time": "20:15",
+       "auditoriums": [],
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/547349",
+       "language": {
+        "raw": "OV•E/e",
+        "description": "Original version, English; subtitles: English",
+        "english_audio": true,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "digital",
+        "presentation": [],
+        "assumed": false,
+        "raw": "Digital HD, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": true,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "a-better-tomorrow-1986",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    },
+    {
      "title": "Strictly Ballroom",
      "venue_title": "Strictly Ballroom",
      "subtitle": null,
@@ -39,11 +175,11 @@
      "new": true,
      "screenings": [
       {
-       "id": "xenix:strictly-ballroom@2027-02-26T22:15:00",
+       "id": "xenix:507103",
        "start": "2027-02-26T22:15+01:00",
        "time": "22:15",
        "auditoriums": [],
-       "ticket_url": null,
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/507103",
        "language": {
         "raw": "Sp•E/d",
         "description": "Spanish, English; subtitles: German",

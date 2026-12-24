@@ -115,11 +115,11 @@
      "new": true,
      "screenings": [
       {
-       "id": "xenix:drive@2027-02-12T18:00:00",
+       "id": "xenix:611285",
        "start": "2027-02-12T18:00+01:00",
        "time": "18:00",
        "auditoriums": [],
-       "ticket_url": null,
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/611285",
        "language": {
         "raw": "E/df",
         "description": "English; subtitles: German, French",
@@ -145,6 +145,7 @@
        "curated": true
       }
      ],
+     "film_slug": "drive-2011",
      "series_slugs": {
       "Kitsch": "kitsch-xenix"
      }
@@ -182,11 +183,11 @@
      "new": true,
      "screenings": [
       {
-       "id": "xenix:purple-rain@2027-02-12T20:15:00",
+       "id": "xenix:598748",
        "start": "2027-02-12T20:15+01:00",
        "time": "20:15",
        "auditoriums": [],
-       "ticket_url": null,
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/598748",
        "language": {
         "raw": "E/d",
         "description": "English; subtitles: German",
@@ -213,6 +214,74 @@
       }
      ],
      "film_slug": "purple-rain-1984",
+     "series_slugs": {
+      "Kitsch": "kitsch-xenix"
+     }
+    },
+    {
+     "title": "英雄本色 (A Better Tomorrow)",
+     "venue_title": "A Better Tomorrow",
+     "subtitle": null,
+     "original_title": "英雄本色",
+     "english_title": "A Better Tomorrow",
+     "kind": "film",
+     "film_url": "https://www.xenix.ch/programm/februar-2027/kitsch/a-better-tomorrow",
+     "directors": [
+      "John Woo"
+     ],
+     "year": 1986,
+     "runtime_min": 95,
+     "country": "HK",
+     "program_films": [],
+     "tmdb_id": 11471,
+     "tmdb_kind": "movie",
+     "original_language": "cn",
+     "source": "xenix",
+     "series": [
+      "Kitsch"
+     ],
+     "labels": [],
+     "english": true,
+     "curated": true,
+     "curated_reasons": [
+      "venue",
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "xenix:855064",
+       "start": "2027-02-12T22:30+01:00",
+       "time": "22:30",
+       "auditoriums": [],
+       "ticket_url": "https://www.advance-ticket.ch/omniticket/xenix/855064",
+       "language": {
+        "raw": "OV•E/e",
+        "description": "Original version, English; subtitles: English",
+        "english_audio": true,
+        "english_subtitles": true,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "digital",
+        "presentation": [],
+        "assumed": false,
+        "raw": "Digital HD, Farbe"
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Kitsch"
+       ],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": true
+      }
+     ],
+     "film_slug": "a-better-tomorrow-1986",
      "series_slugs": {
       "Kitsch": "kitsch-xenix"
      }

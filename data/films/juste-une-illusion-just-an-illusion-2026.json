@@ -20,85 +20,13 @@
    "tmdb_kind": "movie",
    "original_language": "fr",
    "source": "arthouse",
-   "series": [
-    "LunchKino"
-   ],
-   "labels": [
-    "LunchKino"
-   ],
-   "english": false,
-   "curated": true,
-   "curated_reasons": [
-    "special"
-   ],
-   "new": false,
-   "film_slug": "juste-une-illusion-just-an-illusion-2026",
-   "series_slugs": {
-    "LunchKino": "lunchkino-arthouse"
-   },
-   "venue": "Arthouse Le Paris",
-   "dates": [
-    {
-     "date": "2026-12-16",
-     "screenings": [
-      {
-       "id": "arthouse:2323549",
-       "start": "2026-12-16T12:15+01:00",
-       "time": "12:15",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2323549",
-       "language": {
-        "raw": "F/d",
-        "description": "French; subtitles: German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "LunchKino"
-       ],
-       "label": "LunchKino",
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": true
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Juste une illusion (Just an Illusion)",
-   "venue_title": "Juste une illusion",
-   "subtitle": null,
-   "original_title": "Juste une illusion",
-   "english_title": "Just an Illusion",
-   "kind": "film",
-   "film_url": "https://arthouse.ch/movies/juste-une-illusion",
-   "directors": [
-    "Olivier Nakache, Eric Toledano"
-   ],
-   "year": 2026,
-   "runtime_min": 119,
-   "country": "Frankreich",
-   "program_films": [],
-   "tmdb_id": 1404684,
-   "tmdb_kind": "movie",
-   "original_language": "fr",
-   "source": "arthouse",
    "series": [],
    "labels": [],
    "english": false,
-   "curated": false,
-   "curated_reasons": [],
+   "curated": true,
+   "curated_reasons": [
+    "one venue"
+   ],
    "new": false,
    "film_slug": "juste-une-illusion-just-an-illusion-2026",
    "series_slugs": {},
@@ -135,7 +63,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       },
       {
        "id": "arthouse:2338058",
@@ -165,7 +93,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -200,7 +128,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       },
       {
        "id": "arthouse:2338316",
@@ -230,7 +158,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -265,7 +193,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       },
       {
        "id": "arthouse:2338325",
@@ -295,7 +223,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -330,7 +258,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       },
       {
        "id": "arthouse:2338334",
@@ -360,7 +288,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -395,7 +323,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       },
       {
        "id": "arthouse:2338343",
@@ -425,7 +353,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -460,7 +388,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       },
       {
        "id": "arthouse:2338498",
@@ -490,7 +418,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -525,7 +453,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       },
       {
        "id": "arthouse:2338361",
@@ -555,7 +483,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -590,7 +518,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -625,7 +553,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -660,7 +588,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -695,7 +623,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -730,7 +658,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -765,7 +693,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ]
     },

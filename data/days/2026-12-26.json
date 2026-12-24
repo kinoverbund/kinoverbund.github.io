@@ -245,6 +245,36 @@
        "curated": false
       },
       {
+       "id": "arena:27039",
+       "start": "2026-12-26T13:20+01:00",
+       "time": "13:20",
+       "auditoriums": [
+        "Saal 12"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27039&fid=1023625",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
        "id": "arena:26677",
        "start": "2026-12-26T13:50+01:00",
        "time": "13:50",
@@ -344,6 +374,36 @@
         "Saal 17"
        ],
        "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26589&fid=1023868",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arena:27037",
+       "start": "2026-12-26T13:15+01:00",
+       "time": "13:15",
+       "auditoriums": [
+        "Saal 14"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27037&fid=1023868",
        "language": {
         "raw": "DE",
         "description": "German",
@@ -672,18 +732,18 @@
       },
       {
        "id": "arena:26726",
-       "start": "2026-12-26T14:15+01:00",
-       "time": "14:15",
+       "start": "2026-12-26T14:10+01:00",
+       "time": "14:10",
        "auditoriums": [
         "Saal 8"
        ],
        "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26726&fid=1021550",
        "language": {
-        "raw": "EN/de,fr",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
         "english_subtitles": false,
-        "english_friendly": true
+        "english_friendly": false
        },
        "format": {
         "format": "dcp",
@@ -697,7 +757,7 @@
        "label": null,
        "last": false,
        "guest": false,
-       "english": true,
+       "english": false,
        "curated": false
       },
       {
@@ -974,10 +1034,10 @@
       },
       {
        "id": "arena:26656",
-       "start": "2026-12-26T13:40+01:00",
-       "time": "13:40",
+       "start": "2026-12-26T14:00+01:00",
+       "time": "14:00",
        "auditoriums": [
-        "Saal 12"
+        "Saal 4"
        ],
        "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26656&fid=1022370",
        "language": {
@@ -991,7 +1051,7 @@
         "format": "dcp",
         "presentation": [],
         "assumed": true,
-        "raw": null
+        "raw": "Mega"
        },
        "note": null,
        "note_lang": null,
@@ -1488,13 +1548,13 @@
        "curated": false
       },
       {
-       "id": "arena:26761",
+       "id": "arena:27038",
        "start": "2026-12-26T15:45+01:00",
        "time": "15:45",
        "auditoriums": [
         "Saal 14"
        ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=26761&fid=1021871",
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27038&fid=1021871",
        "language": {
         "raw": "EN/de,fr",
         "description": "English; subtitles: German, French",
@@ -3120,8 +3180,10 @@
      "series": [],
      "labels": [],
      "english": false,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -3152,7 +3214,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ],
      "film_slug": "juste-une-illusion-just-an-illusion-2026",
@@ -3285,96 +3347,6 @@
    "operator": "Arthouse",
    "address": null,
    "listings": [
-    {
-     "title": "Frau Winkler verlässt das Haus (How Can I Help)",
-     "venue_title": "Frau Winkler verlässt das Haus",
-     "subtitle": null,
-     "original_title": "Frau Winkler verlässt das Haus",
-     "english_title": "How Can I Help",
-     "kind": "film",
-     "film_url": "https://arthouse.ch/movies/frau-winkler-verlasst-das-haus",
-     "directors": [
-      "Doris Dörrie"
-     ],
-     "year": 2026,
-     "runtime_min": 108,
-     "country": "Deutschland",
-     "program_films": [],
-     "tmdb_id": 1176971,
-     "tmdb_kind": "movie",
-     "original_language": "de",
-     "source": "arthouse",
-     "series": [],
-     "labels": [],
-     "english": false,
-     "curated": false,
-     "curated_reasons": [],
-     "new": true,
-     "screenings": [
-      {
-       "id": "arthouse:2341691",
-       "start": "2026-12-26T11:00+01:00",
-       "time": "11:00",
-       "auditoriums": [
-        "Piccadilly 1"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2341691",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      },
-      {
-       "id": "arthouse:2341693",
-       "start": "2026-12-26T18:15+01:00",
-       "time": "18:15",
-       "auditoriums": [
-        "Piccadilly 2"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2341693",
-       "language": {
-        "raw": "D",
-        "description": "German",
-        "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": false,
-       "curated": false
-      }
-     ],
-     "film_slug": "frau-winkler-verlasst-das-haus-how-can-i-help-2026",
-     "series_slugs": {}
-    },
     {
      "title": "Heimsuchung - Eine Jahrhundertgeschichte (Visitation)",
      "venue_title": "Heimsuchung - Eine Jahrhundertgeschichte",
@@ -3519,8 +3491,10 @@
      "series": [],
      "labels": [],
      "english": false,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -3551,7 +3525,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ],
      "film_slug": "ojczyzna-fatherland-2026",
@@ -11152,6 +11126,7 @@
      "curated_reasons": [
       "venue",
       "on film",
+      "one venue",
       "special"
      ],
      "new": false,
