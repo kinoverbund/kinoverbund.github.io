@@ -2,6 +2,84 @@
  "date": "2027-02-21",
  "venues": [
   {
+   "name": "Houdini",
+   "operator": "Neugass Kino",
+   "address": null,
+   "listings": [
+    {
+     "title": "ハウルの動く城 (Howl's Moving Castle)",
+     "venue_title": "Das wandelnde Schloss",
+     "subtitle": null,
+     "original_title": "ハウルの動く城",
+     "english_title": "Howl's Moving Castle",
+     "kind": "film",
+     "film_url": "https://www.riffraff-houdini.ch/de-ch/film/das-wandelnde-schloss.html",
+     "directors": [
+      "Hayao Miyazaki"
+     ],
+     "year": 2004,
+     "runtime_min": 119,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 4935,
+     "tmdb_kind": "movie",
+     "original_language": "ja",
+     "source": "riffraff_houdini",
+     "series": [
+      "The Ones We Love"
+     ],
+     "labels": [
+      "The Ones We Love"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "rep",
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2344894",
+       "start": "2027-02-21T13:30+01:00",
+       "time": "13:30",
+       "auditoriums": [
+        "Houdini 5"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/das-wandelnde-schloss.html?city=zurich&show=2344894#tickets",
+       "language": {
+        "raw": "de",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "The Ones We Love"
+       ],
+       "label": "The Ones We Love",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "film_slug": "howl-s-moving-castle-2004",
+     "series_slugs": {
+      "The Ones We Love": "the-ones-we-love-neugass-kino"
+     }
+    }
+   ]
+  },
+  {
    "name": "Xenix",
    "operator": "Xenix",
    "address": null,

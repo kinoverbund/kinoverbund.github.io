@@ -20,15 +20,22 @@
    "tmdb_kind": "movie",
    "original_language": "en",
    "source": "arthouse",
-   "series": [],
-   "labels": [],
+   "series": [
+    "Clint Eastwood"
+   ],
+   "labels": [
+    "Clint Eastwood"
+   ],
    "english": false,
    "curated": true,
    "curated_reasons": [
-    "rep"
+    "rep",
+    "special"
    ],
    "new": true,
-   "series_slugs": {},
+   "series_slugs": {
+    "Clint Eastwood": "clint-eastwood-arthouse"
+   },
    "venue": "Arthouse Piccadilly",
    "dates": [
     {
@@ -55,8 +62,10 @@
        },
        "note": null,
        "note_lang": null,
-       "series": [],
-       "label": null,
+       "series": [
+        "Clint Eastwood"
+       ],
+       "label": "Clint Eastwood",
        "last": false,
        "guest": false,
        "english": false,

@@ -229,6 +229,77 @@
    ]
   },
   {
+   "name": "KINOKONI Zürich",
+   "operator": "KINOKONI",
+   "address": null,
+   "listings": [
+    {
+     "title": "König Armon – Zwischen den Kämpfen",
+     "venue_title": "KÖNIG ARMON - Zwischen den Kämpfen",
+     "subtitle": null,
+     "original_title": "König Armon – Zwischen den Kämpfen",
+     "english_title": "König Armon – Zwischen den Kämpfen",
+     "kind": "film",
+     "film_url": "https://zurich.kinokoni.ch/programmuebersicht/movie/koenig-armon-zwischen-den-kaempfen-mit-qa",
+     "directors": [
+      "Rahel von Gunten",
+      "Thomas Rickenmann"
+     ],
+     "year": 2027,
+     "runtime_min": 90,
+     "country": null,
+     "program_films": [],
+     "tmdb_id": 1809427,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "kinokoni",
+     "series": [],
+     "labels": [
+      "Special Event"
+     ],
+     "english": false,
+     "curated": true,
+     "curated_reasons": [
+      "special"
+     ],
+     "new": true,
+     "screenings": [
+      {
+       "id": "kinokoni:50-11026",
+       "start": "2027-01-27T20:00+01:00",
+       "time": "20:00",
+       "auditoriums": [
+        "Saal6"
+       ],
+       "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-11026/seats",
+       "language": {
+        "raw": "Deutsch",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": "2D"
+       },
+       "note": "With Q&A",
+       "note_lang": null,
+       "series": [],
+       "label": "Special Event",
+       "last": false,
+       "guest": true,
+       "english": false,
+       "curated": true
+      }
+     ],
+     "series_slugs": {}
+    }
+   ]
+  },
+  {
    "name": "Xenix",
    "operator": "Xenix",
    "address": null,

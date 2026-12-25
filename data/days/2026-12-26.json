@@ -2356,7 +2356,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arena:26865",
@@ -2416,7 +2416,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arena:26908",
@@ -2972,7 +2972,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arthouse:2341846",
@@ -3244,7 +3244,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arthouse:2341848",
@@ -3347,6 +3347,96 @@
    "operator": "Arthouse",
    "address": null,
    "listings": [
+    {
+     "title": "Frau Winkler verlässt das Haus (How Can I Help)",
+     "venue_title": "Frau Winkler verlässt das Haus",
+     "subtitle": null,
+     "original_title": "Frau Winkler verlässt das Haus",
+     "english_title": "How Can I Help",
+     "kind": "film",
+     "film_url": "https://arthouse.ch/movies/frau-winkler-verlasst-das-haus",
+     "directors": [
+      "Doris Dörrie"
+     ],
+     "year": 2026,
+     "runtime_min": 108,
+     "country": "Deutschland",
+     "program_films": [],
+     "tmdb_id": 1176971,
+     "tmdb_kind": "movie",
+     "original_language": "de",
+     "source": "arthouse",
+     "series": [],
+     "labels": [],
+     "english": false,
+     "curated": false,
+     "curated_reasons": [],
+     "new": false,
+     "screenings": [
+      {
+       "id": "arthouse:2341691",
+       "start": "2026-12-26T11:00+01:00",
+       "time": "11:00",
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2341691",
+       "language": {
+        "raw": "D",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
+       "id": "arthouse:2341693",
+       "start": "2026-12-26T18:15+01:00",
+       "time": "18:15",
+       "auditoriums": [
+        "Piccadilly 2"
+       ],
+       "ticket_url": "https://arthouse.ch/tickets/2341693",
+       "language": {
+        "raw": "D",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      }
+     ],
+     "film_slug": "frau-winkler-verlasst-das-haus-how-can-i-help-2026",
+     "series_slugs": {}
+    },
     {
      "title": "Heimsuchung - Eine Jahrhundertgeschichte (Visitation)",
      "venue_title": "Heimsuchung - Eine Jahrhundertgeschichte",
@@ -3555,7 +3645,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arthouse:2341692",
@@ -5523,7 +5613,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3353198",
@@ -6523,7 +6613,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3354819",
@@ -6583,7 +6673,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3354961",
@@ -7005,7 +7095,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3354861",
@@ -8754,7 +8844,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "riffraff_houdini:2340971",
@@ -9337,7 +9427,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "kinokoni:50-10899",
