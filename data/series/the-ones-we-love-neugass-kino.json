@@ -55,43 +55,6 @@
    "venue": "Riffraff",
    "dates": [
     {
-     "date": "2026-12-18",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2310444",
-       "start": "2026-12-18T23:00+01:00",
-       "time": "23:00",
-       "auditoriums": [
-        "Riffraff 2"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/the-evil-dead.html?city=zurich&show=2310444#tickets",
-       "language": {
-        "raw": "en/de",
-        "description": "English; subtitles: German",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "The Ones We Love"
-       ],
-       "label": "The Ones We Love",
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": true
-      }
-     ]
-    },
-    {
      "date": "2026-12-19",
      "screenings": [
       {
@@ -121,7 +84,7 @@
         "The Ones We Love"
        ],
        "label": "The Ones We Love",
-       "last": true,
+       "last": false,
        "guest": false,
        "english": true,
        "curated": true
@@ -427,7 +390,6 @@
     "special"
    ],
    "new": false,
-   "film_slug": "home-alone-1990",
    "series_slugs": {
     "The Ones We Love": "the-ones-we-love-neugass-kino"
    },
@@ -1360,7 +1322,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "film_slug": "arrietty-2010",
    "series_slugs": {
     "The Ones We Love": "the-ones-we-love-neugass-kino"
