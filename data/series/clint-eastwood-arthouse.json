@@ -31,13 +31,13 @@
    "labels": [
     "Clint Eastwood"
    ],
-   "english": false,
+   "english": true,
    "curated": true,
    "curated_reasons": [
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "series_slugs": {
     "Clint Eastwood": "clint-eastwood-arthouse"
    },
@@ -50,14 +50,16 @@
        "id": "arthouse:2344831",
        "start": "2027-01-10T20:00+01:00",
        "time": "20:00",
-       "auditoriums": [],
+       "auditoriums": [
+        "Piccadilly 1"
+       ],
        "ticket_url": "https://arthouse.ch/tickets/2344831",
        "language": {
-        "raw": "",
-        "description": "Language not stated",
-        "english_audio": false,
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
         "english_subtitles": false,
-        "english_friendly": false
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -73,7 +75,7 @@
        "label": "Clint Eastwood",
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": true
       }
      ]
@@ -111,7 +113,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "series_slugs": {
     "Clint Eastwood": "clint-eastwood-arthouse"
    },
@@ -185,7 +187,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "series_slugs": {
     "Clint Eastwood": "clint-eastwood-arthouse"
    },
@@ -259,7 +261,7 @@
     "rep",
     "special"
    ],
-   "new": true,
+   "new": false,
    "series_slugs": {
     "Clint Eastwood": "clint-eastwood-arthouse"
    },
