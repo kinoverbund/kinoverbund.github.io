@@ -8,77 +8,11 @@
    "original_title": "Frank & Louis",
    "english_title": "Frank & Louis",
    "kind": "film",
-   "film_url": "https://arthouse.ch/movies/frank-louis",
-   "directors": [
-    "Petra Volpe"
-   ],
-   "year": 2026,
-   "runtime_min": 96,
-   "country": "Schweiz",
-   "program_films": [],
-   "tmdb_id": 1596287,
-   "tmdb_kind": "movie",
-   "original_language": "en",
-   "source": "arthouse",
-   "series": [],
-   "labels": [],
-   "english": true,
-   "curated": false,
-   "curated_reasons": [],
-   "new": false,
-   "film_slug": "frank-louis-2026",
-   "series_slugs": {},
-   "venue": "Arthouse Movie",
-   "dates": [
-    {
-     "date": "2026-12-20",
-     "screenings": [
-      {
-       "id": "arthouse:2338341",
-       "start": "2026-12-20T11:00+01:00",
-       "time": "11:00",
-       "auditoriums": [
-        "Movie 2"
-       ],
-       "ticket_url": "https://arthouse.ch/tickets/2338341",
-       "language": {
-        "raw": "E/d,f",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Frank & Louis",
-   "venue_title": "Frank & Louis",
-   "subtitle": null,
-   "original_title": "Frank & Louis",
-   "english_title": "Frank & Louis",
-   "kind": "film",
    "film_url": "https://www.riffraff-houdini.ch/de-ch/film/frank-louis.html",
    "directors": [
     "Petra Volpe"
    ],
-   "year": 2026,
+   "year": 2025,
    "runtime_min": 96,
    "country": null,
    "program_films": [],
@@ -89,48 +23,15 @@
    "series": [],
    "labels": [],
    "english": true,
-   "curated": false,
-   "curated_reasons": [],
+   "curated": true,
+   "curated_reasons": [
+    "one venue"
+   ],
    "new": false,
-   "film_slug": "frank-louis-2026",
+   "film_slug": "frank-louis-2025",
    "series_slugs": {},
    "venue": "Houdini",
    "dates": [
-    {
-     "date": "2026-12-20",
-     "screenings": [
-      {
-       "id": "riffraff_houdini:2336437",
-       "start": "2026-12-20T13:20+01:00",
-       "time": "13:20",
-       "auditoriums": [
-        "Houdini 3"
-       ],
-       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/frank-louis.html?city=zurich&show=2336437#tickets",
-       "language": {
-        "raw": "en/de,fr",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": false
-      }
-     ]
-    },
     {
      "date": "2026-12-21",
      "screenings": [
@@ -162,7 +63,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -197,7 +98,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -232,7 +133,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -267,7 +168,7 @@
        "last": false,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     },
@@ -302,7 +203,7 @@
        "last": true,
        "guest": false,
        "english": true,
-       "curated": false
+       "curated": true
       }
      ]
     }
