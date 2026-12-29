@@ -1,0 +1,80 @@
+{
+ "name": "Kvinde ukendt (Woman Unknown)",
+ "venues": [
+  {
+   "title": "Kvinde ukendt (Woman Unknown)",
+   "venue_title": "Woman Unknown",
+   "subtitle": null,
+   "original_title": "Kvinde ukendt",
+   "english_title": "Woman Unknown",
+   "kind": "film",
+   "film_url": "https://www.riffraff-houdini.ch/de-ch/film/woman-unknown.html",
+   "directors": [
+    "May el-Toukhy"
+   ],
+   "year": 2026,
+   "runtime_min": 128,
+   "country": null,
+   "program_films": [],
+   "tmdb_id": 1511780,
+   "tmdb_kind": "movie",
+   "original_language": "da",
+   "source": "riffraff_houdini",
+   "series": [
+    "Sneaky Sunday"
+   ],
+   "labels": [
+    "Sneaky Sunday"
+   ],
+   "english": false,
+   "curated": true,
+   "curated_reasons": [
+    "special"
+   ],
+   "new": true,
+   "series_slugs": {
+    "Sneaky Sunday": "sneaky-sunday-neugass-kino"
+   },
+   "venue": "Riffraff",
+   "dates": [
+    {
+     "date": "2027-01-31",
+     "screenings": [
+      {
+       "id": "riffraff_houdini:2347543",
+       "start": "2027-01-31T21:00+01:00",
+       "time": "21:00",
+       "auditoriums": [
+        "Riffraff 1"
+       ],
+       "ticket_url": "https://www.riffraff-houdini.ch/de-ch/film/woman-unknown.html?city=zurich&show=2347543#tickets",
+       "language": {
+        "raw": "da/de,fr",
+        "description": "Danish; subtitles: German, French",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [
+        "Sneaky Sunday"
+       ],
+       "label": "Sneaky Sunday",
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

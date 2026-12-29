@@ -7110,7 +7110,7 @@
        "note_lang": null,
        "series": [],
        "label": null,
-       "last": false,
+       "last": true,
        "guest": false,
        "english": false,
        "curated": true
@@ -7548,7 +7548,7 @@
         "The Ones We Love"
        ],
        "label": "The Ones We Love",
-       "last": false,
+       "last": true,
        "guest": false,
        "english": false,
        "curated": true
@@ -8490,7 +8490,7 @@
      "source": "kinokoni",
      "series": [],
      "labels": [],
-     "english": true,
+     "english": false,
      "curated": true,
      "curated_reasons": [
       "one venue"
@@ -8506,11 +8506,11 @@
        ],
        "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-11017/seats",
        "language": {
-        "raw": "English/Englisch",
-        "description": "English",
-        "english_audio": true,
+        "raw": "Deutsch",
+        "description": "German",
+        "english_audio": false,
         "english_subtitles": false,
-        "english_friendly": true
+        "english_friendly": false
        },
        "format": {
         "format": "dcp",
@@ -8522,13 +8522,12 @@
        "note_lang": null,
        "series": [],
        "label": null,
-       "last": false,
+       "last": true,
        "guest": false,
-       "english": true,
+       "english": false,
        "curated": true
       }
      ],
-     "film_slug": "das-unendliche-jetzt-2026",
      "series_slugs": {}
     },
     {
@@ -9805,6 +9804,7 @@
        "curated": true
       }
      ],
+     "film_slug": "king-2026",
      "series_slugs": {}
     }
    ]

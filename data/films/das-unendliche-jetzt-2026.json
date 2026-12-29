@@ -28,7 +28,6 @@
     "one venue"
    ],
    "new": false,
-   "film_slug": "das-unendliche-jetzt-2026",
    "series_slugs": {},
    "venue": "KINOKONI Zürich",
    "dates": [
@@ -114,11 +113,11 @@
        ],
        "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-11017/seats",
        "language": {
-        "raw": "English/Englisch",
-        "description": "English",
-        "english_audio": true,
+        "raw": "Deutsch",
+        "description": "German",
+        "english_audio": false,
         "english_subtitles": false,
-        "english_friendly": true
+        "english_friendly": false
        },
        "format": {
         "format": "dcp",
@@ -130,9 +129,9 @@
        "note_lang": null,
        "series": [],
        "label": null,
-       "last": false,
+       "last": true,
        "guest": false,
-       "english": true,
+       "english": false,
        "curated": true
       }
      ]
