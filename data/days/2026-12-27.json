@@ -2880,8 +2880,10 @@
      "series": [],
      "labels": [],
      "english": false,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -2912,7 +2914,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ],
      "film_slug": "histoires-paralleles-parallel-tales-2026",
@@ -8241,6 +8243,7 @@
      "english": false,
      "curated": true,
      "curated_reasons": [
+      "one venue",
       "rep",
       "special"
      ],

@@ -3152,8 +3152,10 @@
      "series": [],
      "labels": [],
      "english": false,
-     "curated": false,
-     "curated_reasons": [],
+     "curated": true,
+     "curated_reasons": [
+      "one venue"
+     ],
      "new": false,
      "screenings": [
       {
@@ -3184,7 +3186,7 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
+       "curated": true
       }
      ],
      "film_slug": "histoires-paralleles-parallel-tales-2026",
@@ -9817,7 +9819,7 @@
      "source": "kinokoni",
      "series": [],
      "labels": [],
-     "english": false,
+     "english": true,
      "curated": false,
      "curated_reasons": [],
      "new": true,
@@ -9831,11 +9833,11 @@
        ],
        "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-11207/seats",
        "language": {
-        "raw": "Deutsch",
-        "description": "German",
+        "raw": "Deutsch; Englisch Untertitel",
+        "description": "German; subtitles: English",
         "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
+        "english_subtitles": true,
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -9849,7 +9851,7 @@
        "label": null,
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": false
       },
       {
@@ -9861,11 +9863,11 @@
        ],
        "ticket_url": "https://cinema.kinokoni.ch/order/showtimes/50-11205/seats",
        "language": {
-        "raw": "Deutsch",
-        "description": "German",
+        "raw": "Deutsch; Englisch Untertitel",
+        "description": "German; subtitles: English",
         "english_audio": false,
-        "english_subtitles": false,
-        "english_friendly": false
+        "english_subtitles": true,
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -9879,7 +9881,7 @@
        "label": null,
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": false
       }
      ],
