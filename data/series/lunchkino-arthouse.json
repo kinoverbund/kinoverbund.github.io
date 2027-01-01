@@ -44,41 +44,6 @@
    "venue": "Arthouse Le Paris",
    "dates": [
     {
-     "date": "2026-12-24",
-     "screenings": [
-      {
-       "id": "arthouse:2336306",
-       "start": "2026-12-24T12:15+01:00",
-       "time": "12:15",
-       "auditoriums": [],
-       "ticket_url": "https://arthouse.ch/tickets/2336306",
-       "language": {
-        "raw": "D/e",
-        "description": "German; subtitles: English",
-        "english_audio": false,
-        "english_subtitles": true,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [
-        "LunchKino"
-       ],
-       "label": "LunchKino",
-       "last": false,
-       "guest": false,
-       "english": true,
-       "curated": true
-      }
-     ]
-    },
-    {
      "date": "2026-12-25",
      "screenings": [
       {
@@ -995,7 +960,7 @@
    "labels": [
     "LunchKino"
    ],
-   "english": false,
+   "english": true,
    "curated": true,
    "curated_reasons": [
     "special"
@@ -1017,11 +982,11 @@
        "auditoriums": [],
        "ticket_url": "https://arthouse.ch/tickets/2344695",
        "language": {
-        "raw": "",
-        "description": "Language not stated",
-        "english_audio": false,
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
         "english_subtitles": false,
-        "english_friendly": false
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -1037,7 +1002,7 @@
        "label": "LunchKino",
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": true
       }
      ]
@@ -1052,11 +1017,11 @@
        "auditoriums": [],
        "ticket_url": "https://arthouse.ch/tickets/2344697",
        "language": {
-        "raw": "",
-        "description": "Language not stated",
-        "english_audio": false,
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
         "english_subtitles": false,
-        "english_friendly": false
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -1072,7 +1037,7 @@
        "label": "LunchKino",
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": true
       }
      ]
@@ -1087,11 +1052,11 @@
        "auditoriums": [],
        "ticket_url": "https://arthouse.ch/tickets/2344698",
        "language": {
-        "raw": "",
-        "description": "Language not stated",
-        "english_audio": false,
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
         "english_subtitles": false,
-        "english_friendly": false
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -1107,7 +1072,7 @@
        "label": "LunchKino",
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": true
       }
      ]
@@ -1122,11 +1087,11 @@
        "auditoriums": [],
        "ticket_url": "https://arthouse.ch/tickets/2344699",
        "language": {
-        "raw": "",
-        "description": "Language not stated",
-        "english_audio": false,
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
         "english_subtitles": false,
-        "english_friendly": false
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -1142,7 +1107,7 @@
        "label": "LunchKino",
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": true
       }
      ]
@@ -1157,11 +1122,11 @@
        "auditoriums": [],
        "ticket_url": "https://arthouse.ch/tickets/2344700",
        "language": {
-        "raw": "",
-        "description": "Language not stated",
-        "english_audio": false,
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
         "english_subtitles": false,
-        "english_friendly": false
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -1177,7 +1142,7 @@
        "label": "LunchKino",
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": true
       }
      ]
@@ -1192,11 +1157,11 @@
        "auditoriums": [],
        "ticket_url": "https://arthouse.ch/tickets/2344701",
        "language": {
-        "raw": "",
-        "description": "Language not stated",
-        "english_audio": false,
+        "raw": "E/d",
+        "description": "English; subtitles: German",
+        "english_audio": true,
         "english_subtitles": false,
-        "english_friendly": false
+        "english_friendly": true
        },
        "format": {
         "format": "dcp",
@@ -1212,7 +1177,7 @@
        "label": "LunchKino",
        "last": false,
        "guest": false,
-       "english": false,
+       "english": true,
        "curated": true
       }
      ]

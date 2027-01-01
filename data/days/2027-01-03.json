@@ -18,7 +18,7 @@
       "Jake Kasdan"
      ],
      "year": 2026,
-     "runtime_min": 126,
+     "runtime_min": 121,
      "country": null,
      "program_films": [],
      "tmdb_id": 1260649,
@@ -37,7 +37,7 @@
        "start": "2027-01-03T10:45+01:00",
        "time": "10:45",
        "auditoriums": [
-        "Saal 3"
+        "Saal 12"
        ],
        "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27048&fid=1021550",
        "language": {
@@ -125,6 +125,36 @@
        "curated": false
       },
       {
+       "id": "arena:27187",
+       "start": "2027-01-03T14:20+01:00",
+       "time": "14:20",
+       "auditoriums": [
+        "Saal 12"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27187&fid=1021550",
+       "language": {
+        "raw": "EN/de,fr",
+        "description": "English; subtitles: German, French",
+        "english_audio": true,
+        "english_subtitles": false,
+        "english_friendly": true
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": true,
+       "curated": false
+      },
+      {
        "id": "arena:27180",
        "start": "2027-01-03T14:25+01:00",
        "time": "14:25",
@@ -152,36 +182,6 @@
        "last": false,
        "guest": false,
        "english": false,
-       "curated": false
-      },
-      {
-       "id": "arena:27187",
-       "start": "2027-01-03T14:30+01:00",
-       "time": "14:30",
-       "auditoriums": [
-        "Saal 3"
-       ],
-       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27187&fid=1021550",
-       "language": {
-        "raw": "EN/de,fr",
-        "description": "English; subtitles: German, French",
-        "english_audio": true,
-        "english_subtitles": false,
-        "english_friendly": true
-       },
-       "format": {
-        "format": "dcp",
-        "presentation": [],
-        "assumed": true,
-        "raw": null
-       },
-       "note": null,
-       "note_lang": null,
-       "series": [],
-       "label": null,
-       "last": false,
-       "guest": false,
-       "english": true,
        "curated": false
       },
       {
@@ -824,7 +824,7 @@
        "start": "2027-01-03T13:30+01:00",
        "time": "13:30",
        "auditoriums": [
-        "Saal 12"
+        "Saal 3"
        ],
        "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27103&fid=1024439",
        "language": {
@@ -854,7 +854,7 @@
        "start": "2027-01-03T15:30+01:00",
        "time": "15:30",
        "auditoriums": [
-        "Saal 12"
+        "Saal 3"
        ],
        "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27215&fid=1024439",
        "language": {
@@ -2567,7 +2567,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "arena:27362",
@@ -6167,7 +6167,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3355376",
@@ -6557,7 +6557,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3355438",
@@ -7254,7 +7254,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "bluecinema:3357310",
@@ -8699,7 +8699,7 @@
      "curated_reasons": [
       "one venue"
      ],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "riffraff_houdini:2345914",
@@ -8881,7 +8881,7 @@
      "curated_reasons": [
       "one venue"
      ],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "riffraff_houdini:2345916",
@@ -9001,7 +9001,7 @@
      "english": false,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "riffraff_houdini:2345911",
@@ -9822,7 +9822,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "kinokoni:50-11207",
@@ -10303,7 +10303,7 @@
      "english": true,
      "curated": false,
      "curated_reasons": [],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "kinokoni:50-11157",
@@ -11079,7 +11079,7 @@
       "one venue",
       "special"
      ],
-     "new": true,
+     "new": false,
      "screenings": [
       {
        "id": "riffraff_houdini:2332326",
