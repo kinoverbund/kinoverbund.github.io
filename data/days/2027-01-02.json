@@ -850,6 +850,36 @@
        "curated": false
       },
       {
+       "id": "arena:27517",
+       "start": "2027-01-02T15:20+01:00",
+       "time": "15:20",
+       "auditoriums": [
+        "Saal 15"
+       ],
+       "ticket_url": "https://www.arena.ch/de/sihlcity/programm/tickets-kaufen/tickets?oid=27517&fid=1024439",
+       "language": {
+        "raw": "DE",
+        "description": "German",
+        "english_audio": false,
+        "english_subtitles": false,
+        "english_friendly": false
+       },
+       "format": {
+        "format": "dcp",
+        "presentation": [],
+        "assumed": true,
+        "raw": null
+       },
+       "note": null,
+       "note_lang": null,
+       "series": [],
+       "label": null,
+       "last": false,
+       "guest": false,
+       "english": false,
+       "curated": false
+      },
+      {
        "id": "arena:27214",
        "start": "2027-01-02T15:30+01:00",
        "time": "15:30",
@@ -3652,7 +3682,6 @@
        "curated": true
       }
      ],
-     "film_slug": "ojczyzna-fatherland-2026",
      "series_slugs": {}
     },
     {
@@ -8659,19 +8688,24 @@
        "format": null
       },
       {
-       "title": "Die Schnecke und der Buckelwal",
-       "original_title": null,
+       "title": "The Snail and the Whale",
+       "original_title": "The Snail and the Whale",
        "directors": [
         "Max Lang",
         "Daniel Snaddon"
        ],
-       "year": null,
+       "year": 2020,
        "runtime_min": 30,
        "country": "UK",
        "language_raw": null,
        "format_raw": null,
        "start": null,
        "notes": [],
+       "venue_title": "Die Schnecke und der Buckelwal",
+       "english_title": "The Snail and the Whale",
+       "tmdb_id": 655424,
+       "tmdb_kind": "movie",
+       "original_language": "en",
        "language": null,
        "format": null
       }
